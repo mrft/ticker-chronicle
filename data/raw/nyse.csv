@@ -420,7 +420,6 @@ NYSE,BOH$B,"Bank of Hawaii Corporation Depositary Shares, Each Representing a 1/
 NYSE,BOND,PIMCO Active Bond Exchange-Traded Fund Exchange-Traded Fund,ETF,,nasdaq_trader_symbol_directory
 NYSE,BOOT,"Boot Barn Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BORR,Borr Drilling Limited Common Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,BOW,Bowhead Specialty Holdings Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,BOX,"Box, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BP,BP p.l.c. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,BPRE,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
@@ -709,7 +708,7 @@ NYSE,CW,Curtiss-Wright Corporation Common Stock,Stock,,nasdaq_trader_symbol_dire
 NYSE,CWEN,"Clearway Energy, Inc. Class C Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CWH,"Camping World Holdings, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CWK,Cushman & Wakefield Ltd. Common Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,CWT,California Water Service Group Common Stock,Stock,,nasdaq_trader_symbol_directory
+NYSE,CWT,Watermark Utilities Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,CX,"Cemex, S.A.B. de C.V. Sponsored ADR",Stock,,nasdaq_trader_symbol_directory
 NYSE,CXM,"Sprinklr, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CXT,"Crane NXT, Co. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -812,7 +811,6 @@ NYSE,DUK,Duke Energy Corporation (Holding Company) Common Stock,Stock,,nasdaq_tr
 NYSE,DUK$A,"Duke Energy Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.75% Series A Cumulative Redeemable Perpetual Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,DUKB,Duke Energy Corporation 5.625% Junior Subordinated Debentures due 2078,Stock,,nasdaq_trader_symbol_directory
 NYSE,DUKU,Duke Energy Corporation Corporate Units,Stock,,nasdaq_trader_symbol_directory
-NYSE,DV,"DoubleVerify Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,DVA,DaVita Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,DVN,Devon Energy Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,DX,"Dynex Capital, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1762,7 +1760,7 @@ NYSE,NBHC,National Bank Holdings Corporation Common Stock,Stock,,nasdaq_trader_s
 NYSE,NBR,Nabors Industries Ltd.,Stock,,nasdaq_trader_symbol_directory
 NYSE,NBXG,Neuberger Next Generation Connectivity Fund Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NC,"NACCO Industries, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,NCA,Nuveen California Municipal Value Fund,Stock,,nasdaq_trader_symbol_directory
+NYSE,NCA,Nuveen California Municipal Income Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NCDL,Nuveen Churchill Direct Lending Corp. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NCV,Virtus Convertible & Income Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
@@ -1823,7 +1821,7 @@ NYSE,NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par 
 NYSE,NMZ.R,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",Stock,,nasdaq_trader_symbol_directory
 NYSE,NNI,"Nelnet, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NNN,"NNN REIT, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,NNY,Nuveen New York Municipal Value Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
+NYSE,NNY,Nuveen New York Municipal Income Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NOA,North American Construction Group Ltd. Common Shares (no par),Stock,,nasdaq_trader_symbol_directory
 NYSE,NOAH,Noah Holdings Limited American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NOC,Northrop Grumman Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory

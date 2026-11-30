@@ -471,7 +471,6 @@ NASDAQ,ATGL,Alpha Technology Group Limited - Class A Ordinary Shares,Stock,,nasd
 NASDAQ,ATHE,Alterity Therapeutics Limited - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ATHR,"Aether Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ATLC,Atlanticus Holdings Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ATLCL,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ATLCP,"Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ATLCZ,Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ATLO,Ames National Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -1008,7 +1007,6 @@ NASDAQ,CDNA,"CareDx, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CDNL,Cardinal Infrastructure Group Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CDNS,"Cadence Design Systems, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CDRO,"Codere Online Luxembourg, S.A. - Ordinary Shares",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,CDROW,"Codere Online Luxembourg, S.A. - Warrants",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CDT,CDT Equity Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CDTG,CDT Environmental Technology Investment Holdings Limited - ordinary shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CDTTW,CDT Equity Inc. - Warrant,Stock,,nasdaq_trader_symbol_directory
@@ -1694,7 +1692,7 @@ NASDAQ,EVOXU,Evolution Global Acquisition Corp - Units,Stock,,nasdaq_trader_symb
 NASDAQ,EVOXW,Evolution Global Acquisition Corp - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EVPF,Eaton Vance Preferred Securities and Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,EVRG,"Evergy, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,EVRL,Everli Global Holdings - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,EVRL,Everli Global Holdings - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EVRLW,Everli Global Holdings - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EVSD,Eaton Vance Short Duration Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,EVYM,Eaton Vance High Income Municipal ETF,ETF,,nasdaq_trader_symbol_directory
@@ -3792,7 +3790,6 @@ NASDAQ,PBCS,Portfolio Building Block World Consumer Staples ETF,ETF,,nasdaq_trad
 NASDAQ,PBEU,Portfolio Building Block European Banks Index ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PBFS,"Pioneer Bancorp, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PBHC,"Pathfinder Bancorp, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,PBK,PowerBank Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PBLS,"Parabilis Medicines, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PBM,Psyence Biomedical Ltd. - Common Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PBMWW,Psyence Biomedical Ltd. - Warrant,Stock,,nasdaq_trader_symbol_directory
@@ -3954,6 +3951,7 @@ NASDAQ,PONOR,"Pono Capital Four, Inc. - Rights",Stock,,nasdaq_trader_symbol_dire
 NASDAQ,PONOU,"Pono Capital Four, Inc. - Units",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PONY,Pony AI Inc. - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,POOL,Pool Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,POWB,PowerBank Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,POWI,"Power Integrations, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,POWL,"Powell Industries, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,POWW,Outdoor Holding Company - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -5601,7 +5599,7 @@ NASDAQ,ZUMZ,Zumiez Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZURA,Zura Bio Limited - Class A Ordinary shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZVRA,"Zevra Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZVZZT,NASDAQ TEST STOCK,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ZWZZT,NASDAQ TEST STOCK NC,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,ZWZZT,NASDAQ TEST STOCK despac Test,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZXYZ.A,Nasdaq Symbology Test Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZXZZT,NASDAQ TEST STOCK,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory

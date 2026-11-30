@@ -887,7 +887,7 @@ ATII,NASDAQ,Archimedes Tech SPAC Partners II Co. - Ordinary Shares,Stock,False,2
 ATIIU,NASDAQ,Archimedes Tech SPAC Partners II Co. - Unit,Stock,False,2026-05-08,2026-10-22,Missing from current NASDAQ source snapshot; reason unavailable,1e6b4f5ea5324bb7273c
 ATIIW,NASDAQ,Archimedes Tech SPAC Partners II Co. - Warrant,Stock,False,2026-05-08,2026-10-22,Missing from current NASDAQ source snapshot; reason unavailable,3b7a1fbaa4d10474da47
 ATLC,NASDAQ,Atlanticus Holdings Corporation - Common Stock,Stock,True,2026-05-08,,,970872e95835a720fb3d
-ATLCL,NASDAQ,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026,Stock,True,2026-05-08,,,8ce3243e68bda484aef6
+ATLCL,NASDAQ,Atlanticus Holdings Corporation - 6.125% Senior Notes due 2026,Stock,False,2026-05-08,2026-11-30,Missing from current NASDAQ source snapshot; reason unavailable,8ce3243e68bda484aef6
 ATLCP,NASDAQ,"Atlanticus Holdings Corporation - 7.625% Series B Cumulative Perpetual Preferred Stock, no par value per share",Stock,True,2026-05-08,,,ac5ae0e70c39d05d46ec
 ATLCZ,NASDAQ,Atlanticus Holdings Corporation - 9.25% Senior Notes due 2029,Stock,True,2026-05-08,,,5c545abaf67a426ea07f
 ATLN,NASDAQ,Atlantic International Corp. - Common Stock,Stock,False,2026-05-08,2026-07-02,Missing from current NASDAQ source snapshot; reason unavailable,a7715c1bd21f17881ec2
@@ -1483,7 +1483,7 @@ CDNA,NASDAQ,"CareDx, Inc. - Common Stock",Stock,True,2026-05-08,,,2715e83202e5f5
 CDNL,NASDAQ,Cardinal Infrastructure Group Inc. - Class A Common Stock,Stock,True,2026-05-08,,,cf1735b6c31aadc8f709
 CDNS,NASDAQ,"Cadence Design Systems, Inc. - Common Stock",Stock,True,2026-05-08,,,12d86cb47f11acf1e4f3
 CDRO,NASDAQ,"Codere Online Luxembourg, S.A. - Ordinary Shares",Stock,True,2026-05-08,,,6c77a8b852e596d9df53
-CDROW,NASDAQ,"Codere Online Luxembourg, S.A. - Warrants",Stock,True,2026-05-08,,,b9e7e7277332081f8ca7
+CDROW,NASDAQ,"Codere Online Luxembourg, S.A. - Warrants",Stock,False,2026-05-08,2026-11-30,Missing from current NASDAQ source snapshot; reason unavailable,b9e7e7277332081f8ca7
 CDT,NASDAQ,CDT Equity Inc. - Common Stock,Stock,True,2026-05-08,,,591922ea0f31673c288c
 CDTG,NASDAQ,CDT Environmental Technology Investment Holdings Limited - ordinary shares,Stock,True,2026-05-08,,,dd7b58c955a22611584e
 CDTTW,NASDAQ,CDT Equity Inc. - Warrant,Stock,True,2026-05-08,,,be3cbeddb6acfbc12b76
@@ -2244,7 +2244,8 @@ EVOXU,NASDAQ,Evolution Global Acquisition Corp - Units,Stock,True,2026-05-08,,,4
 EVOXW,NASDAQ,Evolution Global Acquisition Corp - Warrants,Stock,True,2026-05-08,,,fc5a20401e3f3dffa2e9
 EVPF,NASDAQ,Eaton Vance Preferred Securities and Income ETF,ETF,True,2026-05-08,,,78bf85489c459e98c34d
 EVRG,NASDAQ,"Evergy, Inc. - Common Stock",Stock,True,2026-05-08,,,0cb949ba7f027bee2092
-EVRL,NASDAQ,Everli Global Holdings - Class A Ordinary Shares,Stock,True,2026-11-23,,,1380bda1211e79cb06e9
+EVRL,NASDAQ,Everli Global Holdings - Class A Ordinary Shares,Stock,False,2026-11-23,2026-11-30,Listing metadata changed,1380bda1211e79cb06e9
+EVRL,NASDAQ,Everli Global Holdings - Class A Common Stock,Stock,True,2026-11-30,,,af4d0f0065e22b6c2779
 EVRLW,NASDAQ,Everli Global Holdings - Warrant,Stock,True,2026-11-23,,,6f6f3e168fe13aa13281
 EVSD,NASDAQ,Eaton Vance Short Duration Income ETF,ETF,True,2026-05-08,,,ffa11464cf53d3b9c700
 EVTV,NASDAQ,"Envirotech Vehicles, Inc. - Common stock",Stock,False,2026-05-08,2026-07-10,Listing metadata changed,5d043eca98a6eb0c8d58
@@ -4601,7 +4602,7 @@ PBCS,NASDAQ,Portfolio Building Block World Consumer Staples ETF,ETF,True,2026-09
 PBEU,NASDAQ,Portfolio Building Block European Banks Index ETF,ETF,True,2026-05-08,,,416cdc4b364b7e0ee082
 PBFS,NASDAQ,"Pioneer Bancorp, Inc. - Common Stock",Stock,True,2026-05-08,,,ba94f2b286a39a60fcd3
 PBHC,NASDAQ,"Pathfinder Bancorp, Inc. - Common Stock",Stock,True,2026-05-08,,,ff28498c60b01c03e4c8
-PBK,NASDAQ,PowerBank Corporation - Common Stock,Stock,True,2026-06-03,,,f03a28abf1e12b3e23a3
+PBK,NASDAQ,PowerBank Corporation - Common Stock,Stock,False,2026-06-03,2026-11-30,Missing from current NASDAQ source snapshot; reason unavailable,f03a28abf1e12b3e23a3
 PBLS,NASDAQ,"Parabilis Medicines, Inc. - Common Stock",Stock,True,2026-06-10,,,3ecfdbc1ac6db0b8597d
 PBM,NASDAQ,Psyence Biomedical Ltd. - Common Shares,Stock,True,2026-05-08,,,10701fc3a7eb767f0e60
 PBMWW,NASDAQ,Psyence Biomedical Ltd. - Warrant,Stock,True,2026-05-08,,,9eea21e54e2b2b57b11b
@@ -4772,6 +4773,7 @@ PONOR,NASDAQ,"Pono Capital Four, Inc. - Rights",Stock,True,2026-05-08,,,9f4d30a2
 PONOU,NASDAQ,"Pono Capital Four, Inc. - Units",Stock,True,2026-05-08,,,84d53de8fe184051a728
 PONY,NASDAQ,Pony AI Inc. - American Depositary Shares,Stock,True,2026-05-08,,,91b2484548a25edfd66f
 POOL,NASDAQ,Pool Corporation - Common Stock,Stock,True,2026-05-08,,,1d7471b49c64e9e5e44e
+POWB,NASDAQ,PowerBank Corporation - Common Stock,Stock,True,2026-11-30,,,f03a28abf1e12b3e23a3
 POWI,NASDAQ,"Power Integrations, Inc. - Common Stock",Stock,True,2026-05-08,,,5a8206dad7780be5a117
 POWL,NASDAQ,"Powell Industries, Inc. - Common Stock",Stock,True,2026-05-08,,,6157e1c9416afb782dde
 POWW,NASDAQ,Outdoor Holding Company - Common Stock,Stock,True,2026-05-08,,,70d62df2b36a40c870ee
@@ -6609,7 +6611,8 @@ ZURA,NASDAQ,Zura Bio Limited - Class A Ordinary shares,Stock,True,2026-05-08,,,2
 ZVRA,NASDAQ,"Zevra Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,49e35b04168d37233658
 ZVZZT,NASDAQ,NASDAQ TEST STOCK,Stock,True,2026-05-08,,,efd70b566d21ce30012a
 ZWZZT,NASDAQ,NASDAQ TEST STOCK,Stock,False,2026-05-08,2026-11-06,Listing metadata changed,efd70b566d21ce30012a
-ZWZZT,NASDAQ,NASDAQ TEST STOCK NC,Stock,True,2026-11-06,,,137aa6dd39165ca9443b
+ZWZZT,NASDAQ,NASDAQ TEST STOCK NC,Stock,False,2026-11-06,2026-11-30,Listing metadata changed,137aa6dd39165ca9443b
+ZWZZT,NASDAQ,NASDAQ TEST STOCK despac Test,Stock,True,2026-11-30,,,4fc3900a9b172c938a6f
 ZXYZ.A,NASDAQ,Nasdaq Symbology Test Common Stock,Stock,True,2026-05-08,,,cad866903d26fa1127fb
 ZXZZT,NASDAQ,NASDAQ TEST STOCK,Stock,True,2026-05-08,,,efd70b566d21ce30012a
 ZYBT,NASDAQ,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,a6d6ba36e12f6fde9a29
@@ -7068,7 +7071,7 @@ BOH$B,NYSE,"Bank of Hawaii Corporation Depositary Shares, Each Representing a 1/
 BOND,NYSE,PIMCO Active Bond Exchange-Traded Fund Exchange-Traded Fund,ETF,True,2026-05-08,,,2c1233a1845d0a777fc8
 BOOT,NYSE,"Boot Barn Holdings, Inc. Common Stock",Stock,True,2026-05-08,,,de9fe443cd7c2018453b
 BORR,NYSE,Borr Drilling Limited Common Shares,Stock,True,2026-05-08,,,fe4eea132df417ca39b6
-BOW,NYSE,Bowhead Specialty Holdings Inc. Common Stock,Stock,True,2026-05-08,,,29fd2e4a17fd21434913
+BOW,NYSE,Bowhead Specialty Holdings Inc. Common Stock,Stock,False,2026-05-08,2026-11-30,Missing from current NYSE source snapshot; reason unavailable,29fd2e4a17fd21434913
 BOX,NYSE,"Box, Inc. Class A Common Stock",Stock,True,2026-05-08,,,c92ad5aae2e1b9b2200e
 BP,NYSE,BP p.l.c. Common Stock,Stock,True,2026-05-08,,,11fa82e9ac0f37437bad
 BPRE,NYSE,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,Stock,True,2026-05-08,,,7ab6dcc38caf450afde9
@@ -7373,7 +7376,8 @@ CWAN,NYSE,"Clearwater Analytics Holdings, Inc. Class A Common Stock",Stock,False
 CWEN,NYSE,"Clearway Energy, Inc. Class C Common Stock",Stock,True,2026-05-08,,,e1128ff5ba57cb942b53
 CWH,NYSE,"Camping World Holdings, Inc. Class A Common Stock",Stock,True,2026-05-08,,,288d598d3fb123908b8f
 CWK,NYSE,Cushman & Wakefield Ltd. Common Shares,Stock,True,2026-05-08,,,fdf543ce45f731574b0b
-CWT,NYSE,California Water Service Group Common Stock,Stock,True,2026-05-08,,,9ee2ff9499477bfcf46b
+CWT,NYSE,California Water Service Group Common Stock,Stock,False,2026-05-08,2026-11-30,Listing metadata changed,9ee2ff9499477bfcf46b
+CWT,NYSE,Watermark Utilities Common Stock,Stock,True,2026-11-30,,,6bc371ceaf96e04de7c1
 CX,NYSE,"Cemex, S.A.B. de C.V. Sponsored ADR",Stock,True,2026-05-08,,,3632ccae1d94591d553a
 CXE,NYSE,MFS High Income Municipal Trust Common Stock,Stock,False,2026-05-08,2026-06-08,Missing from current NYSE source snapshot; reason unavailable,efa31cc06c8fe6bae768
 CXH,NYSE,MFS Investment Grade Municipal Trust Common Stock,Stock,False,2026-05-08,2026-06-08,Missing from current NYSE source snapshot; reason unavailable,f85e800ca32432cc30e1
@@ -7487,7 +7491,7 @@ DUK,NYSE,Duke Energy Corporation (Holding Company) Common Stock,Stock,True,2026-
 DUK$A,NYSE,"Duke Energy Corporation Depositary Shares, each representing a 1/1,000th interest in a share of 5.75% Series A Cumulative Redeemable Perpetual Preferred Stock",Stock,True,2026-05-08,,,10ecca24b6e142d284fb
 DUKB,NYSE,Duke Energy Corporation 5.625% Junior Subordinated Debentures due 2078,Stock,True,2026-05-08,,,a6c069ad4c0fd2a9aed4
 DUKU,NYSE,Duke Energy Corporation Corporate Units,Stock,True,2026-08-17,,,bd4b0df8d78bf48939f0
-DV,NYSE,"DoubleVerify Holdings, Inc. Common Stock",Stock,True,2026-05-08,,,8dea5e2486b76a33d0d6
+DV,NYSE,"DoubleVerify Holdings, Inc. Common Stock",Stock,False,2026-05-08,2026-11-30,Missing from current NYSE source snapshot; reason unavailable,8dea5e2486b76a33d0d6
 DVA,NYSE,DaVita Inc. Common Stock,Stock,True,2026-05-08,,,65fd5e96a304d9a28ea5
 DVN,NYSE,Devon Energy Corporation Common Stock,Stock,True,2026-05-08,,,b4cd0107a4bf684d71b6
 DX,NYSE,"Dynex Capital, Inc. Common Stock",Stock,True,2026-05-08,,,3da38040b5f15d00467e
@@ -8516,7 +8520,8 @@ NBHC,NYSE,National Bank Holdings Corporation Common Stock,Stock,True,2026-05-08,
 NBR,NYSE,Nabors Industries Ltd.,Stock,True,2026-05-08,,,ea959e7c70a5a1d1694b
 NBXG,NYSE,Neuberger Next Generation Connectivity Fund Inc. Common Stock,Stock,True,2026-05-08,,,9c0b07c857a73f821d04
 NC,NYSE,"NACCO Industries, Inc. Common Stock",Stock,True,2026-05-08,,,f8defd6589942e0b6d8b
-NCA,NYSE,Nuveen California Municipal Value Fund,Stock,True,2026-05-08,,,5f90ffdb9453d0e5ca99
+NCA,NYSE,Nuveen California Municipal Value Fund,Stock,False,2026-05-08,2026-11-30,Listing metadata changed,5f90ffdb9453d0e5ca99
+NCA,NYSE,Nuveen California Municipal Income Fund Common Stock,Stock,True,2026-11-30,,,c1d804a52dfb381cdf9b
 NCDL,NYSE,Nuveen Churchill Direct Lending Corp. Common Stock,Stock,True,2026-05-08,,,3be79a1ffd423cc18398
 NCLH,NYSE,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,Stock,True,2026-05-08,,,4e52253eaf3ce2a78b74
 NCV,NYSE,Virtus Convertible & Income Fund Common Shares of Beneficial Interest,Stock,True,2026-05-08,,,0f6bc2a0362b60130e8a
@@ -8582,7 +8587,8 @@ NMZ.R,NYSE,"Nuveen Municipal High Income Opportunity Fund Rights (expiring Decem
 NMZ.V,NYSE,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights when issued",Stock,False,2026-11-02,2026-11-04,Missing from current NYSE source snapshot; reason unavailable,0111e3c3ec55c338caf4
 NNI,NYSE,"Nelnet, Inc. Common Stock",Stock,True,2026-05-08,,,26332e2082abfe9d6197
 NNN,NYSE,"NNN REIT, Inc. Common Stock",Stock,True,2026-05-08,,,ebec58bb5b8efc9b6fff
-NNY,NYSE,Nuveen New York Municipal Value Fund Common Stock,Stock,True,2026-05-08,,,c49d71f80ee8650c5b2c
+NNY,NYSE,Nuveen New York Municipal Value Fund Common Stock,Stock,False,2026-05-08,2026-11-30,Listing metadata changed,c49d71f80ee8650c5b2c
+NNY,NYSE,Nuveen New York Municipal Income Fund Common Stock,Stock,True,2026-11-30,,,778023b3b40fae556b45
 NOA,NYSE,North American Construction Group Ltd. Common Shares (no par),Stock,True,2026-05-08,,,9221cba938043ed172cf
 NOAH,NYSE,Noah Holdings Limited American Depositary Shares,Stock,True,2026-05-08,,,7c632785f4348531cc7b
 NOC,NYSE,Northrop Grumman Corporation Common Stock,Stock,True,2026-05-08,,,b64df1051676a9082729
