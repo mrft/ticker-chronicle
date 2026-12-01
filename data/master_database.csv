@@ -2922,7 +2922,7 @@ HERO,NASDAQ,Global X Video Games & Esports ETF,ETF,True,2026-05-08,,,0a2b9775e82
 HERZ,NASDAQ,"Herzfeld Credit Income Fund, Inc. - Closed End Fund",Stock,True,2026-05-08,,,d07da15c62911cb0e8b1
 HFBL,NASDAQ,"Home Federal Bancorp, Inc. of Louisiana - Common Stock",Stock,True,2026-05-08,,,7e47094b7ac4b2ff42c2
 HFFG,NASDAQ,HF Foods Group Inc. - Common Stock,Stock,True,2026-05-08,,,50727a4b13e4f1dec3df
-HFSP,NASDAQ,TradersAI Large Cap Equity & Cash ETF,ETF,True,2026-05-08,,,5c7e9835783d390dc945
+HFSP,NASDAQ,TradersAI Large Cap Equity & Cash ETF,ETF,False,2026-05-08,2026-12-01,Missing from current NASDAQ source snapshot; reason unavailable,5c7e9835783d390dc945
 HFWA,NASDAQ,Heritage Financial Corporation - Common Stock,Stock,True,2026-05-08,,,4295e5264a48582124e4
 HGBL,NASDAQ,Heritage Global Inc. - Common Stock,Stock,True,2026-05-08,,,7eab1302b6355eef4a13
 HHS,NASDAQ,"Harte Hanks, Inc. - Common Stock",Stock,True,2026-05-08,,,a412e3597be332f9e742
@@ -4471,7 +4471,8 @@ OPEN,NASDAQ,Opendoor Technologies Inc - Common Stock,Stock,True,2026-05-08,,,122
 OPENL,NASDAQ,"Opendoor Technologies Inc - Series A Warrants, each whole warrant exercisable to purchase one share of Common Stock at an exercise price of $13.00 per warrant",Stock,False,2026-05-08,2026-11-20,Missing from current NASDAQ source snapshot; reason unavailable,e841381f3d3b1b3e857f
 OPENW,NASDAQ,"Opendoor Technologies Inc - Series K Warrants, each whole warrant exercisable to purchase one share of Common Stock at an exercise price of $9.00 per warrant",Stock,False,2026-05-08,2026-11-20,Missing from current NASDAQ source snapshot; reason unavailable,bb591744ab50130bd1f8
 OPENZ,NASDAQ,"Opendoor Technologies Inc - Series Z Warrants, each whole warrant exercisable to purchase one share of Common Stock at an exercise price of $17.00 per warrant",Stock,False,2026-05-08,2026-11-20,Missing from current NASDAQ source snapshot; reason unavailable,59601d8d2639b8bfc9f7
-OPHI,NASDAQ,CollPlant Biotechnologies Ltd. - Ordinary Shares,Stock,True,2026-11-13,,,d7e29b128efeffdd8448
+OPHI,NASDAQ,CollPlant Biotechnologies Ltd. - Ordinary Shares,Stock,False,2026-11-13,2026-12-01,Listing metadata changed,d7e29b128efeffdd8448
+OPHI,NASDAQ,OptiPhi Computing Ltd. - Ordinary Shares,Stock,True,2026-12-01,,,18a44706797130bd7f4b
 OPI,NASDAQ,Office Properties Income Trust - Common shares of beneficial interest,Stock,True,2026-06-18,,,b0f199a449ed60363c34
 OPK,NASDAQ,"Opko Health, Inc. - Common Stock",Stock,True,2026-05-08,,,ecef345672a5a1b9328f
 OPNW,NASDAQ,"OpenWorld, Inc. - Common Stock",Stock,True,2026-10-01,,,165d5fb5e63ba583b9ad
@@ -6612,7 +6613,8 @@ ZVRA,NASDAQ,"Zevra Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,49
 ZVZZT,NASDAQ,NASDAQ TEST STOCK,Stock,True,2026-05-08,,,efd70b566d21ce30012a
 ZWZZT,NASDAQ,NASDAQ TEST STOCK,Stock,False,2026-05-08,2026-11-06,Listing metadata changed,efd70b566d21ce30012a
 ZWZZT,NASDAQ,NASDAQ TEST STOCK NC,Stock,False,2026-11-06,2026-11-30,Listing metadata changed,137aa6dd39165ca9443b
-ZWZZT,NASDAQ,NASDAQ TEST STOCK despac Test,Stock,True,2026-11-30,,,4fc3900a9b172c938a6f
+ZWZZT,NASDAQ,NASDAQ TEST STOCK despac Test,Stock,False,2026-11-30,2026-12-01,Listing metadata changed,4fc3900a9b172c938a6f
+ZWZZT,NASDAQ,NASDAQ TEST STOCK Name cusip change,Stock,True,2026-12-01,,,879424e246baf6b8e4a1
 ZXYZ.A,NASDAQ,Nasdaq Symbology Test Common Stock,Stock,True,2026-05-08,,,cad866903d26fa1127fb
 ZXZZT,NASDAQ,NASDAQ TEST STOCK,Stock,True,2026-05-08,,,efd70b566d21ce30012a
 ZYBT,NASDAQ,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,a6d6ba36e12f6fde9a29
@@ -8022,7 +8024,7 @@ HYI,NYSE,Western Asset High Yield Opportunity Fund Inc. Common Stock,Stock,True,
 HYT,NYSE,"Blackrock Corporate High Yield Fund, Inc. Common Stock",Stock,True,2026-05-08,,,38c76fc25b4c026532a0
 HYTR,NYSE,Counterpoint High Yield Trend ETF,ETF,True,2026-05-08,,,e6e4df1935767af56167
 HZN,NYSE,Bright Horizon Energy Corporation Common Stock,Stock,True,2026-11-16,,,4bb7ba735aade8fa2af5
-HZO,NYSE,"MarineMax, Inc. (FL) Common Stock",Stock,True,2026-05-08,,,4e013adc3e8dc4cf3d48
+HZO,NYSE,"MarineMax, Inc. (FL) Common Stock",Stock,False,2026-05-08,2026-12-01,Missing from current NYSE source snapshot; reason unavailable,4e013adc3e8dc4cf3d48
 IAE,NYSE,Voya Asia Pacific High Dividend Equity Income Fund ING Asia Pacific High Dividend Equity Income Fund Common Shares of Beneficial Interest,Stock,False,2026-05-08,2026-10-14,Missing from current NYSE source snapshot; reason unavailable,65e28f3e42936a342840
 IAG,NYSE,Iamgold Corporation Ordinary Shares,Stock,True,2026-05-08,,,ee7e18cb7ffefcbb4c56
 IBM,NYSE,International Business Machines Corporation Common Stock,Stock,True,2026-05-08,,,95b94c85e58da8cbda0a
@@ -9525,8 +9527,8 @@ VAC,NYSE,Marriott Vacations Worldwide Corporation Common Stock,Stock,True,2026-0
 VACI,NYSE,Viking Acquisition Corp. I Class A Ordinary Shares,Stock,False,2026-05-08,2026-10-02,Other delisting reason: Details unavailable (source: FMP Delisted API),fcad4be80839e4111780
 VACI.U,NYSE,"Viking Acquisition Corp. I Units, each consisting of one Class A ordinary share and one-third of one Warrant",Stock,False,2026-05-08,2026-10-02,Missing from current NYSE source snapshot; reason unavailable,3f9f1d393fd0dd421d57
 VACI.W,NYSE,Viking Acquisition Corp. I Warrants to purchase one Class A Ordinary Share,Stock,False,2026-05-08,2026-10-02,Missing from current NYSE source snapshot; reason unavailable,4fc19db88c674cb8a66f
-VAL,NYSE,Valaris Limited Common Shares,Stock,True,2026-05-08,,,1473703712766152d673
-VAL.W,NYSE,Valaris Limited Warrants,Stock,True,2026-05-08,,,8bdbfef0978ae1131bea
+VAL,NYSE,Valaris Limited Common Shares,Stock,False,2026-05-08,2026-12-01,Missing from current NYSE source snapshot; reason unavailable,1473703712766152d673
+VAL.W,NYSE,Valaris Limited Warrants,Stock,False,2026-05-08,2026-12-01,Missing from current NYSE source snapshot; reason unavailable,8bdbfef0978ae1131bea
 VALE,NYSE,VALE S.A. American Depositary Shares Each Representing one common share,Stock,True,2026-05-08,,,9c12a1b15538d6482074
 VATE,NYSE,INNOVATE Corp. Common Stock,Stock,True,2026-05-08,,,03af1516354fba0754ec
 VBF,NYSE,Invesco Bond Fund Common Stock,Stock,True,2026-05-08,,,4f6a64c38c821dd4e1d1

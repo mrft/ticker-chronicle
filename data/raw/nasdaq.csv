@@ -2305,7 +2305,6 @@ NASDAQ,HERO,Global X Video Games & Esports ETF,ETF,,nasdaq_trader_symbol_directo
 NASDAQ,HERZ,"Herzfeld Credit Income Fund, Inc. - Closed End Fund",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HFBL,"Home Federal Bancorp, Inc. of Louisiana - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HFFG,HF Foods Group Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,HFSP,TradersAI Large Cap Equity & Cash ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,HFWA,Heritage Financial Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HGBL,Heritage Global Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HHS,"Harte Hanks, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -3673,7 +3672,7 @@ NASDAQ,OPAL,OPAL Fuels Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_d
 NASDAQ,OPBK,OP Bancorp - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPCH,"Option Care Health, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPEN,Opendoor Technologies Inc - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,OPHI,CollPlant Biotechnologies Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,OPHI,OptiPhi Computing Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPI,Office Properties Income Trust - Common shares of beneficial interest,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPK,"Opko Health, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPNW,"OpenWorld, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -5599,7 +5598,7 @@ NASDAQ,ZUMZ,Zumiez Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZURA,Zura Bio Limited - Class A Ordinary shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZVRA,"Zevra Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZVZZT,NASDAQ TEST STOCK,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ZWZZT,NASDAQ TEST STOCK despac Test,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,ZWZZT,NASDAQ TEST STOCK Name cusip change,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZXYZ.A,Nasdaq Symbology Test Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZXZZT,NASDAQ TEST STOCK,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory

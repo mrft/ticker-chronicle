@@ -1305,7 +1305,6 @@ NYSE,HYI,Western Asset High Yield Opportunity Fund Inc. Common Stock,Stock,,nasd
 NYSE,HYT,"Blackrock Corporate High Yield Fund, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,HYTR,Counterpoint High Yield Trend ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,HZN,Bright Horizon Energy Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,HZO,"MarineMax, Inc. (FL) Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,IAG,Iamgold Corporation Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,IBM,International Business Machines Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,IBN,ICICI Bank Limited Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -2686,8 +2685,6 @@ NYSE,UZE,"Array Digital Infrastructure, Inc. 5.500% Senior Notes due 2070",Stock
 NYSE,UZF,"Array Digital Infrastructure, Inc. 5.500% Senior Notes due 2070",Stock,,nasdaq_trader_symbol_directory
 NYSE,V,Visa Inc.,Stock,,nasdaq_trader_symbol_directory
 NYSE,VAC,Marriott Vacations Worldwide Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,VAL,Valaris Limited Common Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,VAL.W,Valaris Limited Warrants,Stock,,nasdaq_trader_symbol_directory
 NYSE,VALE,VALE S.A. American Depositary Shares Each Representing one common share,Stock,,nasdaq_trader_symbol_directory
 NYSE,VATE,INNOVATE Corp. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,VBF,Invesco Bond Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
