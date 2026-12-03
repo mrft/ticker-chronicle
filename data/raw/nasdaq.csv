@@ -159,6 +159,7 @@ NASDAQ,AGCC,Agencia Comercial Spirits Ltd - Class A Ordinary Share,Stock,,nasdaq
 NASDAQ,AGEM,abrdn Emerging Markets Dividend Active ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AGEN,Agenus Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AGGA,EA Astoria Beacon Dynamic Core US Fixed Income ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,AGII,REX AI Growth & Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AGIO,"Agios Pharmaceuticals, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AGIX,KraneShares Public-Private AI & Technology ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AGLT,"Agility Robotics, Inc. - Ordinary Shares",Stock,,nasdaq_trader_symbol_directory
@@ -177,6 +178,7 @@ NASDAQ,AGNG,Global X Aging Population ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AGNT,"AGNT, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AGPU,Axe Compute Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AGRZ,Agroz Inc. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,AGXI,"Ace Green Holdings, Inc. - Common stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AGYS,"Agilysys, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AGZD,WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AHCO,AdaptHealth Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -903,7 +905,6 @@ NASDAQ,BZ,KANZHUN LIMITED - American Depository Shares,Stock,,nasdaq_trader_symb
 NASDAQ,BZAI,"Blaize Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BZAIW,"Blaize Holdings, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BZFD,"BuzzFeed, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,BZFDW,"BuzzFeed, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BZUN,Baozun Inc. - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CAAS,"China Automotive Systems, Inc. - Ordinary Share",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CABA,"Cabaletta Bio, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1049,6 +1050,7 @@ NASDAQ,CGCFU,Cartesian Growth Corporation IV - Units,Stock,,nasdaq_trader_symbol
 NASDAQ,CGCFW,Cartesian Growth Corporation IV - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CGEM,"Cullinan Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CGEN,Compugen Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,CGII,REX Crypto Growth & Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CGNT,Cognyte Software Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CGNX,Cognex Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CGO,Calamos Global Total Return Fund - Closed End Fund,Stock,,nasdaq_trader_symbol_directory
@@ -1107,7 +1109,6 @@ NASDAQ,CIGL,Concorde International Group Ltd - Class A Ordinary Shares,Stock,,na
 NASDAQ,CIIT,"Tianci International, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CINF,Cincinnati Financial Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CING,Cingulate Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,CINGW,Cingulate Inc. - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CIRC,"Circle8 Group, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CISO,"CISO Global, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CISS,C3is Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -1253,7 +1254,6 @@ NASDAQ,CRMG,Leverage Shares 2X Long CRM Daily ETF,ETF,,nasdaq_trader_symbol_dire
 NASDAQ,CRML,Critical Metals Corp. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CRMLW,Critical Metals Corp. - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CRMN,Skyline Builders Group Holding Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,CRMT,"America's Car-Mart, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CRNC,Cerence Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CRNT,Ceragon Networks Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CROB,Defiance China Robotics ETF,ETF,,nasdaq_trader_symbol_directory
@@ -1479,7 +1479,6 @@ NASDAQ,DSACU,Daedalus Special Acquisition Corp. - Unit,Stock,,nasdaq_trader_symb
 NASDAQ,DSACW,Daedalus Special Acquisition Corp. - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DSC,DSC Holdings Ltd. - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DSGN,"Design Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,DSGR,"Distribution Solutions Group, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DSGX,The Descartes Systems Group Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DSP,Viant Technology Inc. - common stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DSWL,"Deswell Industries, Inc. - Common Shares",Stock,,nasdaq_trader_symbol_directory
@@ -1588,6 +1587,8 @@ NASDAQ,ELOG,Eastern International Ltd. - Ordinary Shares,Stock,,nasdaq_trader_sy
 NASDAQ,ELOL,Leverage Shares 100% TSLA AND 100% SPCX Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ELOX,"Eloxx Pharmaceuticals, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ELPW,Elong Power Holding Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,ELRY,"Elroy Air, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,ELRYW,"Elroy Air, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ELTK,Eltek Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ELTX,"Elicio Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ELUT,"Elutia, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1840,6 +1841,7 @@ NASDAQ,FIGR,"Figure Technology Solutions, Inc. - Class A Common Stock",Stock,,na
 NASDAQ,FIGX,FIGX Capital Acquisition Corp. - Class A ordinary share,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FIGXU,FIGX Capital Acquisition Corp. - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FIGXW,FIGX Capital Acquisition Corp. - one-half of one redeemable warrant.,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,FII,REX FANG & Innovation Growth & Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FIMU,Fidelity Intermediate Municipal Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FINW,FinWise Bancorp - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FINX,Global X FinTech ETF,ETF,,nasdaq_trader_symbol_directory
@@ -2174,7 +2176,6 @@ NASDAQ,GPRO,"GoPro, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_dir
 NASDAQ,GPT,Intelligent Alpha Atlas ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GQQQ,Astoria US Quality Growth Kings ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GRAB,Grab Holdings Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,GRABW,Grab Holdings Limited - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,GRAG,Leverage Shares 2X Long GRAB Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GRAL,"GRAIL, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,GRAN,Grande Group Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -2620,9 +2621,6 @@ NASDAQ,IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",Stock,,nasdaq
 NASDAQ,IPW,iPower Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IPWR,Ideal Power Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IPX,IperionX Limited - American Depositary Share,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,IPXG,Inection Point Acquisition Corp. VII - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,IPXGU,Inection Point Acquisition Corp. VII - Unit,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,IPXGW,Inection Point Acquisition Corp. VII - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IQ,"iQIYI, Inc. - American Depositary Shares",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IQGR,Astoria International Quality Growth Kings ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IQMX,IQM Quantum Computers Oyj - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -3388,6 +3386,7 @@ NASDAQ,NCT,Intercont (Cayman) Limited - Class A Ordinary shares,Stock,,nasdaq_tr
 NASDAQ,NCTY,The9 Limited - American Depository Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NDAA,Ned Davis Research 360 Dynamic Allocation ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,NDAQ,"Nasdaq, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,NDII,REX Nasdaq-100 Growth & Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,NDLS,Noodles & Company - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NDRA,ENDRA Life Sciences Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NDSN,Nordson Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -3446,6 +3445,7 @@ NASDAQ,NKLR,Terra Innovatum Global N.V. - Ordinary shares,Stock,,nasdaq_trader_s
 NASDAQ,NKSH,"National Bankshares, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NKTR,Nektar Therapeutics - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NKTX,"Nkarta, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,NLST,"Netlist, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NMAD,"Nomad Power Solutions, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NMFC,New Mountain Finance Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NMFCZ,New Mountain Finance Corporation - 8.250% Notes due 2028,Stock,,nasdaq_trader_symbol_directory
@@ -3850,6 +3850,7 @@ NASDAQ,PEZ,Invesco Dorsey Wright Consumer Cyclicals Momentum ETF,ETF,,nasdaq_tra
 NASDAQ,PFAI,Pinnacle Food Group Limited - Class A Common Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PFBC,Preferred Bank - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PFDE,Pathfinder Disciplined US Equity ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,PFDM,Pathfinder Disciplined Midcap Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PFF,iShares Preferred and Income Securities ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PFG,Principal Financial Group Inc - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PFI,Invesco Dorsey Wright Financial Momentum ETF,ETF,,nasdaq_trader_symbol_directory
@@ -3881,7 +3882,6 @@ NASDAQ,PICS,PicS N.V. - Class A Common Shares,Stock,,nasdaq_trader_symbol_direct
 NASDAQ,PID,Invesco International Dividend Achievers ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PIE,Invesco Dorsey Wright Emerging Markets Momentum ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PIII,P3 Health Partners Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,PIIIW,P3 Health Partners Inc. - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PIO,Invesco Global Water ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PIVT,VanEck Pivotal Trends ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PIZ,Invesco Dorsey Wright Developed Markets Momentum ETF,ETF,,nasdaq_trader_symbol_directory
@@ -4014,7 +4014,6 @@ NASDAQ,PSIG,PS International Group Ltd. - Ordinary Shares,Stock,,nasdaq_trader_s
 NASDAQ,PSIX,"Power Solutions International, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PSL,Invesco Dorsey Wright Consumer Staples Momentum ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PSMT,"PriceSmart, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,PSNL,"Personalis, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PSNY,Polestar Automotive Holding UK Limited - Class A ADS,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PSNYW,Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW),Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PSQL,Pasqal Holding SA - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -4163,6 +4162,7 @@ NASDAQ,QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,ETF,,nasdaq_trader_sym
 NASDAQ,RAA,SMI 3Fourteen REAL Asset Allocation ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RACC,Research Alliance Corporation III - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RACD,Research Alliance Corporation IV - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,RACV,Research Alliance Corporation V - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RADD,AB US Research Advanced ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RADX,Radiopharm Theranostics Limited - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RAIL,"Freightcar America, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -4555,7 +4555,6 @@ NASDAQ,SLDB,Solid Biosciences Inc. - Common Stock,Stock,,nasdaq_trader_symbol_di
 NASDAQ,SLDE,"Slide Insurance Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLDP,"Solid Power, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLDPW,"Solid Power, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SLE,"Super League Enterprise, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLGB,Smart Logistics Global Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLM,SLM Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -4744,6 +4743,7 @@ NASDAQ,SUMAR,SUMA Acquisition Corporation - Rights,Stock,,nasdaq_trader_symbol_d
 NASDAQ,SUMAU,SUMA Acquisition Corporation - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SUNE,"SUNation Energy, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SUNS,"Sunrise Realty Trust, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,SUPA,"Superplanet, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SUPN,"Supernus, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SUPP,TCW Transform Supply Chain ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,SUPX,SuperX AI Technology Limited - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -4857,7 +4857,6 @@ NASDAQ,TDWDR,Tailwind 2.0 Acquisition Corp. - Rights,Stock,,nasdaq_trader_symbol
 NASDAQ,TDWDU,Tailwind 2.0 Acquisition Corp. - Unit,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TEAD,Teads Holding Co. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TEAM,Atlassian Corporation - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,TECH,Bio-Techne Corp - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TECX,"Tectonic Therapeutic, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TECY,GraniteShares YieldBOOST Technology ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TEKX,State Street Galaxy Transformative Tech Accelerators ETF,ETF,,nasdaq_trader_symbol_directory
@@ -5491,6 +5490,7 @@ NASDAQ,XP,XP Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,XPEG,Leverage Shares 2X Long XPEV Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XPEL,"XPEL, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,XPON,"Expion Energy, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,XPU,KICK CPU Index ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XQQI,NEOS Boosted Nasdaq-100 High Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XRAY,DENTSPLY SIRONA Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,XRPC,Canary XRP ETF,ETF,,nasdaq_trader_symbol_directory

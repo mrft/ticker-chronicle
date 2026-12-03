@@ -52,7 +52,6 @@ NYSE,AEM,Agnico Eagle Mines Limited Common Stock,Stock,,nasdaq_trader_symbol_dir
 NYSE,AEO,"American Eagle Outfitters, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,AER,AerCap Holdings N.V. Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,AERO,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",Stock,,nasdaq_trader_symbol_directory
-NYSE,AES,The AES Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,AESI,Atlas Energy Solutions Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,AEXA,American Exceptionalism Acquisition Corp. A Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,AFB,AllianceBernstein National Municipal Income Fund Inc,Stock,,nasdaq_trader_symbol_directory
@@ -402,13 +401,12 @@ NYSE,BMNP,"BitMine Immersion Technologies, Inc. 9.5% Series A Perpetual Preferre
 NYSE,BMNR,"BitMine Immersion Technologies, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BMO,Bank Of Montreal Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,BMY,Bristol-Myers Squibb Company Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,BN,Brookfield Corporation Class A Limited Voting Shares,Stock,,nasdaq_trader_symbol_directory
+NYSE,BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,BNED,"Barnes & Noble Education, Inc Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BNH,"Brookfield Finance Inc. 4.625% Subordinated Notes due October 16, 2080",Stock,,nasdaq_trader_symbol_directory
 NYSE,BNJ,Brookfield Finance Inc. 4.50% Perpetual Subordinated Notes,Stock,,nasdaq_trader_symbol_directory
 NYSE,BNL,"Broadstone Net Lease, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,BNT,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,BNY,The Bank of New York Mellon Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,BNY$K,"The Bank Of New York Mellon Corporation Depositary Shares, each representing a 1/4,000th interest in a share of Series K Noncumulative Perpetual Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BOBS,"Bob's Discount Furniture, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1784,6 +1782,7 @@ NYSE,NEU,NewMarket Corp Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NEXA,Nexa Resources S.A. Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NFG,National Fuel Gas Company Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NFJ,"Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest",Stock,,nasdaq_trader_symbol_directory
+NYSE,NG,NovaGold Corp Voting Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",Stock,,nasdaq_trader_symbol_directory
 NYSE,NGL,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,Stock,,nasdaq_trader_symbol_directory
 NYSE,NGL$B,NGL ENERGY PARTNERS LP 9.00% Class B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units representing limited partnership interests,Stock,,nasdaq_trader_symbol_directory
@@ -1817,7 +1816,6 @@ NYSE,NMR,Nomura Holdings Inc ADR American Depositary Shares,Stock,,nasdaq_trader
 NYSE,NMS,Nuveen Minnesota Quality Municipal Income Fund,Stock,,nasdaq_trader_symbol_directory
 NYSE,NMT,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share",Stock,,nasdaq_trader_symbol_directory
-NYSE,NMZ.R,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",Stock,,nasdaq_trader_symbol_directory
 NYSE,NNI,"Nelnet, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NNN,"NNN REIT, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NNY,Nuveen New York Municipal Income Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -1864,7 +1862,7 @@ NYSE,NUV,"Nuveen Municipal Value Fund, Inc. Common Stock",Stock,,nasdaq_trader_s
 NYSE,NUVB,Nuvation Bio Inc. Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NUW,Nuveen AMT-Free Municipal Value Fund,Stock,,nasdaq_trader_symbol_directory
 NYSE,NVG,Nuveen AMT-Free Municipal Credit Income Fund,Stock,,nasdaq_trader_symbol_directory
-NYSE,NVGS,Navigator Holdings Ltd. Ordinary Shares (Marshall Islands),Stock,,nasdaq_trader_symbol_directory
+NYSE,NVGS,Navigator Gas plc Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NVO,Novo Nordisk A/S Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NVR,"NVR, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NVRI,Enviri Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -1977,7 +1975,7 @@ NYSE,PBI,Pitney Bowes Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,PBI$B,Pitney Bowes Inc 6.70% Notes Due 2043,Stock,,nasdaq_trader_symbol_directory
 NYSE,PBR,Petroleo Brasileiro S.A. Petrobras ADS,Stock,,nasdaq_trader_symbol_directory
 NYSE,PBR.A,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,PBT,Permian Basin Royalty Trust Common Stock,Stock,,nasdaq_trader_symbol_directory
+NYSE,PBT,"PBT Land and Minerals, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,PCF,High Income Securities Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,PCG,Pacific Gas & Electric Co. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,PCG$X,PG&E Corp 6.000% Series A Mandatory Convertible Preferred Stock,Stock,,nasdaq_trader_symbol_directory
@@ -2439,7 +2437,6 @@ NYSE,SSB,SouthState Bank Corporation Common Stock,Stock,,nasdaq_trader_symbol_di
 NYSE,SSD,"Simpson Manufacturing Company, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SSL,Sasol Ltd. American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,SSMR,Sunshine Silver Mining & Refining Company Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,SST,"System1, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SSTK,"Shutterstock, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,ST,Sensata Technologies Holding plc Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,STAG,"Stag Industrial, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory

@@ -216,7 +216,7 @@ NCL,AMEX,Northann Corp. Common Stock,Stock,False,2026-05-08,2026-08-24,Missing f
 NEN,AMEX,New England Realty Associates Limited Partnership Class A Depositary Receipts Evidencing Units of Limited Partnership,Stock,True,2026-05-08,,,756627d452cb1bbe7fa0
 NEWP,AMEX,New Pacific Metals Corp. Common Shares,Stock,True,2026-05-08,,,b6d3cdc04d03aedffb47
 NFGC,AMEX,New Found Gold Corp Common Shares,Stock,True,2026-05-08,,,bd495d31eaf7fe41ebe8
-NG,AMEX,Novagold Resources Inc.,Stock,True,2026-05-08,,,61ce165f43ec9376cdbf
+NG,AMEX,Novagold Resources Inc.,Stock,False,2026-05-08,2026-12-03,Missing from current AMEX source snapshot; reason unavailable,61ce165f43ec9376cdbf
 NHC,AMEX,National HealthCare Corporation Common Stock,Stock,True,2026-05-08,,,2ed002192c0f2a116840
 NHS,AMEX,Neuberger High Yield Strategies Fund Inc. Common Stock,Stock,True,2026-05-08,,,ddac575e063b12768b5b
 NINE,AMEX,"Nine Energy Service, Inc. Common Stock",Stock,True,2026-05-08,,,f0c7ff0590d4bf5a6212
@@ -534,6 +534,7 @@ AGEN,NASDAQ,Agenus Inc. - Common Stock,Stock,True,2026-05-08,,,3bb30b4e6113d3452
 AGGA,NASDAQ,EA Astoria Dynamic Core US Fixed Income ETF,ETF,False,2026-05-08,2026-07-08,Listing metadata changed,eb32d51b332e9d4715bc
 AGGA,NASDAQ,EA Astoria Beacon Dynamic Core US Fixed Income ETF,ETF,True,2026-07-08,,,056ff4be31075fea1f22
 AGH,NASDAQ,Aureus Greenway Holdings Inc. - Common Stock,Stock,False,2026-05-08,2026-05-18,Missing from current NASDAQ source snapshot; reason unavailable,52e1a9b10577e7785adc
+AGII,NASDAQ,REX AI Growth & Income ETF,ETF,True,2026-12-03,,,f088cac10d67187eecee
 AGIO,NASDAQ,"Agios Pharmaceuticals, Inc. - Common Stock",Stock,True,2026-05-08,,,f468688b82b18a44fc7f
 AGIX,NASDAQ,KraneShares Artificial Intelligence & Technology ETF,ETF,False,2026-05-08,2026-06-01,Listing metadata changed,570a2cf0af32548c107b
 AGIX,NASDAQ,KraneShares Public-Private AI & Technology ETF,ETF,True,2026-06-01,,,3ae4ac8b5c1851f0d3b8
@@ -555,6 +556,7 @@ AGNT,NASDAQ,"AGNT, Inc. - Common Stock",Stock,True,2026-06-12,,,7380caf2a0b33315
 AGPU,NASDAQ,Axe Compute Inc. - Common Stock,Stock,True,2026-05-08,,,6693947a00db02ec49a3
 AGRZ,NASDAQ,Agroz Inc. - Ordinary Shares,Stock,False,2026-05-08,2026-07-21,Listing metadata changed,ba23069f1561558ea337
 AGRZ,NASDAQ,Agroz Inc. - Class A Ordinary Shares,Stock,True,2026-07-21,,,0c0df3d93c801aac3430
+AGXI,NASDAQ,"Ace Green Holdings, Inc. - Common stock",Stock,True,2026-12-03,,,9e625f5b687ecfb81365
 AGYS,NASDAQ,"Agilysys, Inc. - Common Stock",Stock,True,2026-05-08,,,6e0e562a028c17bbca16
 AGZD,NASDAQ,WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund,ETF,True,2026-05-08,,,1b369b64ae82ae704b72
 AHCO,NASDAQ,AdaptHealth Corp. - Common Stock,Stock,True,2026-05-08,,,9ba601d42b137f27c154
@@ -1368,7 +1370,7 @@ BZ,NASDAQ,KANZHUN LIMITED - American Depository Shares,Stock,True,2026-05-08,,,d
 BZAI,NASDAQ,"Blaize Holdings, Inc. - Common Stock",Stock,True,2026-05-08,,,bbbd512f4ea085d0528c
 BZAIW,NASDAQ,"Blaize Holdings, Inc. - Warrant",Stock,True,2026-05-08,,,f919c78867e92c815df3
 BZFD,NASDAQ,"BuzzFeed, Inc. - Class A Common Stock",Stock,True,2026-05-08,,,23909282f7f12214c60a
-BZFDW,NASDAQ,"BuzzFeed, Inc. - Warrant",Stock,True,2026-05-08,,,ef30d787ae04319eebd9
+BZFDW,NASDAQ,"BuzzFeed, Inc. - Warrant",Stock,False,2026-05-08,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,ef30d787ae04319eebd9
 BZUN,NASDAQ,Baozun Inc. - American Depositary Shares,Stock,True,2026-05-08,,,2be2836a6e5aa3e5f18d
 CAAS,NASDAQ,"China Automotive Systems, Inc. - Ordinary Share",Stock,True,2026-05-08,,,d1c4da829b65cd7ab5ec
 CABA,NASDAQ,"Cabaletta Bio, Inc. - Common Stock",Stock,True,2026-05-08,,,770a77f84e650a8ed104
@@ -1532,6 +1534,7 @@ CGCTU,NASDAQ,Cartesian Growth Corporation III - unit,Stock,False,2026-05-08,2026
 CGCTW,NASDAQ,Cartesian Growth Corporation III - Warrant,Stock,False,2026-05-08,2026-06-08,Missing from current NASDAQ source snapshot; reason unavailable,2081bdc2df5f56bd7296
 CGEM,NASDAQ,"Cullinan Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,b35e5dcd2fb62f11dd93
 CGEN,NASDAQ,Compugen Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,892938f2cc2841d808dc
+CGII,NASDAQ,REX Crypto Growth & Income ETF,ETF,True,2026-12-03,,,d41599a32d18ff627e4c
 CGNT,NASDAQ,Cognyte Software Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,cd4b702661582a356687
 CGNX,NASDAQ,Cognex Corporation - Common Stock,Stock,True,2026-05-08,,,0a0abd1f3312c7a42345
 CGO,NASDAQ,Calamos Global Total Return Fund - Closed End Fund,Stock,True,2026-05-08,,,1b8f5ed2a0684837f03f
@@ -1591,7 +1594,7 @@ CIGL,NASDAQ,Concorde International Group Ltd - Class A Ordinary Shares,Stock,Tru
 CIIT,NASDAQ,"Tianci International, Inc. - Common Stock",Stock,True,2026-05-08,,,dfe2f965ee7af4863069
 CINF,NASDAQ,Cincinnati Financial Corporation - Common Stock,Stock,True,2026-05-08,,,d94e98d9aefc7fa0f1f1
 CING,NASDAQ,Cingulate Inc. - Common Stock,Stock,True,2026-05-08,,,243f509b41a8403909d4
-CINGW,NASDAQ,Cingulate Inc. - Warrants,Stock,True,2026-05-08,,,93a5a80ab8929cfa6c79
+CINGW,NASDAQ,Cingulate Inc. - Warrants,Stock,False,2026-05-08,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,93a5a80ab8929cfa6c79
 CIRC,NASDAQ,"Circle8 Group, Inc. - Common Stock",Stock,True,2026-07-02,,,d3124699e9590dd5d9af
 CISO,NASDAQ,"CISO Global, Inc. - Common Stock",Stock,True,2026-05-08,,,3cd2bda461c497d8ea73
 CISS,NASDAQ,C3is Inc. - Common Stock,Stock,True,2026-05-08,,,55eb47ac0acaf6fb161a
@@ -1750,7 +1753,7 @@ CRMG,NASDAQ,Leverage Shares 2X Long CRM Daily ETF,ETF,True,2026-05-08,,,d6cb4316
 CRML,NASDAQ,Critical Metals Corp. - Ordinary Shares,Stock,True,2026-05-08,,,3597844ec1257d362787
 CRMLW,NASDAQ,Critical Metals Corp. - Warrants,Stock,True,2026-05-08,,,661e93ae8285e92f2226
 CRMN,NASDAQ,Skyline Builders Group Holding Limited - Class A Ordinary Shares,Stock,True,2026-11-12,,,4877ace68b66bfd40e09
-CRMT,NASDAQ,"America's Car-Mart, Inc. - Common Stock",Stock,True,2026-05-08,,,055330cf5d79c302dfa0
+CRMT,NASDAQ,"America's Car-Mart, Inc. - Common Stock",Stock,False,2026-05-08,2026-12-03,Other delisting reason: Details unavailable (source: FMP Delisted API),055330cf5d79c302dfa0
 CRMU,NASDAQ,Leverage Shares 2x Long CRML Daily ETF,ETF,False,2026-05-08,2026-10-20,Missing from current NASDAQ source snapshot; reason unavailable,cb644ec86ec09b4032f0
 CRNC,NASDAQ,Cerence Inc. - Common Stock,Stock,True,2026-05-08,,,4a74eaa5392ad0d1fbd5
 CRNT,NASDAQ,Ceragon Networks Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,44ca06acb4c5c010b37c
@@ -2000,7 +2003,7 @@ DSACU,NASDAQ,Daedalus Special Acquisition Corp. - Unit,Stock,True,2026-05-08,,,6
 DSACW,NASDAQ,Daedalus Special Acquisition Corp. - Warrant,Stock,True,2026-05-08,,,6f4767b71e81e522ffe9
 DSC,NASDAQ,DSC Holdings Ltd. - American Depositary Shares,Stock,True,2026-06-25,,,9cb227e4619777166ed4
 DSGN,NASDAQ,"Design Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,c467d83f36d83e6935bb
-DSGR,NASDAQ,"Distribution Solutions Group, Inc. - Common Stock",Stock,True,2026-05-08,,,70c8edfe6e0184d7fb36
+DSGR,NASDAQ,"Distribution Solutions Group, Inc. - Common Stock",Stock,False,2026-05-08,2026-12-03,Other delisting reason: Details unavailable (source: FMP Delisted API),70c8edfe6e0184d7fb36
 DSGX,NASDAQ,The Descartes Systems Group Inc. - Common Stock,Stock,True,2026-05-08,,,88d28b6cd36bc04cb852
 DSP,NASDAQ,Viant Technology Inc. - common stock,Stock,True,2026-05-08,,,0e3a59f3286df0044a1c
 DSWL,NASDAQ,"Deswell Industries, Inc. - Common Shares",Stock,True,2026-05-08,,,9546d8862641a648d64e
@@ -2130,6 +2133,8 @@ ELOG,NASDAQ,Eastern International Ltd. - Ordinary Shares,Stock,True,2026-05-08,,
 ELOL,NASDAQ,Leverage Shares 100% TSLA AND 100% SPCX Daily ETF,ETF,True,2026-07-30,,,02ca9cfe17a9026ccf36
 ELOX,NASDAQ,"Eloxx Pharmaceuticals, Inc. - Common Stock",Stock,True,2026-06-09,,,d67fb643ab77fe59e228
 ELPW,NASDAQ,Elong Power Holding Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,885da937f043f95d0408
+ELRY,NASDAQ,"Elroy Air, Inc. - Common Stock",Stock,True,2026-12-03,,,7ee9517be90f9c646555
+ELRYW,NASDAQ,"Elroy Air, Inc. - Warrant",Stock,True,2026-12-03,,,4f5f7fea12c67bba8f8d
 ELSE,NASDAQ,"Electro-Sensors, Inc. - Common Stock",Stock,False,2026-05-08,2026-08-03,Missing from current NASDAQ source snapshot; reason unavailable,ba4a28450d774b9085e6
 ELTK,NASDAQ,Eltek Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,5cdcb9d082976832a222
 ELTX,NASDAQ,"Elicio Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,ee895be9d94677b965b8
@@ -2410,6 +2415,7 @@ FIGR,NASDAQ,"Figure Technology Solutions, Inc. - Class A Common Stock",Stock,Tru
 FIGX,NASDAQ,FIGX Capital Acquisition Corp. - Class A ordinary share,Stock,True,2026-05-08,,,fa626fbde2bacb9d576f
 FIGXU,NASDAQ,FIGX Capital Acquisition Corp. - Units,Stock,True,2026-05-08,,,20cb45efe75f2e826591
 FIGXW,NASDAQ,FIGX Capital Acquisition Corp. - one-half of one redeemable warrant.,Stock,True,2026-05-08,,,c4758c4c734ae4bf317c
+FII,NASDAQ,REX FANG & Innovation Growth & Income ETF,ETF,True,2026-12-03,,,598464bdef9de3779150
 FIMU,NASDAQ,Fidelity Intermediate Municipal Income ETF,ETF,True,2026-06-18,,,1873bb9529df102e04d0
 FINW,NASDAQ,FinWise Bancorp - Common Stock,Stock,True,2026-05-08,,,48fe0d89e23f8cce9d5c
 FINX,NASDAQ,Global X FinTech ETF,ETF,True,2026-05-08,,,12a43b08fac982f7dd46
@@ -2783,7 +2789,7 @@ GPRO,NASDAQ,"GoPro, Inc. - Class A Common Stock",Stock,True,2026-05-08,,,f167c37
 GPT,NASDAQ,Intelligent Alpha Atlas ETF,ETF,True,2026-05-08,,,25107b9387f67c24f4f6
 GQQQ,NASDAQ,Astoria US Quality Growth Kings ETF,ETF,True,2026-05-08,,,0fe8baa677eebcf6773d
 GRAB,NASDAQ,Grab Holdings Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,32fb4e61c215bd9b1ce3
-GRABW,NASDAQ,Grab Holdings Limited - Warrant,Stock,True,2026-05-08,,,689480b94796ce98b5c9
+GRABW,NASDAQ,Grab Holdings Limited - Warrant,Stock,False,2026-05-08,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,689480b94796ce98b5c9
 GRAG,NASDAQ,Leverage Shares 2X Long GRAB Daily ETF,ETF,True,2026-05-08,,,09335bf4ff34f3ee0473
 GRAL,NASDAQ,"GRAIL, Inc. - Common Stock",Stock,True,2026-05-08,,,2ad04a122ddf53df6476
 GRAN,NASDAQ,Grande Group Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,ed37bcfe7a543d37e96b
@@ -3277,9 +3283,9 @@ IPVVW,NASDAQ,"InterPrivate Investment Partners V, Inc. - Warrants",Stock,True,20
 IPW,NASDAQ,iPower Inc. - Common Stock,Stock,True,2026-05-08,,,fba4095bfab51fb64412
 IPWR,NASDAQ,Ideal Power Inc. - Common Stock,Stock,True,2026-05-08,,,2d522dedc58ff3cc32b5
 IPX,NASDAQ,IperionX Limited - American Depositary Share,Stock,True,2026-05-08,,,9437529552f5c847c3e5
-IPXG,NASDAQ,Inection Point Acquisition Corp. VII - Class A Ordinary Shares,Stock,True,2026-08-28,,,d5c0a3ae167716972e22
-IPXGU,NASDAQ,Inection Point Acquisition Corp. VII - Unit,Stock,True,2026-08-28,,,5aeb34e402ee4d7a1b30
-IPXGW,NASDAQ,Inection Point Acquisition Corp. VII - Warrant,Stock,True,2026-08-28,,,f9e23d77b865afe44270
+IPXG,NASDAQ,Inection Point Acquisition Corp. VII - Class A Ordinary Shares,Stock,False,2026-08-28,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,d5c0a3ae167716972e22
+IPXGU,NASDAQ,Inection Point Acquisition Corp. VII - Unit,Stock,False,2026-08-28,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,5aeb34e402ee4d7a1b30
+IPXGW,NASDAQ,Inection Point Acquisition Corp. VII - Warrant,Stock,False,2026-08-28,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,f9e23d77b865afe44270
 IQ,NASDAQ,"iQIYI, Inc. - American Depositary Shares",Stock,True,2026-05-08,,,856a12b4252607ce9c7a
 IQGR,NASDAQ,Astoria International Quality Growth Kings ETF,ETF,True,2026-09-16,,,0bba08b2aa3955f4d5a7
 IQMX,NASDAQ,IQM Quantum Computers Oyj - American Depositary Shares,Stock,True,2026-07-02,,,4de15686b8e0f38a0caf
@@ -4151,6 +4157,7 @@ NCT,NASDAQ,Intercont (Cayman) Limited - Class A Ordinary shares,Stock,True,2026-
 NCTY,NASDAQ,The9 Limited - American Depository Shares,Stock,True,2026-05-08,,,a6546108e25ed36418b6
 NDAA,NASDAQ,Ned Davis Research 360 Dynamic Allocation ETF,ETF,True,2026-05-08,,,c99436f7333580ee0b82
 NDAQ,NASDAQ,"Nasdaq, Inc. - Common Stock",Stock,True,2026-05-08,,,481e15f34838a8dc5ba3
+NDII,NASDAQ,REX Nasdaq-100 Growth & Income ETF,ETF,True,2026-12-03,,,8bb164c84d15d4a1ac3d
 NDLS,NASDAQ,Noodles & Company - Class A Common Stock,Stock,True,2026-05-08,,,ee796051870a7defa97a
 NDRA,NASDAQ,ENDRA Life Sciences Inc. - Common Stock,Stock,True,2026-05-08,,,06b151f8513ab847a355
 NDSN,NASDAQ,Nordson Corporation - Common Stock,Stock,True,2026-05-08,,,e81d6cd369825a2bb428
@@ -4218,6 +4225,7 @@ NKLR,NASDAQ,Terra Innovatum Global N.V. - Ordinary shares,Stock,True,2026-05-08,
 NKSH,NASDAQ,"National Bankshares, Inc. - Common Stock",Stock,True,2026-05-08,,,a3487730150e97efd14d
 NKTR,NASDAQ,Nektar Therapeutics - Common Stock,Stock,True,2026-05-08,,,dd2a8819d92290496a83
 NKTX,NASDAQ,"Nkarta, Inc. - Common Stock",Stock,True,2026-05-08,,,677677461c0611110499
+NLST,NASDAQ,"Netlist, Inc. - Common Stock",Stock,True,2026-12-03,,,f4545064037510adb3ee
 NMAD,NASDAQ,"Nomad Power Solutions, Inc. - Common Stock",Stock,True,2026-07-06,,,7f3896d616db279286db
 NMFC,NASDAQ,New Mountain Finance Corporation - Common Stock,Stock,True,2026-05-08,,,9d2d611f1a10d1fce715
 NMFCZ,NASDAQ,New Mountain Finance Corporation - 8.250% Notes due 2028,Stock,True,2026-05-08,,,5b769bb66468e80fb04d
@@ -4669,6 +4677,7 @@ PEZ,NASDAQ,Invesco Dorsey Wright Consumer Cyclicals Momentum ETF,ETF,True,2026-0
 PFAI,NASDAQ,Pinnacle Food Group Limited - Class A Common Shares,Stock,True,2026-05-08,,,cb152f7289c0933ac508
 PFBC,NASDAQ,Preferred Bank - Common Stock,Stock,True,2026-05-08,,,958a6ab959bdf47fac78
 PFDE,NASDAQ,Pathfinder Disciplined US Equity ETF,ETF,True,2026-05-08,,,8db5aba9a5249a41087e
+PFDM,NASDAQ,Pathfinder Disciplined Midcap Equity ETF,ETF,True,2026-12-03,,,c59c20fa48cfdecd43fe
 PFF,NASDAQ,iShares Preferred and Income Securities ETF,ETF,True,2026-05-08,,,dace026b003f2d4b9acb
 PFG,NASDAQ,Principal Financial Group Inc - Common Stock,Stock,True,2026-05-08,,,6838f7cce8ff7a91e341
 PFI,NASDAQ,Invesco Dorsey Wright Financial Momentum ETF,ETF,True,2026-05-08,,,246b0bede1c3550d088b
@@ -4700,7 +4709,7 @@ PICS,NASDAQ,PicS N.V. - Class A Common Shares,Stock,True,2026-05-08,,,f4e21fa73e
 PID,NASDAQ,Invesco International Dividend Achievers ETF,ETF,True,2026-05-08,,,39c4ae9223c94d1a5ef0
 PIE,NASDAQ,Invesco Dorsey Wright Emerging Markets Momentum ETF,ETF,True,2026-05-08,,,cdc3917be2ab4b9aca96
 PIII,NASDAQ,P3 Health Partners Inc. - Class A Common Stock,Stock,True,2026-05-08,,,4c808858f062ab430885
-PIIIW,NASDAQ,P3 Health Partners Inc. - Warrant,Stock,True,2026-05-08,,,6cf635d048dcca8cc7e3
+PIIIW,NASDAQ,P3 Health Partners Inc. - Warrant,Stock,False,2026-05-08,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,6cf635d048dcca8cc7e3
 PIO,NASDAQ,Invesco Global Water ETF,ETF,True,2026-05-08,,,032acd6d3d46296f8c20
 PIVT,NASDAQ,VanEck Pivotal Trends ETF,ETF,True,2026-11-17,,,e8721d2b5678aad9d3ee
 PIZ,NASDAQ,Invesco Dorsey Wright Developed Markets Momentum ETF,ETF,True,2026-05-08,,,b41869ad7f9a9d1a7ee5
@@ -4841,7 +4850,7 @@ PSIX,NASDAQ,"Power Solutions International, Inc. - Common Stock",Stock,True,2026
 PSKY,NASDAQ,Paramount Skydance Corporation - Class B Common Stock,Stock,False,2026-05-08,2026-10-06,Other delisting reason: Details unavailable (source: FMP Delisted API),900290b1df15978d95ba
 PSL,NASDAQ,Invesco Dorsey Wright Consumer Staples Momentum ETF,ETF,True,2026-05-08,,,61a0c394420589de433c
 PSMT,NASDAQ,"PriceSmart, Inc. - Common Stock",Stock,True,2026-05-08,,,bbf45e020832961a99c2
-PSNL,NASDAQ,"Personalis, Inc. - Common Stock",Stock,True,2026-05-08,,,b502f1ea08bcb4c54282
+PSNL,NASDAQ,"Personalis, Inc. - Common Stock",Stock,False,2026-05-08,2026-12-03,Other delisting reason: Details unavailable (source: FMP Delisted API),b502f1ea08bcb4c54282
 PSNY,NASDAQ,Polestar Automotive Holding UK Limited - Class A ADS,Stock,True,2026-05-08,,,329501972ece135ea971
 PSNYW,NASDAQ,Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW),Stock,True,2026-05-08,,,a595bf5873d3e7a36733
 PSQL,NASDAQ,Pasqal Holding SA - Ordinary Shares,Stock,True,2026-08-28,,,902347ff2cef2191c472
@@ -5010,6 +5019,7 @@ RAAQU,NASDAQ,Real Asset Acquisition Corp. - Unit,Stock,False,2026-05-08,2026-07-
 RAAQW,NASDAQ,Real Asset Acquisition Corp. - Warrants,Stock,False,2026-05-08,2026-07-02,Missing from current NASDAQ source snapshot; reason unavailable,913d7ddc0f943d6493a4
 RACC,NASDAQ,Research Alliance Corporation III - Class A Ordinary Shares,Stock,True,2026-05-20,,,1bf14e315f8a71ec761b
 RACD,NASDAQ,Research Alliance Corporation IV - Class A Ordinary Shares,Stock,True,2026-07-13,,,ef272bb9dcc24210cdcd
+RACV,NASDAQ,Research Alliance Corporation V - Ordinary Shares,Stock,True,2026-12-03,,,55f186275077b3004714
 RADD,NASDAQ,AB US Research Advanced ETF,ETF,True,2026-10-26,,,bc3edb3e9a2a86331331
 RADX,NASDAQ,Radiopharm Theranostics Limited - American Depositary Shares,Stock,True,2026-05-08,,,d3422b00f3af21053771
 RAIL,NASDAQ,"Freightcar America, Inc. - Common Stock",Stock,True,2026-05-08,,,d4b7d82736bf54d0fa42
@@ -5445,7 +5455,7 @@ SLDB,NASDAQ,Solid Biosciences Inc. - Common Stock,Stock,True,2026-05-08,,,9a1bec
 SLDE,NASDAQ,"Slide Insurance Holdings, Inc. - Common Stock",Stock,True,2026-05-08,,,09f7f2f8f3c4f3f145cf
 SLDP,NASDAQ,"Solid Power, Inc. - Class A Common Stock",Stock,True,2026-05-08,,,b5988d8f6e4b4d63eeb1
 SLDPW,NASDAQ,"Solid Power, Inc. - Warrant",Stock,True,2026-05-08,,,7a83a0a89faa65e1f3d8
-SLE,NASDAQ,"Super League Enterprise, Inc. - Common Stock",Stock,True,2026-05-08,,,d0f1a46f52bcd9eedf52
+SLE,NASDAQ,"Super League Enterprise, Inc. - Common Stock",Stock,False,2026-05-08,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,d0f1a46f52bcd9eedf52
 SLGB,NASDAQ,Smart Logistics Global Limited - Ordinary Shares,Stock,False,2026-05-08,2026-07-10,Listing metadata changed,774a5a9c182b9775d56f
 SLGB,NASDAQ,Smart Logistics Global Limited - Class A Ordinary Shares,Stock,True,2026-07-10,,,e11798a39ae903ea8159
 SLGL,NASDAQ,Sol-Gel Technologies Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,33af98e68b56355aae4c
@@ -5658,6 +5668,7 @@ SUMAR,NASDAQ,SUMA Acquisition Corporation - Rights,Stock,True,2026-05-08,,,c249f
 SUMAU,NASDAQ,SUMA Acquisition Corporation - Units,Stock,True,2026-05-08,,,ad00e4aa83f216317cd5
 SUNE,NASDAQ,"SUNation Energy, Inc. - Common Stock",Stock,True,2026-05-08,,,29c6592ca1d0b2bd5cbf
 SUNS,NASDAQ,"Sunrise Realty Trust, Inc. - Common Stock",Stock,True,2026-05-08,,,7e69f33ea06e9a8c3900
+SUPA,NASDAQ,"Superplanet, Inc. - Common Stock",Stock,True,2026-12-03,,,a9c7528d76b788fde173
 SUPN,NASDAQ,"Supernus Pharmaceuticals, Inc. - Common Stock",Stock,False,2026-05-08,2026-11-03,Listing metadata changed,9c135d1d8a8b1b928328
 SUPN,NASDAQ,"Supernus, Inc. - Common Stock",Stock,True,2026-11-03,,,dff3c669dda0ee8ce385
 SUPP,NASDAQ,TCW Transform Supply Chain ETF,ETF,True,2026-05-08,,,e3c931aec0ca704d96a1
@@ -5790,7 +5801,7 @@ TDWDR,NASDAQ,Tailwind 2.0 Acquisition Corp. - Rights,Stock,True,2026-05-08,,,86b
 TDWDU,NASDAQ,Tailwind 2.0 Acquisition Corp. - Unit,Stock,True,2026-05-08,,,205cbb1bf6e98f85488d
 TEAD,NASDAQ,Teads Holding Co. - Common Stock,Stock,True,2026-05-08,,,a6e8428349fc932ff0c4
 TEAM,NASDAQ,Atlassian Corporation - Class A Common Stock,Stock,True,2026-05-08,,,372788e8eb81e668fc2c
-TECH,NASDAQ,Bio-Techne Corp - Common Stock,Stock,True,2026-05-08,,,d597db76e85e56464938
+TECH,NASDAQ,Bio-Techne Corp - Common Stock,Stock,False,2026-05-08,2026-12-03,Other delisting reason: Details unavailable (source: FMP Delisted API),d597db76e85e56464938
 TECX,NASDAQ,"Tectonic Therapeutic, Inc. - Common Stock",Stock,True,2026-05-08,,,ab128502b956d666d127
 TECY,NASDAQ,GraniteShares YieldBOOST Technology ETF,ETF,True,2026-05-08,,,1e21670e642792e53917
 TEKX,NASDAQ,State Street Galaxy Transformative Tech Accelerators ETF,ETF,True,2026-05-08,,,e2d3d6aef13e7dafa06f
@@ -6488,6 +6499,7 @@ XPEG,NASDAQ,Leverage Shares 2X Long XPEV Daily ETF,ETF,True,2026-05-08,,,f905695
 XPEL,NASDAQ,"XPEL, Inc. - Common Stock",Stock,True,2026-05-08,,,170bd676c89aae2b4587
 XPON,NASDAQ,Expion360 Inc. - Common Stock,Stock,False,2026-05-08,2026-08-28,Listing metadata changed,ac87aef6442baa796daa
 XPON,NASDAQ,"Expion Energy, Inc. - Common Stock",Stock,True,2026-08-28,,,aec10369a4438a90deef
+XPU,NASDAQ,KICK CPU Index ETF,ETF,True,2026-12-03,,,e8b0cf14e6bcd68ecc28
 XQQI,NASDAQ,NEOS Boosted Nasdaq-100 High Income ETF,ETF,True,2026-05-08,,,1c0158405ea36d940d24
 XRAY,NASDAQ,DENTSPLY SIRONA Inc. - Common Stock,Stock,True,2026-05-08,,,d76e4d089c9cd4694a85
 XRPC,NASDAQ,Canary XRP ETF,ETF,True,2026-05-08,,,137dcb3ed287b4be5a95
@@ -6678,7 +6690,7 @@ AEM,NYSE,Agnico Eagle Mines Limited Common Stock,Stock,True,2026-05-08,,,64ef201
 AEO,NYSE,"American Eagle Outfitters, Inc. Common Stock",Stock,True,2026-05-08,,,00eb5425b35f1259ddc9
 AER,NYSE,AerCap Holdings N.V. Ordinary Shares,Stock,True,2026-05-08,,,162f6058cd48e819738a
 AERO,NYSE,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",Stock,True,2026-05-08,,,c1d98e4743ba12a0dbbc
-AES,NYSE,The AES Corporation Common Stock,Stock,True,2026-05-08,,,4ab916956472350779b5
+AES,NYSE,The AES Corporation Common Stock,Stock,False,2026-05-08,2026-12-03,Missing from current NYSE source snapshot; reason unavailable,4ab916956472350779b5
 AESI,NYSE,Atlas Energy Solutions Inc. Common Stock,Stock,True,2026-05-08,,,02a1dae8b4835ab23dd1
 AEXA,NYSE,American Exceptionalism Acquisition Corp. A Class A Ordinary Shares,Stock,True,2026-05-08,,,73681aac89a29496aff5
 AFB,NYSE,AllianceBernstein National Municipal Income Fund Inc,Stock,True,2026-05-08,,,8fff6020751b4f31f5ec
@@ -7055,13 +7067,14 @@ BMNP,NYSE,"BitMine Immersion Technologies, Inc. 9.5% Series A Perpetual Preferre
 BMNR,NYSE,"BitMine Immersion Technologies, Inc. Common Stock",Stock,True,2026-05-08,,,a957ee6bbe09643728c7
 BMO,NYSE,Bank Of Montreal Common Stock,Stock,True,2026-05-08,,,081c4e42c414d091c025
 BMY,NYSE,Bristol-Myers Squibb Company Common Stock,Stock,True,2026-05-08,,,409b91f29750cd1e91ac
-BN,NYSE,Brookfield Corporation Class A Limited Voting Shares,Stock,True,2026-05-08,,,29a3bad907c8f89116e0
+BN,NYSE,Brookfield Corporation Class A Limited Voting Shares,Stock,False,2026-05-08,2026-12-03,Listing metadata changed,29a3bad907c8f89116e0
+BN,NYSE,Brookfield Corporation Ltd. Class A Limited Voting Shares,Stock,True,2026-12-03,,,774359e6ee91051604c1
 BNED,NYSE,"Barnes & Noble Education, Inc Common Stock",Stock,True,2026-05-08,,,fb1e0a2332b0de5135b4
 BNH,NYSE,"Brookfield Finance Inc. 4.625% Subordinated Notes due October 16, 2080",Stock,True,2026-05-08,,,77d8f96f308e8efb6b6b
 BNJ,NYSE,Brookfield Finance Inc. 4.50% Perpetual Subordinated Notes,Stock,True,2026-05-08,,,6f09cfcce364b44d7d7f
 BNL,NYSE,"Broadstone Net Lease, Inc. Common Stock",Stock,True,2026-05-08,,,462ff163f15fae8105fe
 BNS,NYSE,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,Stock,True,2026-05-08,,,58b919e7f8f85c20bc0a
-BNT,NYSE,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,Stock,True,2026-05-08,,,1241b1da6f05e7c8d959
+BNT,NYSE,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,Stock,False,2026-05-08,2026-12-03,Missing from current NYSE source snapshot; reason unavailable,1241b1da6f05e7c8d959
 BNY,NYSE,The Bank of New York Mellon Corporation Common Stock,Stock,True,2026-05-21,,,a111e114e42a04a612d7
 BNY$K,NYSE,"The Bank Of New York Mellon Corporation Depositary Shares, each representing a 1/4,000th interest in a share of Series K Noncumulative Perpetual Preferred Stock",Stock,True,2026-05-21,,,c815185487ce40d2b45b
 BOBS,NYSE,"Bob's Discount Furniture, Inc. Common Stock",Stock,True,2026-05-08,,,c728a4dc786888dd0e9e
@@ -8548,6 +8561,7 @@ NEU,NYSE,NewMarket Corp Common Stock,Stock,True,2026-05-08,,,ccbc4e6a54d31c81e33
 NEXA,NYSE,Nexa Resources S.A. Common Shares,Stock,True,2026-05-08,,,b8cddaf138651de23fed
 NFG,NYSE,National Fuel Gas Company Common Stock,Stock,True,2026-05-08,,,c7afd03ded8426c5fd4c
 NFJ,NYSE,"Virtus Dividend, Interest & Premium Strategy Fund Common Shares of Beneficial Interest",Stock,True,2026-05-08,,,bad7844a1d42a270b98d
+NG,NYSE,NovaGold Corp Voting Common Stock,Stock,True,2026-12-03,,,d014369cc70c8c04e43f
 NGG,NYSE,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",Stock,True,2026-05-08,,,9d99728443bbef33f8a7
 NGL,NYSE,NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests,Stock,True,2026-05-08,,,8c4dad2ea349c4830c3d
 NGL$B,NYSE,NGL ENERGY PARTNERS LP 9.00% Class B Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Units representing limited partnership interests,Stock,True,2026-05-08,,,10ac15f2863bf40d1bb0
@@ -8585,7 +8599,7 @@ NMR,NYSE,Nomura Holdings Inc ADR American Depositary Shares,Stock,True,2026-05-0
 NMS,NYSE,Nuveen Minnesota Quality Municipal Income Fund,Stock,True,2026-05-08,,,eade51595e684443e6ae
 NMT,NYSE,Nuveen Massachusetts Quality Municipal Income Fund Common Stock,Stock,True,2026-05-08,,,85edda166cb0625498ca
 NMZ,NYSE,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share",Stock,True,2026-05-08,,,f337d2222b36a7bb10c3
-NMZ.R,NYSE,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",Stock,True,2026-11-04,,,b28cc301b4e98d11ede0
+NMZ.R,NYSE,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",Stock,False,2026-11-04,2026-12-03,Missing from current NYSE source snapshot; reason unavailable,b28cc301b4e98d11ede0
 NMZ.V,NYSE,"Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights when issued",Stock,False,2026-11-02,2026-11-04,Missing from current NYSE source snapshot; reason unavailable,0111e3c3ec55c338caf4
 NNI,NYSE,"Nelnet, Inc. Common Stock",Stock,True,2026-05-08,,,26332e2082abfe9d6197
 NNN,NYSE,"NNN REIT, Inc. Common Stock",Stock,True,2026-05-08,,,ebec58bb5b8efc9b6fff
@@ -8638,7 +8652,8 @@ NUV,NYSE,"Nuveen Municipal Value Fund, Inc. Common Stock",Stock,True,2026-05-08,
 NUVB,NYSE,Nuvation Bio Inc. Class A Common Stock,Stock,True,2026-05-08,,,84b58858585580a22d11
 NUW,NYSE,Nuveen AMT-Free Municipal Value Fund,Stock,True,2026-05-08,,,235c20ac93e866e1bf3d
 NVG,NYSE,Nuveen AMT-Free Municipal Credit Income Fund,Stock,True,2026-05-08,,,39d5af8cebf61fc0565a
-NVGS,NYSE,Navigator Holdings Ltd. Ordinary Shares (Marshall Islands),Stock,True,2026-05-08,,,30c7060084443cf93a6a
+NVGS,NYSE,Navigator Holdings Ltd. Ordinary Shares (Marshall Islands),Stock,False,2026-05-08,2026-12-03,Listing metadata changed,30c7060084443cf93a6a
+NVGS,NYSE,Navigator Gas plc Ordinary Shares,Stock,True,2026-12-03,,,d9de62ce8243f3fdb28d
 NVO,NYSE,Novo Nordisk A/S Common Stock,Stock,True,2026-05-08,,,b273bd1be9776d6d5725
 NVR,NYSE,"NVR, Inc. Common Stock",Stock,True,2026-05-08,,,72baa1c23bae6243c2b2
 NVRI,NYSE,Enviri Corporation Common Stock,Stock,False,2026-05-08,2026-06-01,Missing from current NYSE source snapshot; reason unavailable,d20cb5db864935486c4e
@@ -8759,7 +8774,8 @@ PBI,NYSE,Pitney Bowes Inc. Common Stock,Stock,True,2026-05-08,,,480a0883fbf98016
 PBI$B,NYSE,Pitney Bowes Inc 6.70% Notes Due 2043,Stock,True,2026-05-08,,,afef4fb99a2314f01fa0
 PBR,NYSE,Petroleo Brasileiro S.A. Petrobras ADS,Stock,True,2026-05-08,,,9cb5782cfcb2bcbdc770
 PBR.A,NYSE,Petroleo Brasileiro S.A. Petrobras American Depositary Shares representing Preferred Shares,Stock,True,2026-05-08,,,84459aacdaabc9da40f0
-PBT,NYSE,Permian Basin Royalty Trust Common Stock,Stock,True,2026-05-08,,,da3488beaf3b1f6eb31d
+PBT,NYSE,Permian Basin Royalty Trust Common Stock,Stock,False,2026-05-08,2026-12-03,Listing metadata changed,da3488beaf3b1f6eb31d
+PBT,NYSE,"PBT Land and Minerals, Inc. Class A Common Stock",Stock,True,2026-12-03,,,5c34fc741f1efb7a07c3
 PCF,NYSE,High Income Securities Fund Common Stock,Stock,True,2026-05-08,,,a6aee6111dee9f6d1f6a
 PCG,NYSE,Pacific Gas & Electric Co. Common Stock,Stock,True,2026-05-08,,,38f4ec39ae5a759dbdc4
 PCG$X,NYSE,PG&E Corp 6.000% Series A Mandatory Convertible Preferred Stock,Stock,True,2026-05-08,,,30d6416774ef4f2fdeb4
@@ -9255,7 +9271,7 @@ SSB,NYSE,SouthState Bank Corporation Common Stock,Stock,True,2026-05-08,,,fe7dbe
 SSD,NYSE,"Simpson Manufacturing Company, Inc. Common Stock",Stock,True,2026-05-08,,,1cf6e532ba04fb09f2fa
 SSL,NYSE,Sasol Ltd. American Depositary Shares,Stock,True,2026-05-08,,,4fbf0ebad9ad7561e6bf
 SSMR,NYSE,Sunshine Silver Mining & Refining Company Common Stock,Stock,True,2026-06-04,,,9e1f1bfaa074466efa71
-SST,NYSE,"System1, Inc. Class A Common Stock",Stock,True,2026-05-08,,,2fac7e06bcdee574935d
+SST,NYSE,"System1, Inc. Class A Common Stock",Stock,False,2026-05-08,2026-12-03,Missing from current NYSE source snapshot; reason unavailable,2fac7e06bcdee574935d
 SSTK,NYSE,"Shutterstock, Inc. Common Stock",Stock,True,2026-05-08,,,63b1e421900fcdbfe2ef
 ST,NYSE,Sensata Technologies Holding plc Ordinary Shares,Stock,True,2026-05-08,,,d059886630cdb80ba431
 STAG,NYSE,"Stag Industrial, Inc. Common Stock",Stock,True,2026-05-08,,,75cb0b5e4d15a7b9e878
