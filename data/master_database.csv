@@ -1451,7 +1451,7 @@ CCFE,NASDAQ,Concourse Capital Focused Equity ETF,ETF,True,2026-05-08,,,5043d61b5
 CCG,NASDAQ,Cheche Group Inc. - Class A Ordinary Shares,Stock,True,2026-05-08,,,7bf0eae10233091197d9
 CCGWW,NASDAQ,Cheche Group Inc. - Warrant,Stock,True,2026-05-08,,,dfce57813253c3b075c1
 CCHH,NASDAQ,CCH Holdings Ltd - Ordinary Shares,Stock,False,2026-05-08,2026-05-11,Listing metadata changed,35f28c7e7751070c2a90
-CCHH,NASDAQ,CCH Holdings Ltd - Class A Ordinary Shares,Stock,True,2026-05-11,,,140c73c5e041f45e0df9
+CCHH,NASDAQ,CCH Holdings Ltd - Class A Ordinary Shares,Stock,False,2026-05-11,2026-12-04,Missing from current NASDAQ source snapshot; reason unavailable,140c73c5e041f45e0df9
 CCHP,NASDAQ,Global X China Semiconductor ETF,ETF,True,2026-11-18,,,759dad0b7829ea5b5caa
 CCII,NASDAQ,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,Stock,True,2026-05-08,,,0e3bd85718b45a3fc4d8
 CCIIU,NASDAQ,Cohen Circle Acquisition Corp. II - Unit,Stock,True,2026-05-08,,,027d51b686f6c060e30c
@@ -1712,7 +1712,7 @@ CPB,NASDAQ,The Campbell's Company - Common Stock,Stock,True,2026-05-08,,,aa2196a
 CPBI,NASDAQ,"Central Plains Bancshares, Inc. - Common Stock",Stock,True,2026-05-08,,,a5f51b67729c80cfd6b2
 CPHC,NASDAQ,Canterbury Park Holding Corporation - Common Stock,Stock,True,2026-05-08,,,e8f1ef6a5ffefdce36d1
 CPHY,NASDAQ,F/m Compoundr High Yield Bond ETF,ETF,False,2026-05-08,2026-11-24,Missing from current NASDAQ source snapshot; reason unavailable,d7232f98fd1b4288a3a2
-CPHY,NASDAQ,F/m Compoundr High Yield Bond ETF,ETF,True,2026-11-25,,,d7232f98fd1b4288a3a2
+CPHY,NASDAQ,F/m Compoundr High Yield Bond ETF,ETF,False,2026-11-25,2026-12-04,Other delisting reason: Details unavailable (source: FMP Delisted API),d7232f98fd1b4288a3a2
 CPIX,NASDAQ,Cumberland Pharmaceuticals Inc. - Common Stock,Stock,True,2026-05-08,,,64b26a305639191f01f9
 CPLS,NASDAQ,AB Core Plus Bond ETF,ETF,True,2026-05-08,,,36c1988f35e0f950cb4f
 CPOP,NASDAQ,"Pop Culture Group Co., Ltd - Class A Ordinary Shares",Stock,True,2026-05-08,,,9a3d797de838bc036552
@@ -2115,7 +2115,8 @@ EGHAR,NASDAQ,EGH Acquisition Corp. - rights,Stock,True,2026-05-08,,,547e09437d42
 EGHAU,NASDAQ,EGH Acquisition Corp. - Unit,Stock,True,2026-05-08,,,de7c111de51a2b37fb9c
 EGHT,NASDAQ,8x8 Inc - Common stock,Stock,True,2026-05-08,,,587d6a8ee33c0b4b8e06
 EH,NASDAQ,EHang Holdings Limited - ADS,Stock,True,2026-05-08,,,b0c64cc94d0565bcb368
-EHGO,NASDAQ,Eshallgo Inc. - Class A Ordinary Shares,Stock,True,2026-05-08,,,72e0146331f35e95cd0a
+EHGO,NASDAQ,Eshallgo Inc. - Class A Ordinary Shares,Stock,False,2026-05-08,2026-12-04,Listing metadata changed,72e0146331f35e95cd0a
+EHGO,NASDAQ,Eshallgo International Inc - Class A Ordinary Shares,Stock,True,2026-12-04,,,f021a110cebbe78ff723
 EHLD,NASDAQ,Euroholdings Ltd. - Common Stock,Stock,True,2026-05-08,,,54c965baf2cf164ca674
 EHLS,NASDAQ,Even Herd Long Short ETF,ETF,True,2026-05-08,,,96635917a33dd4785283
 EHTH,NASDAQ,"eHealth, Inc. - Common Stock",Stock,True,2026-05-08,,,36a2a4be700477db2bb0
@@ -2358,6 +2359,7 @@ FDT,NASDAQ,First Trust Developed Markets Ex-US AlphaDEX Fund,ETF,True,2026-05-08
 FDTS,NASDAQ,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,ETF,True,2026-05-08,,,515f7e16b6a2a201d8f9
 FDTX,NASDAQ,Fidelity Disruptive Technology ETF,ETF,True,2026-05-08,,,f491f08fed448b79d6f5
 FDUS,NASDAQ,Fidus Investment Corporation - Closed End Fund,Stock,True,2026-05-08,,,255cbfe7058b6c58a23f
+FDVS,NASDAQ,Foodverse Holding Limited - Class A Ordinary Shares,Stock,True,2026-12-04,,,3d860071273c89404cb2
 FEAM,NASDAQ,"5E Advanced Materials, Inc. - Common Stock",Stock,True,2026-05-08,,,8ebfe446df71c8c9a6c8
 FEAT,NASDAQ,YieldMax Dorsey Wright Featured 5 Income ETF,ETF,False,2026-05-08,2026-06-16,Missing from current NASDAQ source snapshot; reason unavailable,beee55e79dee9123e82b
 FEBO,NASDAQ,Fenbo Holdings Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,ca9e1260b5751982fcf1
@@ -4553,7 +4555,7 @@ OXLCM,NASDAQ,"Oxford Lane Capital Corp. - Preferred Stock Shares, 8.25% Series 2
 OXLCN,NASDAQ,Oxford Lane Capital Corp. - 7.125% Series 2029 Term Preferred Stock,Stock,True,2026-05-08,,,b45f55acf798aac34f5b
 OXLCO,NASDAQ,"Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",Stock,True,2026-05-08,,,84eea3832d10c297679f
 OXLCP,NASDAQ,Oxford Lane Capital Corp. - 6.25% Series 2027 Term Preferred Shares,Stock,False,2026-05-08,2026-06-01,Missing from current NASDAQ source snapshot; reason unavailable,4b17a846918865801a44
-OXLCZ,NASDAQ,Oxford Lane Capital Corp. - 5.00% Notes due 2027,Stock,True,2026-05-08,,,dce45fa999623a2dccc7
+OXLCZ,NASDAQ,Oxford Lane Capital Corp. - 5.00% Notes due 2027,Stock,False,2026-05-08,2026-12-04,Missing from current NASDAQ source snapshot; reason unavailable,dce45fa999623a2dccc7
 OXSQ,NASDAQ,Oxford Square Capital Corp. - Closed End Fund,Stock,True,2026-05-08,,,d51a7db34ec8d0ff5a2e
 OXSQG,NASDAQ,Oxford Square Capital Corp. - 5.50% Notes due 2028,Stock,True,2026-05-08,,,04f579e54e2cd0cd48b2
 OXSQH,NASDAQ,Oxford Square Capital Corp. - 7.75% Notes due 2030,Stock,True,2026-05-08,,,df0e1622b65f6f139b26
@@ -6932,7 +6934,7 @@ BARK,NYSE,"BARK, Inc. Class A Common Stock",Stock,True,2026-05-08,,,1a0569a8a755
 BAX,NYSE,Baxter International Inc. Common Stock,Stock,True,2026-05-08,,,44d38ad61358d1e18bed
 BB,NYSE,BlackBerry Limited Common Stock,Stock,True,2026-05-08,,,25ae78cfee124769de31
 BBAI,NYSE,"BigBear.ai, Inc. Common Stock",Stock,True,2026-05-08,,,a8afdf10f5b2c32b4393
-BBAI.W,NYSE,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",Stock,True,2026-05-08,,,cf02c3a745d2577078e6
+BBAI.W,NYSE,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",Stock,False,2026-05-08,2026-12-04,Missing from current NYSE source snapshot; reason unavailable,cf02c3a745d2577078e6
 BBAR,NYSE,Banco BBVA Argentina S.A. ADS,Stock,True,2026-05-08,,,844605f89c850e139b1a
 BBBY,NYSE,"Bed Bath & Beyond, Inc. Common Stock",Stock,False,2026-05-08,2026-08-17,Other delisting reason: Details unavailable (source: FMP Delisted API),ebe77fa17743a2704943
 BBBY.W,NYSE,"Bed Bath & Beyond, Inc. Warrants to Purchase Common Stock",Stock,False,2026-05-08,2026-08-17,Missing from current NYSE source snapshot; reason unavailable,9f0f893f3ad460c19e96
@@ -7894,8 +7896,8 @@ GPGI,NYSE,"GPGI, Inc. Class A Common Stock",Stock,True,2026-05-08,,,2c217716b5c4
 GPI,NYSE,"Group 1 Automotive, Inc. Common Stock",Stock,True,2026-05-08,,,1e65a7df3b9ad2243a59
 GPJA,NYSE,"Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077",Stock,True,2026-05-08,,,8e4d96168c88332acd75
 GPK,NYSE,Graphic Packaging Holding Company,Stock,True,2026-05-08,,,e54aad24c5b459d40e34
-GPMT,NYSE,Granite Point Mortgage Trust Inc. Common Stock,Stock,True,2026-05-08,,,d45018980b6af2939952
-GPMT$A,NYSE,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,Stock,True,2026-05-08,,,36e796c7104a25f015a4
+GPMT,NYSE,Granite Point Mortgage Trust Inc. Common Stock,Stock,False,2026-05-08,2026-12-04,Missing from current NYSE source snapshot; reason unavailable,d45018980b6af2939952
+GPMT$A,NYSE,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,Stock,False,2026-05-08,2026-12-04,Missing from current NYSE source snapshot; reason unavailable,36e796c7104a25f015a4
 GPN,NYSE,Global Payments Inc. Common Stock,Stock,True,2026-05-08,,,f5a9590267efbb3c5846
 GPOR,NYSE,Gulfport Energy Corporation Common Shares,Stock,True,2026-05-08,,,7db5916f27b1510b03a7
 GPRK,NYSE,Geopark Ltd Common Shares,Stock,True,2026-05-08,,,46339434743c316c28dc
@@ -8169,9 +8171,9 @@ KB,NYSE,KB Financial Group Inc,Stock,True,2026-05-08,,,fff80b187d034aa421a4
 KBDC,NYSE,"Kayne Anderson BDC, Inc. Common Stock",Stock,True,2026-05-08,,,540d2b3bbfcfecfdbd44
 KBH,NYSE,KB Home Common Stock,Stock,True,2026-05-08,,,ce19cde6c584730c46f3
 KBR,NYSE,"KBR, Inc. Common Stock",Stock,True,2026-05-08,,,2acf6884e114bca1991b
-KCA.U,NYSE,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",Stock,True,2026-05-08,,,113ac182a64382376f5d
-KCAC.U,NYSE,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",Stock,True,2026-05-08,,,849166ed93c92180e967
-KCAC.W,NYSE,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",Stock,True,2026-05-08,,,1e6aa083c7547e965a1e
+KCA.U,NYSE,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",Stock,False,2026-05-08,2026-12-04,Missing from current NYSE source snapshot; reason unavailable,113ac182a64382376f5d
+KCAC.U,NYSE,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",Stock,False,2026-05-08,2026-12-04,Missing from current NYSE source snapshot; reason unavailable,849166ed93c92180e967
+KCAC.W,NYSE,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",Stock,False,2026-05-08,2026-12-04,Missing from current NYSE source snapshot; reason unavailable,1e6aa083c7547e965a1e
 KD,NYSE,"Kyndryl Holdings, Inc. Common Stock",Stock,True,2026-05-08,,,c505a070d747da1ddda5
 KEN,NYSE,Kenon Holdings Ltd. Ordinary Shares,Stock,True,2026-05-08,,,7240ecd1349ac65d0a84
 KEP,NYSE,Korea Electric Power Corporation Common Stock,Stock,True,2026-05-08,,,50c71ce305c636baa292
@@ -8642,6 +8644,8 @@ NTEST,NYSE,NYSE Tick Pilot Test Sym-Control,Stock,True,2026-05-08,,,70b5cf5484c5
 NTEST.A,NYSE,NYSE Tick Pilot Test Sym-G1,Stock,True,2026-05-08,,,6c31a53dca40a7e1ecfe
 NTEST.B,NYSE,NYSE Tick Pilot Test Sym-G2,Stock,True,2026-05-08,,,c83985caf91d663619cd
 NTEST.C,NYSE,Tick Pilot Test C Common Stock,Stock,True,2026-05-08,,,ed1729d5fae0b969c906
+NTH,NYSE,"Nth Cycle Holdings, Inc. Common Stock",Stock,True,2026-12-04,,,49284aa5028bf6290ab2
+NTH.W,NYSE,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",Stock,True,2026-12-04,,,073ca2776efb94e3ee56
 NTR,NYSE,Nutrien Ltd. Common Shares,Stock,True,2026-05-08,,,01187b58201aa1a5a671
 NTST,NYSE,NetSTREIT Corp. Common Stock,Stock,True,2026-05-08,,,60b7c9149d945cd3d5ce
 NTZ,NYSE,"Natuzzi, S.p.A.",Stock,False,2026-05-08,2026-08-28,Missing from current NYSE source snapshot; reason unavailable,8801543f7337b71a7b82
@@ -9173,7 +9177,7 @@ SIG,NYSE,Signet Jewelers Limited Common Shares,Stock,True,2026-05-08,,,d8064b801
 SII,NYSE,Sprott Inc. Common Shares,Stock,True,2026-05-08,,,45c0fc08f894fe9d3f79
 SILA,NYSE,"Sila Realty Trust, Inc. Common Stock",Stock,False,2026-05-08,2026-07-01,Other delisting reason: Details unavailable (source: FMP Delisted API),8e7552042f3e5aced360
 SIND,NYSE,Sinda Ltd. Common Stock,Stock,True,2026-06-26,,,cb2b3ee3b90b58b15416
-SITC,NYSE,SITE Centers Corp. Common Stock,Stock,True,2026-05-08,,,5835e9570e6651f41a69
+SITC,NYSE,SITE Centers Corp. Common Stock,Stock,False,2026-05-08,2026-12-04,Missing from current NYSE source snapshot; reason unavailable,5835e9570e6651f41a69
 SITE,NYSE,"SiteOne Landscape Supply, Inc. Common Stock",Stock,True,2026-05-08,,,4036263e9eed8b96fd04
 SJM,NYSE,The J.M. Smucker Company Common Stock,Stock,True,2026-05-08,,,9d6826a13ab0dcd5d7a9
 SJT,NYSE,San Juan Basin Royalty Trust Common Stock,Stock,True,2026-05-08,,,14efdaf0e204533c4869

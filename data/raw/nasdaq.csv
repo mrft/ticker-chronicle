@@ -982,7 +982,6 @@ NASDAQ,CCEP,Coca-Cola Europacific Partners plc - Ordinary Shares,Stock,,nasdaq_t
 NASDAQ,CCFE,Concourse Capital Focused Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CCG,Cheche Group Inc. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CCGWW,Cheche Group Inc. - Warrant,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,CCHH,CCH Holdings Ltd - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CCHP,Global X China Semiconductor ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CCIIU,Cohen Circle Acquisition Corp. II - Unit,Stock,,nasdaq_trader_symbol_directory
@@ -1215,7 +1214,6 @@ NASDAQ,CPAG,F/m Compoundr U.S. Aggregate Bond ETF,ETF,,nasdaq_trader_symbol_dire
 NASDAQ,CPB,The Campbell's Company - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CPBI,"Central Plains Bancshares, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CPHC,Canterbury Park Holding Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,CPHY,F/m Compoundr High Yield Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CPIX,Cumberland Pharmaceuticals Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CPLS,AB Core Plus Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CPOP,"Pop Culture Group Co., Ltd - Class A Ordinary Shares",Stock,,nasdaq_trader_symbol_directory
@@ -1569,7 +1567,7 @@ NASDAQ,EGHAR,EGH Acquisition Corp. - rights,Stock,,nasdaq_trader_symbol_director
 NASDAQ,EGHAU,EGH Acquisition Corp. - Unit,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EGHT,8x8 Inc - Common stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EH,EHang Holdings Limited - ADS,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,EHGO,Eshallgo Inc. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,EHGO,Eshallgo International Inc - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EHLD,Euroholdings Ltd. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EHLS,Even Herd Long Short ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,EHTH,"eHealth, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1793,6 +1791,7 @@ NASDAQ,FDT,First Trust Developed Markets Ex-US AlphaDEX Fund,ETF,,nasdaq_trader_
 NASDAQ,FDTS,First Trust Developed Markets ex-US Small Cap AlphaDEX Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FDTX,Fidelity Disruptive Technology ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FDUS,Fidus Investment Corporation - Closed End Fund,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,FDVS,Foodverse Holding Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FEAM,"5E Advanced Materials, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FEBO,Fenbo Holdings Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FEIM,"Frequency Electronics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -3735,7 +3734,6 @@ NASDAQ,OXLCL,Oxford Lane Capital Corp. - 6.75% Notes due 2031,Stock,,nasdaq_trad
 NASDAQ,OXLCM,"Oxford Lane Capital Corp. - Preferred Stock Shares, 8.25% Series 2031",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OXLCN,Oxford Lane Capital Corp. - 7.125% Series 2029 Term Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OXLCO,"Oxford Lane Capital Corp. - Preferred Stock Shares, 6.00% Series 2029",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,OXLCZ,Oxford Lane Capital Corp. - 5.00% Notes due 2027,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OXSQ,Oxford Square Capital Corp. - Closed End Fund,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OXSQG,Oxford Square Capital Corp. - 5.50% Notes due 2028,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OXSQH,Oxford Square Capital Corp. - 7.75% Notes due 2030,Stock,,nasdaq_trader_symbol_directory

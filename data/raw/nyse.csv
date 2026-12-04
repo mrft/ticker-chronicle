@@ -282,7 +282,6 @@ NYSE,BARK,"BARK, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_director
 NYSE,BAX,Baxter International Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,BB,BlackBerry Limited Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,BBAI,"BigBear.ai, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,BBAI.W,"BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",Stock,,nasdaq_trader_symbol_directory
 NYSE,BBAR,Banco BBVA Argentina S.A. ADS,Stock,,nasdaq_trader_symbol_directory
 NYSE,BBD,Banco Bradesco Sa American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,BBDC,"Barings BDC, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1167,8 +1166,6 @@ NYSE,GPGI,"GPGI, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_director
 NYSE,GPI,"Group 1 Automotive, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,GPJA,"Georgia Power Company Series 2017A 5.00% Junior Subordinated Notes due October 1, 2077",Stock,,nasdaq_trader_symbol_directory
 NYSE,GPK,Graphic Packaging Holding Company,Stock,,nasdaq_trader_symbol_directory
-NYSE,GPMT,Granite Point Mortgage Trust Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,GPMT$A,Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,GPN,Global Payments Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,GPOR,Gulfport Energy Corporation Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,GPRK,Geopark Ltd Common Shares,Stock,,nasdaq_trader_symbol_directory
@@ -1426,9 +1423,6 @@ NYSE,KB,KB Financial Group Inc,Stock,,nasdaq_trader_symbol_directory
 NYSE,KBDC,"Kayne Anderson BDC, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,KBH,KB Home Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,KBR,"KBR, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,KCA.U,"Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",Stock,,nasdaq_trader_symbol_directory
-NYSE,KCAC.U,"Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",Stock,,nasdaq_trader_symbol_directory
-NYSE,KCAC.W,"Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",Stock,,nasdaq_trader_symbol_directory
 NYSE,KD,"Kyndryl Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,KEN,Kenon Holdings Ltd. Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,KEP,Korea Electric Power Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -1853,6 +1847,8 @@ NYSE,NTEST,NYSE Tick Pilot Test Sym-Control,Stock,,nasdaq_trader_symbol_director
 NYSE,NTEST.A,NYSE Tick Pilot Test Sym-G1,Stock,,nasdaq_trader_symbol_directory
 NYSE,NTEST.B,NYSE Tick Pilot Test Sym-G2,Stock,,nasdaq_trader_symbol_directory
 NYSE,NTEST.C,Tick Pilot Test C Common Stock,Stock,,nasdaq_trader_symbol_directory
+NYSE,NTH,"Nth Cycle Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
+NYSE,NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",Stock,,nasdaq_trader_symbol_directory
 NYSE,NTR,Nutrien Ltd. Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NTST,NetSTREIT Corp. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NU,Nu Holdings Ltd. Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -2345,7 +2341,6 @@ NYSE,SID,Companhia Siderurgica Nacional S.A. Common Stock,Stock,,nasdaq_trader_s
 NYSE,SIG,Signet Jewelers Limited Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,SII,Sprott Inc. Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,SIND,Sinda Ltd. Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,SITC,SITE Centers Corp. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,SITE,"SiteOne Landscape Supply, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SJM,The J.M. Smucker Company Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,SJT,San Juan Basin Royalty Trust Common Stock,Stock,,nasdaq_trader_symbol_directory
