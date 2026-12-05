@@ -1747,6 +1747,7 @@ NASDAQ,FBIZ,"First Business Financial Services, Inc. - Common Stock",Stock,,nasd
 NASDAQ,FBL,GraniteShares 2x Long META Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FBLA,"FB Bancorp, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FBLG,"FibroBiologics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,FBLLU,Football Manager SPAC Inc. - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FBNC,First Bancorp - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FBOT,Fidelity Disruptive Automation ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FBYD,"Falcon's Beyond Global, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -3676,7 +3677,7 @@ NASDAQ,OPI,Office Properties Income Trust - Common shares of beneficial interest
 NASDAQ,OPK,"Opko Health, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPNW,"OpenWorld, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPPJ,WisdomTree Japan Opportunities Fund,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,OPRA,Opera Limited - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,OPRA,Opera Limited - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPRT,Oportun Financial Corporation - common stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPRX,OptimizeRx Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OPTH,Optimi Health Corp. - Common Shares,Stock,,nasdaq_trader_symbol_directory

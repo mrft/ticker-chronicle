@@ -84,12 +84,6 @@ NYSE,AHL$F,"Aspen Insurance Holdings Limited Depositary Shares, each representin
 NYSE,AHR,"American Healthcare REIT, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,AHRT,"AH Realty Trust, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,AHRT$A,"AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,AHT,Ashford Hospitality Trust Inc Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,AHT$D,Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,AHT$F,Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,AHT$G,Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,AHT$H,Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,AHT$I,Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,AI,"C3.ai, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,AIG,"American International Group, Inc. New Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,AII,"American Integrity Insurance Group, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1390,7 +1384,7 @@ NYSE,JENA,Jena Acquisition Corporation II Class A Ordinary Shares,Stock,,nasdaq_
 NYSE,JENA.R,"Jena Acquisition Corporation II Rights, each right to acquire one-twentieth (1/20) of one Class A ordinary share",Stock,,nasdaq_trader_symbol_directory
 NYSE,JENA.U,"Jena Acquisition Corporation II Units, each consisting of one Class A ordinary share and one right",Stock,,nasdaq_trader_symbol_directory
 NYSE,JFR,Nuveen Floating Rate Income Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,JGH,Nuveen Global High Income Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
+NYSE,JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
 NYSE,JHI,John Hancock Investors Trust Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,JHS,John Hancock Income Securities Trust Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,JHX,James Hardie Industries plc. Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -1741,7 +1735,7 @@ NYSE,MZYX.U,"MOZAYYX Acquisition Corp. Units, each consisting of one Class A ord
 NYSE,MZYX.W,"MOZAYYX Acquisition Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50",Stock,,nasdaq_trader_symbol_directory
 NYSE,NABL,"N-able, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NAC,Nuveen California Quality Municipal Income Fund,Stock,,nasdaq_trader_symbol_directory
-NYSE,NAD,Nuveen Quality Municipal Income Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
+NYSE,NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
 NYSE,NAN,Nuveen New York Quality Municipal Income Fund Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NAT,Nordic American Tankers Limited Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NATL,NCR Atleos Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -1762,7 +1756,7 @@ NYSE,NDMO,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficia
 NYSE,NE,Noble Corporation plc A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NE.A,Noble Corporation plc Tranche 2 Warrants,Stock,,nasdaq_trader_symbol_directory
 NYSE,NE.W,Noble Corporation plc Tranche 1 Warrants,Stock,,nasdaq_trader_symbol_directory
-NYSE,NEA,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,Stock,,nasdaq_trader_symbol_directory
+NYSE,NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
 NYSE,NEE,"NextEra Energy, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NEE$N,"NextEra Energy Capital Holdings Inc. Series N Junior Subordinated Debentures due March 1, 2079",Stock,,nasdaq_trader_symbol_directory
 NYSE,NEE$S,"NextEra Energy, Inc. 7.299% Corporate Units",Stock,,nasdaq_trader_symbol_directory
@@ -1804,7 +1798,7 @@ NYSE,NMAI,Nuveen Multi-Asset Income Fund Common Shares of Beneficial Interest,St
 NYSE,NMAX,"Newsmax, Inc. Class B Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NMG,Nouveau Monde Graphite Inc. Common Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,NMI,"Nuveen Municipal Income Fund, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
+NYSE,NMI,"Nuveen Municipal High Income Fund, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NMM,Navios Maritime Partners LP Common Units Representing Limited Partner Interests,Stock,,nasdaq_trader_symbol_directory
 NYSE,NMR,Nomura Holdings Inc ADR American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NMS,Nuveen Minnesota Quality Municipal Income Fund,Stock,,nasdaq_trader_symbol_directory
@@ -1823,7 +1817,7 @@ NYSE,NOV,NOV Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NOW,"ServiceNow, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NP,Neptune Insurance Holdings Inc. Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NPB,"Northpointe Bancshares, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,NPCT,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
+NYSE,NPCT,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
 NYSE,NPFD,Nuveen Variable Rate Preferred & Income Fund Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NPK,"National Presto Industries, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,NPKI,NPK International Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory

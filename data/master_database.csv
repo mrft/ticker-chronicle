@@ -208,7 +208,7 @@ MTA,AMEX,Metalla Royalty & Streaming Ltd. Common Shares,Stock,True,2026-05-08,,,
 MTNB,AMEX,"Matinas Biopharma Holdings, Inc. Common Stock",Stock,True,2026-05-08,,,9e79f590f2aebfaf6b82
 MWG,AMEX,Multi Ways Holdings Limited Class A Ordinary Shares,Stock,True,2026-05-08,,,25f8116fb0d3808255cd
 MXC,AMEX,Mexco Energy Corporation Common Stock,Stock,True,2026-05-08,,,9be4de6233d775126850
-MYND,AMEX,"Mynd.ai, Inc. American Depositary Shares",Stock,True,2026-05-08,,,11bc9892ec6c496a02ed
+MYND,AMEX,"Mynd.ai, Inc. American Depositary Shares",Stock,False,2026-05-08,2026-12-05,Missing from current AMEX source snapshot; reason unavailable,11bc9892ec6c496a02ed
 MYO,AMEX,Myomo Inc. Common Stock,Stock,True,2026-05-08,,,e904c26275a1665ef9b8
 NAK,AMEX,"Northern Dynasty Minerals, Ltd. Common Stock",Stock,True,2026-05-08,,,eee24b8f82f650f5f0f1
 NBH,AMEX,Neuberger Municipal Fund Inc. Common Stock,Stock,True,2026-05-08,,,72a4e63d69d287e3126f
@@ -2311,6 +2311,7 @@ FBIZ,NASDAQ,"First Business Financial Services, Inc. - Common Stock",Stock,True,
 FBL,NASDAQ,GraniteShares 2x Long META Daily ETF,ETF,True,2026-05-08,,,2abb16a3e0d5b74ab3c3
 FBLA,NASDAQ,"FB Bancorp, Inc. - Common Stock",Stock,True,2026-05-08,,,8875fced57dfd2bcd108
 FBLG,NASDAQ,"FibroBiologics, Inc. - Common Stock",Stock,True,2026-05-08,,,f9f5182f148573a35c4a
+FBLLU,NASDAQ,Football Manager SPAC Inc. - Units,Stock,True,2026-12-05,,,f8b5c2d8c8a09a16a330
 FBNC,NASDAQ,First Bancorp - Common Stock,Stock,True,2026-05-08,,,591e34ad0504e08374aa
 FBOT,NASDAQ,Fidelity Disruptive Automation ETF,ETF,True,2026-05-08,,,15fc67254b3cbcb2a986
 FBRX,NASDAQ,"Forte Biosciences, Inc. - Common Stock",Stock,False,2026-05-08,2026-08-28,Missing from current NASDAQ source snapshot; reason unavailable,f9c86116b8570e9bebf5
@@ -4487,7 +4488,8 @@ OPI,NASDAQ,Office Properties Income Trust - Common shares of beneficial interest
 OPK,NASDAQ,"Opko Health, Inc. - Common Stock",Stock,True,2026-05-08,,,ecef345672a5a1b9328f
 OPNW,NASDAQ,"OpenWorld, Inc. - Common Stock",Stock,True,2026-10-01,,,165d5fb5e63ba583b9ad
 OPPJ,NASDAQ,WisdomTree Japan Opportunities Fund,ETF,True,2026-05-08,,,2bafe00ccbbfd196a20e
-OPRA,NASDAQ,Opera Limited - American Depositary Shares,Stock,True,2026-05-08,,,0fc71d7059eab5026dfe
+OPRA,NASDAQ,Opera Limited - American Depositary Shares,Stock,False,2026-05-08,2026-12-05,Listing metadata changed,0fc71d7059eab5026dfe
+OPRA,NASDAQ,Opera Limited - Ordinary Shares,Stock,True,2026-12-05,,,6939cc8bb7f6e875d8e4
 OPRT,NASDAQ,Oportun Financial Corporation - common stock,Stock,True,2026-05-08,,,7e72e243144fc7ba8045
 OPRX,NASDAQ,OptimizeRx Corporation - Common Stock,Stock,True,2026-05-08,,,a32fbb0dfbce10bbea2a
 OPTH,NASDAQ,Optimi Health Corp. - Common Shares,Stock,True,2026-05-20,,,4019b9edcc5e1fe460a7
@@ -6725,12 +6727,12 @@ AHL$F,NYSE,"Aspen Insurance Holdings Limited Depositary Shares, each representin
 AHR,NYSE,"American Healthcare REIT, Inc. Common Stock",Stock,True,2026-05-08,,,b940114b25a1fba50ae8
 AHRT,NYSE,"AH Realty Trust, Inc. Common Stock",Stock,True,2026-05-08,,,a7254becc7b233e65eda
 AHRT$A,NYSE,"AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock",Stock,True,2026-05-08,,,ab084affc38e6c8e8733
-AHT,NYSE,Ashford Hospitality Trust Inc Common Stock,Stock,True,2026-05-08,,,0a1f3036325c95795f51
-AHT$D,NYSE,Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock,Stock,True,2026-05-08,,,f075d580c1e5e61ed5e4
-AHT$F,NYSE,Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock,Stock,True,2026-05-08,,,9d7144930e24e922d22e
-AHT$G,NYSE,Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock,Stock,True,2026-05-08,,,adb57ca690032e5b3d1a
-AHT$H,NYSE,Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock,Stock,True,2026-05-08,,,2fdd1d496f8bb2c12601
-AHT$I,NYSE,Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock,Stock,True,2026-05-08,,,68d2c4806ac0b534f5a7
+AHT,NYSE,Ashford Hospitality Trust Inc Common Stock,Stock,False,2026-05-08,2026-12-05,Missing from current NYSE source snapshot; reason unavailable,0a1f3036325c95795f51
+AHT$D,NYSE,Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock,Stock,False,2026-05-08,2026-12-05,Missing from current NYSE source snapshot; reason unavailable,f075d580c1e5e61ed5e4
+AHT$F,NYSE,Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock,Stock,False,2026-05-08,2026-12-05,Missing from current NYSE source snapshot; reason unavailable,9d7144930e24e922d22e
+AHT$G,NYSE,Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock,Stock,False,2026-05-08,2026-12-05,Missing from current NYSE source snapshot; reason unavailable,adb57ca690032e5b3d1a
+AHT$H,NYSE,Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock,Stock,False,2026-05-08,2026-12-05,Missing from current NYSE source snapshot; reason unavailable,2fdd1d496f8bb2c12601
+AHT$I,NYSE,Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock,Stock,False,2026-05-08,2026-12-05,Missing from current NYSE source snapshot; reason unavailable,68d2c4806ac0b534f5a7
 AI,NYSE,"C3.ai, Inc. Class A Common Stock",Stock,True,2026-05-08,,,427f8784752f59a7c791
 AIG,NYSE,"American International Group, Inc. New Common Stock",Stock,True,2026-05-08,,,7f7714b5bb8881b1a792
 AII,NYSE,"American Integrity Insurance Group, Inc. Common Stock",Stock,True,2026-05-08,,,2a105399fae4bed0b077
@@ -8135,7 +8137,8 @@ JENA,NYSE,Jena Acquisition Corporation II Class A Ordinary Shares,Stock,True,202
 JENA.R,NYSE,"Jena Acquisition Corporation II Rights, each right to acquire one-twentieth (1/20) of one Class A ordinary share",Stock,True,2026-05-08,,,d29fbec8a9683ee303bb
 JENA.U,NYSE,"Jena Acquisition Corporation II Units, each consisting of one Class A ordinary share and one right",Stock,True,2026-05-08,,,8c23e7531c7858c74cca
 JFR,NYSE,Nuveen Floating Rate Income Fund Common Stock,Stock,True,2026-05-08,,,0b21c75d97cf7866b5c0
-JGH,NYSE,Nuveen Global High Income Fund Common Shares of Beneficial Interest,Stock,True,2026-05-08,,,5469c5ebd4fcf598a74b
+JGH,NYSE,Nuveen Global High Income Fund Common Shares of Beneficial Interest,Stock,False,2026-05-08,2026-12-05,Listing metadata changed,5469c5ebd4fcf598a74b
+JGH,NYSE,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,Stock,True,2026-12-05,,,fa4677fff6db48c7bd4a
 JHG,NYSE,Janus Henderson Group plc Ordinary Shares,Stock,False,2026-05-08,2026-07-01,Other delisting reason: Details unavailable (source: FMP Delisted API),5b17a83608f0f336be0d
 JHI,NYSE,John Hancock Investors Trust Common Stock,Stock,True,2026-05-08,,,b0a02dedb5bbc08f03b2
 JHS,NYSE,John Hancock Income Securities Trust Common Stock,Stock,True,2026-05-08,,,ea3966c7839e58791bcf
@@ -8527,7 +8530,8 @@ MZYX.U,NYSE,"MOZAYYX Acquisition Corp. Units, each consisting of one Class A ord
 MZYX.W,NYSE,"MOZAYYX Acquisition Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50",Stock,True,2026-05-08,,,571a6c11371c936d3a04
 NABL,NYSE,"N-able, Inc. Common Stock",Stock,True,2026-05-08,,,712126f90aad0b99cc60
 NAC,NYSE,Nuveen California Quality Municipal Income Fund,Stock,True,2026-05-08,,,3b76d67ae0f09d974598
-NAD,NYSE,Nuveen Quality Municipal Income Fund Common Stock,Stock,True,2026-05-08,,,6827e8a1a49e357a39ea
+NAD,NYSE,Nuveen Quality Municipal Income Fund Common Stock,Stock,False,2026-05-08,2026-12-05,Listing metadata changed,6827e8a1a49e357a39ea
+NAD,NYSE,Nuveen Municipal Income Fund Shares of Beneficial Interest,Stock,True,2026-12-05,,,0306d310a1a244ace3d6
 NAN,NYSE,Nuveen New York Quality Municipal Income Fund Common Stock,Stock,True,2026-05-08,,,a32843f1d11dfd85cbfe
 NAT,NYSE,Nordic American Tankers Limited Common Stock,Stock,True,2026-05-08,,,a657e2da7ec3438e9641
 NATL,NYSE,NCR Atleos Corporation Common Stock,Stock,True,2026-05-08,,,e5fd494e1bf5aa799ff0
@@ -8549,7 +8553,8 @@ NDMO,NYSE,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficia
 NE,NYSE,Noble Corporation plc A Ordinary Shares,Stock,True,2026-05-08,,,d8b1206857ca6dd0fff4
 NE.A,NYSE,Noble Corporation plc Tranche 2 Warrants,Stock,True,2026-05-08,,,4f023e22e8932c098998
 NE.W,NYSE,Noble Corporation plc Tranche 1 Warrants,Stock,True,2026-05-08,,,1d1f40e44a0b095703c8
-NEA,NYSE,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,Stock,True,2026-05-08,,,42a821f7530ffbbc5e09
+NEA,NYSE,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,Stock,False,2026-05-08,2026-12-05,Listing metadata changed,42a821f7530ffbbc5e09
+NEA,NYSE,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,Stock,True,2026-12-05,,,220d449e676570fe4c05
 NEE,NYSE,"NextEra Energy, Inc. Common Stock",Stock,True,2026-05-08,,,75ab6163720996e675f4
 NEE$N,NYSE,"NextEra Energy Capital Holdings Inc. Series N Junior Subordinated Debentures due March 1, 2079",Stock,True,2026-05-08,,,e331208f60c8e957baaf
 NEE$S,NYSE,"NextEra Energy, Inc. 7.299% Corporate Units",Stock,True,2026-05-08,,,92227de4151a0ffba768
@@ -8595,7 +8600,8 @@ NMCO,NYSE,Nuveen Municipal Credit Opportunities Fund Common Shares,Stock,True,20
 NMCO.R,NYSE,"Nuveen Municipal Credit Opportunities Fund Rights (expiring October 7, 2026) Rights",Stock,False,2026-09-10,2026-10-07,Missing from current NYSE source snapshot; reason unavailable,7356186e053c2b0f2cea
 NMCO.V,NYSE,"Nuveen Municipal Credit Opportunities Fund Rights (expiring October 7, 2026) Rights when issued",Stock,False,2026-09-04,2026-09-10,Missing from current NYSE source snapshot; reason unavailable,9f2edde93ce01fa5a4ce
 NMG,NYSE,Nouveau Monde Graphite Inc. Common Shares,Stock,True,2026-05-08,,,702934985ead708445ca
-NMI,NYSE,"Nuveen Municipal Income Fund, Inc. Common Stock",Stock,True,2026-05-08,,,eada02b5fc0b9f15991c
+NMI,NYSE,"Nuveen Municipal Income Fund, Inc. Common Stock",Stock,False,2026-05-08,2026-12-05,Listing metadata changed,eada02b5fc0b9f15991c
+NMI,NYSE,"Nuveen Municipal High Income Fund, Inc. Common Stock",Stock,True,2026-12-05,,,d64b5265f18b07b852a4
 NMM,NYSE,Navios Maritime Partners LP Common Units Representing Limited Partner Interests,Stock,True,2026-05-08,,,914fc77af5b5f49b19b7
 NMR,NYSE,Nomura Holdings Inc ADR American Depositary Shares,Stock,True,2026-05-08,,,89488319ffec261f32c5
 NMS,NYSE,Nuveen Minnesota Quality Municipal Income Fund,Stock,True,2026-05-08,,,eade51595e684443e6ae
@@ -8617,7 +8623,8 @@ NOV,NYSE,NOV Inc. Common Stock,Stock,True,2026-05-08,,,626a94439ab8178b8511
 NOW,NYSE,"ServiceNow, Inc. Common Stock",Stock,True,2026-05-08,,,cba216aff31c4bdc3771
 NP,NYSE,Neptune Insurance Holdings Inc. Class A Common Stock,Stock,True,2026-05-08,,,e8d5ec79086ef294c7cf
 NPB,NYSE,"Northpointe Bancshares, Inc. Common Stock",Stock,True,2026-05-08,,,9c499b1b59cc6bac9f2b
-NPCT,NYSE,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,Stock,True,2026-05-08,,,912e447a88eac0dde955
+NPCT,NYSE,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,Stock,False,2026-05-08,2026-12-05,Listing metadata changed,912e447a88eac0dde955
+NPCT,NYSE,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,Stock,True,2026-12-05,,,add5262ea0921a83fe58
 NPFD,NYSE,Nuveen Variable Rate Preferred & Income Fund Common Shares,Stock,True,2026-05-08,,,9e2414414bbf83166061
 NPK,NYSE,"National Presto Industries, Inc. Common Stock",Stock,True,2026-05-08,,,66138081c91b7b339784
 NPKI,NYSE,NPK International Inc. Common Stock,Stock,True,2026-05-08,,,fe2b9fb7608f74ddc4fa
