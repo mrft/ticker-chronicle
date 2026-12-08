@@ -209,6 +209,7 @@ MTNB,AMEX,"Matinas Biopharma Holdings, Inc. Common Stock",Stock,True,2026-05-08,
 MWG,AMEX,Multi Ways Holdings Limited Class A Ordinary Shares,Stock,True,2026-05-08,,,25f8116fb0d3808255cd
 MXC,AMEX,Mexco Energy Corporation Common Stock,Stock,True,2026-05-08,,,9be4de6233d775126850
 MYND,AMEX,"Mynd.ai, Inc. American Depositary Shares",Stock,False,2026-05-08,2026-12-05,Missing from current AMEX source snapshot; reason unavailable,11bc9892ec6c496a02ed
+MYND,AMEX,"Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",Stock,True,2026-12-08,,,0443e4f78ebcb7314668
 MYO,AMEX,Myomo Inc. Common Stock,Stock,True,2026-05-08,,,e904c26275a1665ef9b8
 NAK,AMEX,"Northern Dynasty Minerals, Ltd. Common Stock",Stock,True,2026-05-08,,,eee24b8f82f650f5f0f1
 NBH,AMEX,Neuberger Municipal Fund Inc. Common Stock,Stock,True,2026-05-08,,,72a4e63d69d287e3126f
@@ -518,9 +519,9 @@ AFBI,NASDAQ,"Affinity Bancshares, Inc. - Common Stock",Stock,False,2026-05-08,20
 AFCG,NASDAQ,Advanced Flower Capital Inc. - Common Stock,Stock,True,2026-05-08,,,cd0a3b5aa03c1d3482cd
 AFDM,NASDAQ,First Trust Active Factor International ETF,ETF,True,2026-09-14,,,072fbb67074d8878bf20
 AFEM,NASDAQ,First Trust Active Factor Emerging Markets ETF,ETF,True,2026-09-14,,,0669f4b1a2c22070c19d
-AFJK,NASDAQ,"Aimei Health Technology Co., Ltd - Ordinary Share",Stock,True,2026-05-08,,,16dedcbf165486de09cc
-AFJKR,NASDAQ,"Aimei Health Technology Co., Ltd - Right",Stock,True,2026-05-08,,,5ad9cd12a5b4ef196d4e
-AFJKU,NASDAQ,"Aimei Health Technology Co., Ltd - Unit",Stock,True,2026-05-08,,,59afb1ab4bc480d10e65
+AFJK,NASDAQ,"Aimei Health Technology Co., Ltd - Ordinary Share",Stock,False,2026-05-08,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,16dedcbf165486de09cc
+AFJKR,NASDAQ,"Aimei Health Technology Co., Ltd - Right",Stock,False,2026-05-08,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,5ad9cd12a5b4ef196d4e
+AFJKU,NASDAQ,"Aimei Health Technology Co., Ltd - Unit",Stock,False,2026-05-08,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,59afb1ab4bc480d10e65
 AFOS,NASDAQ,ARS Focused Opportunity Strategy ETF,ETF,True,2026-05-08,,,3bc4951abf610e6a32b0
 AFRI,NASDAQ,Forafric Global PLC - Ordinary Shares,Stock,True,2026-05-08,,,ae24addc59efcc3a54fc
 AFRIW,NASDAQ,Forafric Global PLC - Warrants,Stock,True,2026-05-08,,,4bf00dc41370f318b5ab
@@ -1072,7 +1073,7 @@ BESO,NASDAQ,GSR Crypto Core3 ETF,ETF,True,2026-05-08,,,b47f9509daf413e1f047
 BETR,NASDAQ,Better Home & Finance Holding Company - Class A Common Stock,Stock,True,2026-05-08,,,3a999829de3211401e15
 BETRW,NASDAQ,Better Home & Finance Holding Company - Warrant,Stock,True,2026-05-08,,,dc170739855e4319277e
 BFC,NASDAQ,Bank First Corporation - Common Stock,Stock,True,2026-05-08,,,fc7918e47644c573323f
-BFLR,NASDAQ,"BlueFlare, Inc. - Common Stock",Stock,True,2026-11-25,,,57f0c211ae4056dd45cb
+BFLR,NASDAQ,"BlueFlare, Inc. - Common Stock",Stock,False,2026-11-25,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,57f0c211ae4056dd45cb
 BFLX,NASDAQ,iShares Flexible Equity Active ETF,ETF,True,2026-05-20,,,b21da23974a01c457bf6
 BFRG,NASDAQ,"Bullfrog AI Holdings, Inc. - Common Stock",Stock,True,2026-05-08,,,fecd82085d69fae957fb
 BFRGW,NASDAQ,"Bullfrog AI Holdings, Inc. - Warrants",Stock,True,2026-05-08,,,e6b95f5332dd53d90bf5
@@ -2563,7 +2564,7 @@ FTHA,NASDAQ,Forefront Tech Holdings Acquisition Corp - Class A Ordinary Shares,S
 FTHAU,NASDAQ,Forefront Tech Holdings Acquisition Corp - Unit,Stock,True,2026-05-08,,,3e68a411217f6ee77551
 FTHAW,NASDAQ,Forefront Tech Holdings Acquisition Corp - Warrant,Stock,True,2026-06-22,,,727f8b5ae6b7ff9dd12d
 FTHI,NASDAQ,First Trust BuyWrite Income ETF,ETF,True,2026-05-08,,,668bc341019dcec502ab
-FTHM,NASDAQ,Fathom Holdings Inc. - Common Stock,Stock,True,2026-05-08,,,e4714dee899b0517f9cb
+FTHM,NASDAQ,Fathom Holdings Inc. - Common Stock,Stock,False,2026-05-08,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,e4714dee899b0517f9cb
 FTLF,NASDAQ,"FitLife Brands, Inc. - Common Stock",Stock,True,2026-05-08,,,8dbd1ff0d17975bb00b8
 FTNT,NASDAQ,"Fortinet, Inc. - Common Stock",Stock,True,2026-05-08,,,c9d206396361feaebe73
 FTQI,NASDAQ,First Trust Nasdaq BuyWrite Income ETF,ETF,True,2026-05-08,,,6148c230de70e9ef9ee1
@@ -3363,7 +3364,7 @@ JAPN,NASDAQ,Horizon Kinetics Japan Owner Operator ETF,ETF,True,2026-05-08,,,1f84
 JATT,NASDAQ,JATT II Acquisition Corp - Ordinary Shares,Stock,True,2026-05-08,,,cb72dca78efc73120dae
 JAZZ,NASDAQ,Jazz Pharmaceuticals plc - Ordinary Shares,Stock,True,2026-05-08,,,59e9873a6e6e67de9cff
 JBDI,NASDAQ,JBDI Holdings Limited - Ordinary Shares,Stock,False,2026-05-08,2026-11-02,Listing metadata changed,ad8a3117c7551a4cf49a
-JBDI,NASDAQ,JBDI Holdings Limited - Class A Ordinary Shares,Stock,True,2026-11-02,,,b65c74537736b3f97c76
+JBDI,NASDAQ,JBDI Holdings Limited - Class A Ordinary Shares,Stock,False,2026-11-02,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,b65c74537736b3f97c76
 JBHT,NASDAQ,"J.B. Hunt Transport Services, Inc. - Common Stock",Stock,True,2026-05-08,,,a2e96dd6294f1d8e6bac
 JBIO,NASDAQ,"Jade Biosciences, Inc. - Common Stock",Stock,True,2026-05-08,,,46ecbb71fb8371de1a42
 JBLU,NASDAQ,JetBlue Airways Corporation - Common Stock,Stock,True,2026-05-08,,,e9642d9bc4c79ff6f2ce
@@ -3517,7 +3518,8 @@ KRNY,NASDAQ,Kearny Financial - Common Stock,Stock,True,2026-05-08,,,bbc305a9ae71
 KROP,NASDAQ,Global X AgTech & Food Innovation ETF,ETF,True,2026-05-08,,,04d5e5b7bf293606e5c2
 KROS,NASDAQ,"Keros Therapeutics, Inc. - common stock",Stock,True,2026-05-08,,,658f883c1bb39842929f
 KRRO,NASDAQ,"Korro Bio, Inc. - Common Stock",Stock,True,2026-05-08,,,6378a93e0b07461ff125
-KRSA,NASDAQ,"Korsana Biosciences, Inc. - Common Stock",Stock,True,2026-09-09,,,e8debda81beced0f73b2
+KRSA,NASDAQ,"Korsana Biosciences, Inc. - Common Stock",Stock,False,2026-09-09,2026-12-08,Listing metadata changed,e8debda81beced0f73b2
+KRSA,NASDAQ,"Korsana Biosciences, Inc. - Ordinary Shares",Stock,True,2026-12-08,,,8c0730849b758e229cbb
 KRT,NASDAQ,Karat Packaging Inc. - Common Stock,Stock,True,2026-05-08,,,f4d537265cd42ef4c55d
 KRUS,NASDAQ,"Kura Sushi USA, Inc. - Class A Common Stock",Stock,True,2026-05-08,,,6db96e78c70086edca2b
 KRYS,NASDAQ,"Krystal Biotech, Inc. - Common Stock",Stock,True,2026-05-08,,,bec732b022f429c3a7f5
@@ -4451,8 +4453,9 @@ OMCL,NASDAQ,"Omnicell, Inc. - Common Stock",Stock,True,2026-05-08,,,845eca312782
 OMDA,NASDAQ,"Omada Health, Inc. - Common Stock",Stock,True,2026-05-08,,,fe99c6e8904362a19e49
 OMER,NASDAQ,Omeros Corporation - Common Stock,Stock,True,2026-05-08,,,582317cfde7d58e01850
 OMEX,NASDAQ,"Odyssey Marine Exploration, Inc. - Common Stock",Stock,True,2026-05-08,,,ccc3d63c8d54d0f541f5
-OMH,NASDAQ,Ohmyhome Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,4e902b965255a66d55c1
+OMH,NASDAQ,Ohmyhome Limited - Class A Ordinary Shares,Stock,False,2026-05-08,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,4e902b965255a66d55c1
 OMSE,NASDAQ,OMS Energy Technologies Inc. - Ordinary Shares,Stock,True,2026-05-08,,,0b3dfe1b4e79d69f0b2d
+OMSW,NASDAQ,Ohmyswift Limited - Class A Ordinary Shares,Stock,True,2026-12-08,,,4a54f06c7fa30ceaf877
 ON,NASDAQ,ON Semiconductor Corporation - Common Stock,Stock,True,2026-05-08,,,22cf3e6103e39042bbda
 ONB,NASDAQ,Old National Bancorp - Common Stock,Stock,True,2026-05-08,,,3533b6a86f7af08204f6
 ONBPO,NASDAQ,"Old National Bancorp - Depositary Shares, Each Representing a 1/40th Interest in a Share of Series C Preferred Stock",Stock,True,2026-05-08,,,f43adf55fa665116c0f0
@@ -5458,7 +5461,7 @@ SLBT,NASDAQ,SL Science Holding Limited - Ordinary Shares,Stock,True,2026-06-15,,
 SLDB,NASDAQ,Solid Biosciences Inc. - Common Stock,Stock,True,2026-05-08,,,9a1bec93785480b0c210
 SLDE,NASDAQ,"Slide Insurance Holdings, Inc. - Common Stock",Stock,True,2026-05-08,,,09f7f2f8f3c4f3f145cf
 SLDP,NASDAQ,"Solid Power, Inc. - Class A Common Stock",Stock,True,2026-05-08,,,b5988d8f6e4b4d63eeb1
-SLDPW,NASDAQ,"Solid Power, Inc. - Warrant",Stock,True,2026-05-08,,,7a83a0a89faa65e1f3d8
+SLDPW,NASDAQ,"Solid Power, Inc. - Warrant",Stock,False,2026-05-08,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,7a83a0a89faa65e1f3d8
 SLE,NASDAQ,"Super League Enterprise, Inc. - Common Stock",Stock,False,2026-05-08,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,d0f1a46f52bcd9eedf52
 SLGB,NASDAQ,Smart Logistics Global Limited - Ordinary Shares,Stock,False,2026-05-08,2026-07-10,Listing metadata changed,774a5a9c182b9775d56f
 SLGB,NASDAQ,Smart Logistics Global Limited - Class A Ordinary Shares,Stock,True,2026-07-10,,,e11798a39ae903ea8159
@@ -5823,7 +5826,7 @@ TFGZ,NASDAQ,Thornburg Focus Growth Fund,ETF,True,2026-05-08,,,d225859e0b8855858c
 TFNS,NASDAQ,T. Rowe Price Financials ETF,ETF,True,2026-05-08,,,fd9937ae8e10864fe06f
 TFSL,NASDAQ,TFS Financial Corporation - Common Stock,Stock,True,2026-05-08,,,1a5982451cfd60f7dc4d
 TGHL,NASDAQ,The GrowHub Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,5f366363fc0bc2bfb6a4
-TGL,NASDAQ,Treasure Global Inc. - Common Stock,Stock,True,2026-05-08,,,64d3dc02246e3d71d735
+TGL,NASDAQ,Treasure Global Inc. - Common Stock,Stock,False,2026-05-08,2026-12-08,Other delisting reason: Details unavailable (source: FMP Delisted API),64d3dc02246e3d71d735
 TGRZ,NASDAQ,China AI Tigers LLM ETF,ETF,True,2026-08-26,,,3c52d5e59570f994d5ce
 TGTX,NASDAQ,"TG Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,1a7b4c5d98ce7fb85257
 TH,NASDAQ,Target Hospitality Corp. - Common Stock,Stock,True,2026-05-08,,,8f4c7234283263427bca
@@ -5975,6 +5978,7 @@ TSDD,NASDAQ,GraniteShares 2x Short TSLA Daily ETF,ETF,True,2026-05-08,,,0d2f6d67
 TSEE,NASDAQ,T. Rowe Price Small Cap ETF,ETF,True,2026-09-17,,,62702f325c322cdf6856
 TSEL,NASDAQ,Touchstone Sands Capital US Select Growth ETF,ETF,True,2026-05-08,,,c24c944b905b8b00f2e4
 TSEM,NASDAQ,Tower Semiconductor Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,f0e1261a88e84fdc1432
+TSGB,NASDAQ,Treasure Global Inc. - Common Stock,Stock,True,2026-12-08,,,64d3dc02246e3d71d735
 TSHA,NASDAQ,"Taysha Gene Therapies, Inc. - Common Stock",Stock,True,2026-05-08,,,b0bc811b221406af643d
 TSIE,NASDAQ,Thrivent Securitized Income ETF,ETF,True,2026-10-21,,,d2f7333a59f3e915b510
 TSL,NASDAQ,GraniteShares 1.25x Long TSLA Daily ETF,ETF,True,2026-05-08,,,0fdee2f8b963c235ce62
@@ -6635,6 +6639,7 @@ ZXYZ.A,NASDAQ,Nasdaq Symbology Test Common Stock,Stock,True,2026-05-08,,,cad8669
 ZXZZT,NASDAQ,NASDAQ TEST STOCK,Stock,True,2026-05-08,,,efd70b566d21ce30012a
 ZYBT,NASDAQ,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,a6d6ba36e12f6fde9a29
 ZYME,NASDAQ,Zymeworks Inc. - Common Stock,Stock,True,2026-05-08,,,31502e4d1105beca52ab
+ZYMX,NASDAQ,JBDI Holdings Limited - Class A Ordinary Shares,Stock,True,2026-12-08,,,b65c74537736b3f97c76
 ZYN,NASDAQ,PTL LTD - Class A Ordinary Shares,Stock,True,2026-11-13,,,8b70778342cca3aa6251
 A,NYSE,"Agilent Technologies, Inc. Common Stock",Stock,True,2026-05-08,,,d01e8cf537eac6e34990
 AA,NYSE,Alcoa Corporation Common Stock,Stock,True,2026-05-08,,,af6ab8a6bd9068361d8a
@@ -9213,6 +9218,7 @@ SM,NYSE,SM Energy Company Common Stock,Stock,True,2026-05-08,,,392b770ded5d4b0cf
 SMA,NYSE,"SmartStop Self Storage REIT, Inc. Common Stock",Stock,True,2026-05-08,,,2671a760f76b638d89f9
 SMBK,NYSE,"SmartFinancial, Inc. Common Stock",Stock,True,2026-05-08,,,4541b15a56581c122c9d
 SMC,NYSE,Summit Midstream Corporation Common Stock,Stock,True,2026-05-08,,,81b4116091e904ba426c
+SMDS,NYSE,"DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",Stock,True,2026-12-08,,,4d9fd0433538b359f4a7
 SMFG,NYSE,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),Stock,True,2026-05-08,,,34a18b5fa65758757b39
 SMG,NYSE,Scotts Miracle-Gro Company (The) Common Stock,Stock,True,2026-05-08,,,b05d2be3eb2643038e61
 SMHI,NYSE,SEACOR Marine Holdings Inc. Common Stock,Stock,True,2026-05-08,,,8a587984406c123911e2

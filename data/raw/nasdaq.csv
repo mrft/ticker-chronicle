@@ -146,9 +146,6 @@ NASDAQ,AEYE,"AudioEye, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_director
 NASDAQ,AFCG,Advanced Flower Capital Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AFDM,First Trust Active Factor International ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AFEM,First Trust Active Factor Emerging Markets ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,AFJK,"Aimei Health Technology Co., Ltd - Ordinary Share",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,AFJKR,"Aimei Health Technology Co., Ltd - Right",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,AFJKU,"Aimei Health Technology Co., Ltd - Unit",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AFOS,ARS Focused Opportunity Strategy ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AFRI,Forafric Global PLC - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AFRIW,Forafric Global PLC - Warrants,Stock,,nasdaq_trader_symbol_directory
@@ -637,7 +634,6 @@ NASDAQ,BESO,GSR Crypto Core3 ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BETR,Better Home & Finance Holding Company - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BETRW,Better Home & Finance Holding Company - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BFC,Bank First Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,BFLR,"BlueFlare, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BFLX,iShares Flexible Equity Active ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BFRG,"Bullfrog AI Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BFRGW,"Bullfrog AI Holdings, Inc. - Warrants",Stock,,nasdaq_trader_symbol_directory
@@ -1971,7 +1967,6 @@ NASDAQ,FTHA,Forefront Tech Holdings Acquisition Corp - Class A Ordinary Shares,S
 NASDAQ,FTHAU,Forefront Tech Holdings Acquisition Corp - Unit,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FTHAW,Forefront Tech Holdings Acquisition Corp - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FTHI,First Trust BuyWrite Income ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,FTHM,Fathom Holdings Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FTLF,"FitLife Brands, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FTNT,"Fortinet, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FTQI,First Trust Nasdaq BuyWrite Income ETF,ETF,,nasdaq_trader_symbol_directory
@@ -2689,7 +2684,6 @@ NASDAQ,JANX,"Janux Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbo
 NASDAQ,JAPN,Horizon Kinetics Japan Owner Operator ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,JATT,JATT II Acquisition Corp - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,JBDI,JBDI Holdings Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JBIO,"Jade Biosciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JBLU,JetBlue Airways Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -2817,7 +2811,7 @@ NASDAQ,KRNY,Kearny Financial - Common Stock,Stock,,nasdaq_trader_symbol_director
 NASDAQ,KROP,Global X AgTech & Food Innovation ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,KROS,"Keros Therapeutics, Inc. - common stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KRRO,"Korro Bio, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,KRSA,"Korsana Biosciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,KRSA,"Korsana Biosciences, Inc. - Ordinary Shares",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KRT,Karat Packaging Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KRUS,"Kura Sushi USA, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KRYS,"Krystal Biotech, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -3645,8 +3639,8 @@ NASDAQ,OMCL,"Omnicell, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_director
 NASDAQ,OMDA,"Omada Health, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OMER,Omeros Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,OMH,Ohmyhome Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OMSE,OMS Energy Technologies Inc. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,OMSW,Ohmyswift Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ON,ON Semiconductor Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ONB,Old National Bancorp - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ONBPO,"Old National Bancorp - Depositary Shares, Each Representing a 1/40th Interest in a Share of Series C Preferred Stock",Stock,,nasdaq_trader_symbol_directory
@@ -4553,7 +4547,6 @@ NASDAQ,SLBT,SL Science Holding Limited - Ordinary Shares,Stock,,nasdaq_trader_sy
 NASDAQ,SLDB,Solid Biosciences Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLDE,"Slide Insurance Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLDP,"Solid Power, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SLDPW,"Solid Power, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLGB,Smart Logistics Global Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLM,SLM Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -4873,7 +4866,6 @@ NASDAQ,TFGZ,Thornburg Focus Growth Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TFNS,T. Rowe Price Financials ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TFSL,TFS Financial Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TGHL,The GrowHub Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,TGL,Treasure Global Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TGRZ,China AI Tigers LLM ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TGTX,"TG Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TH,Target Hospitality Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -5014,6 +5006,7 @@ NASDAQ,TSDD,GraniteShares 2x Short TSLA Daily ETF,ETF,,nasdaq_trader_symbol_dire
 NASDAQ,TSEE,T. Rowe Price Small Cap ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TSEL,Touchstone Sands Capital US Select Growth ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TSEM,Tower Semiconductor Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,TSGB,Treasure Global Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TSHA,"Taysha Gene Therapies, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TSIE,Thrivent Securitized Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TSL,GraniteShares 1.25x Long TSLA Daily ETF,ETF,,nasdaq_trader_symbol_directory
@@ -5602,4 +5595,5 @@ NASDAQ,ZXYZ.A,Nasdaq Symbology Test Common Stock,Stock,,nasdaq_trader_symbol_dir
 NASDAQ,ZXZZT,NASDAQ TEST STOCK,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZYME,Zymeworks Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,ZYMX,JBDI Holdings Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ZYN,PTL LTD - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
