@@ -855,9 +855,9 @@ ASML,NASDAQ,ASML Holding N.V. - New York Registry Shares,Stock,True,2026-05-08,,
 ASMU,NASDAQ,Direxion Daily ASML Bull 2X ETF,ETF,True,2026-05-08,,,6206e98b056cc9e7d451
 ASND,NASDAQ,Ascendis Pharma A/S - Ordinary Share,Stock,True,2026-05-08,,,a3b6dc9c019378b57d2b
 ASO,NASDAQ,"Academy Sports and Outdoors, Inc. - Common Stock",Stock,True,2026-05-08,,,f738ddea5df441ffba4c
-ASPC,NASDAQ,A SPAC III Acquisition Corp. - Class A Ordinary Shares,Stock,True,2026-05-08,,,3f67803c28883ae250b9
-ASPCR,NASDAQ,A SPAC III Acquisition Corp. - Right,Stock,True,2026-05-08,,,f4f62636d2acc66c9421
-ASPCU,NASDAQ,A SPAC III Acquisition Corp. - Unit,Stock,True,2026-05-08,,,fe27121dbd2f8234f483
+ASPC,NASDAQ,A SPAC III Acquisition Corp. - Class A Ordinary Shares,Stock,False,2026-05-08,2026-12-09,Missing from current NASDAQ source snapshot; reason unavailable,3f67803c28883ae250b9
+ASPCR,NASDAQ,A SPAC III Acquisition Corp. - Right,Stock,False,2026-05-08,2026-12-09,Missing from current NASDAQ source snapshot; reason unavailable,f4f62636d2acc66c9421
+ASPCU,NASDAQ,A SPAC III Acquisition Corp. - Unit,Stock,False,2026-05-08,2026-12-09,Missing from current NASDAQ source snapshot; reason unavailable,fe27121dbd2f8234f483
 ASPE,NASDAQ,"Aspen Neuroscience, Inc. - Common Stock",Stock,True,2026-10-30,,,ccc10f1a11da3f2d73a3
 ASPI,NASDAQ,ASP Isotopes Inc. - Common Stock,Stock,True,2026-05-08,,,292523d319cfab6d3b70
 ASPS,NASDAQ,Altisource Portfolio Solutions S.A. - Common Stock,Stock,True,2026-05-08,,,863542ade8e43946dcca
@@ -1158,7 +1158,8 @@ BLKB,NASDAQ,"Blackbaud, Inc. - Common Stock",Stock,True,2026-05-08,,,5e940be0aad
 BLLN,NASDAQ,"BillionToOne, Inc. - Class A common stock",Stock,True,2026-05-08,,,e07575e1da498beb6a02
 BLMN,NASDAQ,"Bloomin' Brands, Inc. - Common Stock",Stock,True,2026-05-08,,,10687e071698603c42f9
 BLNE,NASDAQ,"Beeline Holdings, Inc. - Common Stock",Stock,True,2026-05-08,,,83aa0fa854e0c5a54598
-BLNK,NASDAQ,Blink Charging Co. - Common Stock,Stock,True,2026-05-08,,,d5251d9a5e68b36dbff3
+BLNK,NASDAQ,Blink Charging Co. - Common Stock,Stock,False,2026-05-08,2026-12-09,Listing metadata changed,d5251d9a5e68b36dbff3
+BLNK,NASDAQ,Blink Energy Co. - Common Stock,Stock,True,2026-12-09,,,3f066d607e14c808c4a2
 BLRK,NASDAQ,Bluerock Acquisition Corp. - Class A Ordinary Shares,Stock,True,2026-05-08,,,7d1fbb88b5a61c08fcc6
 BLRKU,NASDAQ,Bluerock Acquisition Corp. - Units,Stock,True,2026-05-08,,,b0adb2431122a91e0e14
 BLRKW,NASDAQ,Bluerock Acquisition Corp. - Warrants,Stock,True,2026-05-08,,,4d3e4750b237541283dd
@@ -2281,11 +2282,13 @@ EXYNW,NASDAQ,"Exyn Technologies, Inc. - Warrant",Stock,True,2026-05-15,,,8e8f7d8
 EYE,NASDAQ,"National Vision Holdings, Inc. - Common Stock",Stock,True,2026-05-08,,,b4982a2617c781c63f26
 EYEG,NASDAQ,AB Corporate Bond ETF,ETF,True,2026-05-08,,,09ee7deb477a326d1e8b
 EYPT,NASDAQ,"EyePoint, Inc. - Common Stock",Stock,True,2026-05-08,,,ead2652176eb87ee2baa
+EZAI,NASDAQ,AlphaDroid NextGen Defensive Momentum ETF,ETF,True,2026-12-09,,,6e675e6983245f0c7472
 EZGO,NASDAQ,EZGO Technologies Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,8dbbe7654f81f4d1428a
 EZMO,NASDAQ,AlphaDroid Broad Markets Momentum ETF,ETF,True,2026-05-08,,,0d7de5b06af1c5938321
 EZPW,NASDAQ,"EZCORP, Inc. - Class A Non-Voting Common Stock",Stock,True,2026-05-08,,,a13fb10b0adaf2575fe6
 EZRA,NASDAQ,"Reliance Global Group, Inc. - Common Stock",Stock,False,2026-05-08,2026-11-10,Other delisting reason: Details unavailable (source: FMP Delisted API),43f75c393a88c1147f85
 EZRO,NASDAQ,AlphaDroid Defensive Sector Rotation ETF,ETF,True,2026-05-08,,,612dddc3b056340248d8
+EZSX,NASDAQ,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF,ETF,True,2026-12-09,,,32ed422724f0f0a7bfb1
 FA,NASDAQ,First Advantage Corporation - Common Stock,Stock,True,2026-05-08,,,25392897d7c594e6d0db
 FAAA,NASDAQ,Fidelity AAA CLO ETF,ETF,True,2026-05-08,,,a852b6ea8d800b439a23
 FAAR,NASDAQ,First Trust Alternative Absolute Return Strategy ETF,ETF,True,2026-05-08,,,88a05644b02864f54078
@@ -3361,7 +3364,7 @@ JAGX,NASDAQ,"Jaguar Health, Inc. - Common Stock",Stock,True,2026-05-08,,,67a1334
 JAKK,NASDAQ,"JAKKS Pacific, Inc. - Common Stock",Stock,True,2026-05-08,,,6a373935b850f3f4229f
 JANX,NASDAQ,"Janux Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,df50555ed6899bc9993f
 JAPN,NASDAQ,Horizon Kinetics Japan Owner Operator ETF,ETF,True,2026-05-08,,,1f8444ca1afb1ad89f99
-JATT,NASDAQ,JATT II Acquisition Corp - Ordinary Shares,Stock,True,2026-05-08,,,cb72dca78efc73120dae
+JATT,NASDAQ,JATT II Acquisition Corp - Ordinary Shares,Stock,False,2026-05-08,2026-12-09,Missing from current NASDAQ source snapshot; reason unavailable,cb72dca78efc73120dae
 JAZZ,NASDAQ,Jazz Pharmaceuticals plc - Ordinary Shares,Stock,True,2026-05-08,,,59e9873a6e6e67de9cff
 JBDI,NASDAQ,JBDI Holdings Limited - Ordinary Shares,Stock,False,2026-05-08,2026-11-02,Listing metadata changed,ad8a3117c7551a4cf49a
 JBDI,NASDAQ,JBDI Holdings Limited - Class A Ordinary Shares,Stock,False,2026-11-02,2026-12-08,Missing from current NASDAQ source snapshot; reason unavailable,b65c74537736b3f97c76
@@ -3549,7 +3552,7 @@ KYNB,NASDAQ,"Kyntra Bio, Inc. - Common Stock",Stock,True,2026-05-08,,,07f88082f1
 KYTX,NASDAQ,"Kyverna Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,21b240a2f7540c9a0de9
 KZIA,NASDAQ,Kazia Therapeutics Limited - American Depositary Shares,Stock,True,2026-05-08,,,9b15f9dae70266d3697c
 KZR,NASDAQ,"Kezar Life Sciences, Inc. - Common Stock",Stock,False,2026-05-08,2026-05-12,Missing from current NASDAQ source snapshot; reason unavailable,6d2ff68e890d0d23efa9
-LAB,NASDAQ,Standard BioTools Inc. - Common Stock,Stock,True,2026-05-08,,,25934205d577e29c1abe
+LAB,NASDAQ,Standard BioTools Inc. - Common Stock,Stock,False,2026-05-08,2026-12-09,Missing from current NASDAQ source snapshot; reason unavailable,25934205d577e29c1abe
 LABT,NASDAQ,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,Stock,True,2026-05-08,,,769b2b5173c00afc3581
 LACG,NASDAQ,Leverage Shares 2X Long LAC Daily ETF,ETF,False,2026-05-08,2026-07-29,Missing from current NASDAQ source snapshot; reason unavailable,bbbc7f0ddf2129e9915d
 LAES,NASDAQ,SEALSQ Corp - Ordinary Shares,Stock,True,2026-05-08,,,a1232442e77d3170e730
@@ -5147,6 +5150,7 @@ RING,NASDAQ,iShares MSCI Global Gold Miners ETF,ETF,True,2026-05-08,,,390c44659f
 RINT,NASDAQ,Russell Investments International Developed Equity ETF,ETF,True,2026-05-08,,,1e91888644148c9c2bf1
 RIOT,NASDAQ,"Riot Platforms, Inc. - Common Stock",Stock,True,2026-05-08,,,bd6b55eb5ccf97dfb891
 RITR,NASDAQ,Reitar Logtech Holdings Limited - Ordinary shares,Stock,False,2026-05-08,2026-09-17,Missing from current NASDAQ source snapshot; reason unavailable,dcfca599d136057db5cf
+RITR,NASDAQ,Reitar Logtech Holdings Limited - Class A Ordinary Shares,Stock,True,2026-12-09,,,e2d398e24a43c7a164b3
 RIVN,NASDAQ,"Rivian Automotive, Inc. - Class A Common Stock",Stock,True,2026-05-08,,,ea8418d369f3203b9c41
 RJET,NASDAQ,Republic Airways Holdings Inc. - Common Stock,Stock,True,2026-05-08,,,887b9f985529c778d849
 RKDA,NASDAQ,"Arcadia Biosciences, Inc. - Common Stock",Stock,True,2026-05-08,,,0516ead56f9f697ebcbe
@@ -5942,6 +5946,7 @@ TRIN,NASDAQ,Trinity Capital Inc. - Common Stock,Stock,False,2026-05-08,2026-07-2
 TRINI,NASDAQ,Trinity Capital Inc. - 7.875% Notes Due 2029,Stock,False,2026-05-08,2026-07-27,Missing from current NASDAQ source snapshot; reason unavailable,d797c86345e09a6c98f0
 TRINZ,NASDAQ,Trinity Capital Inc. - 7.875% Notes due 2029,Stock,False,2026-05-08,2026-07-27,Missing from current NASDAQ source snapshot; reason unavailable,d797c86345e09a6c98f0
 TRIP,NASDAQ,"TripAdvisor, Inc. - Common Stock",Stock,True,2026-05-08,,,0a1555de889fa176e825
+TRLN,NASDAQ,"Treeline Biosciences, Inc. - Common Stock",Stock,True,2026-12-09,,,011f98338bcce1d1791f
 TRMB,NASDAQ,Trimble Inc. - Common Stock,Stock,True,2026-05-08,,,6d0d9eca26631111a9b4
 TRMD,NASDAQ,TORM plc - Class A Common Stock,Stock,True,2026-05-08,,,52a1d61eda70ce6f8784
 TRMK,NASDAQ,Trustmark Corporation - Common Stock,Stock,True,2026-05-08,,,555a580a9f8136e4d7d2

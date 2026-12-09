@@ -441,9 +441,6 @@ NASDAQ,ASML,ASML Holding N.V. - New York Registry Shares,Stock,,nasdaq_trader_sy
 NASDAQ,ASMU,Direxion Daily ASML Bull 2X ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ASND,Ascendis Pharma A/S - Ordinary Share,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ASO,"Academy Sports and Outdoors, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ASPC,A SPAC III Acquisition Corp. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ASPCR,A SPAC III Acquisition Corp. - Right,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ASPCU,A SPAC III Acquisition Corp. - Unit,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ASPE,"Aspen Neuroscience, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ASPI,ASP Isotopes Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ASPS,Altisource Portfolio Solutions S.A. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -710,7 +707,7 @@ NASDAQ,BLKB,"Blackbaud, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directo
 NASDAQ,BLLN,"BillionToOne, Inc. - Class A common stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BLMN,"Bloomin' Brands, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BLNE,"Beeline Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,BLNK,Blink Charging Co. - Common Stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,BLNK,Blink Energy Co. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BLRK,Bluerock Acquisition Corp. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BLRKU,Bluerock Acquisition Corp. - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BLRKW,Bluerock Acquisition Corp. - Warrants,Stock,,nasdaq_trader_symbol_directory
@@ -1713,10 +1710,12 @@ NASDAQ,EXYNW,"Exyn Technologies, Inc. - Warrant",Stock,,nasdaq_trader_symbol_dir
 NASDAQ,EYE,"National Vision Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EYEG,AB Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,EYPT,"EyePoint, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,EZAI,AlphaDroid NextGen Defensive Momentum ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,EZGO,EZGO Technologies Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EZMO,AlphaDroid Broad Markets Momentum ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,EZPW,"EZCORP, Inc. - Class A Non-Voting Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EZRO,AlphaDroid Defensive Sector Rotation ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,EZSX,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FA,First Advantage Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FAAA,Fidelity AAA CLO ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FAAR,First Trust Alternative Absolute Return Strategy ETF,ETF,,nasdaq_trader_symbol_directory
@@ -2682,7 +2681,6 @@ NASDAQ,JAGX,"Jaguar Health, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_dir
 NASDAQ,JAKK,"JAKKS Pacific, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JANX,"Janux Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JAPN,Horizon Kinetics Japan Owner Operator ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,JATT,JATT II Acquisition Corp - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JBIO,"Jade Biosciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -2834,7 +2832,6 @@ NASDAQ,KYMR,"Kymera Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symb
 NASDAQ,KYNB,"Kyntra Bio, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KYTX,"Kyverna Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KZIA,Kazia Therapeutics Limited - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,LAB,Standard BioTools Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LABT,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LAES,SEALSQ Corp - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LAFA,LaFayette Acquisition Corp. - Ordinary Share,Stock,,nasdaq_trader_symbol_directory
@@ -4265,6 +4262,7 @@ NASDAQ,RIME,"Algorhythm Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symb
 NASDAQ,RING,iShares MSCI Global Gold Miners ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RINT,Russell Investments International Developed Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RIOT,"Riot Platforms, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,RITR,Reitar Logtech Holdings Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RIVN,"Rivian Automotive, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RJET,Republic Airways Holdings Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RKDA,"Arcadia Biosciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -4970,6 +4968,7 @@ NASDAQ,TRGSU,TRG Latin America Acquisitions Corp. - Units,Stock,,nasdaq_trader_s
 NASDAQ,TRI,Thomson Reuters Corp - Common Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRIB,Trinity Biotech plc - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRIP,"TripAdvisor, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,TRLN,"Treeline Biosciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRMB,Trimble Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRMD,TORM plc - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRMK,Trustmark Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
