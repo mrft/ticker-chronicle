@@ -350,6 +350,7 @@ NASDAQ,ANTX,"AN2 Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_
 NASDAQ,ANTY,ProShares UltraShort Anthropic,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ANV,GraniteShares Autocallable NVDA ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AOHY,Angel Oak High Yield Opportunities ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,AOMC,American Ocean Minerals Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AOSL,Alpha and Omega Semiconductor Limited - Common Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AOTG,AOT Growth and Innovation ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AOUT,"American Outdoor Brands, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -651,6 +652,8 @@ NASDAQ,BGMS,"Bio Green Med Solution, Inc. - Common Stock",Stock,,nasdaq_trader_s
 NASDAQ,BGRN,iShares USD Green Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BGRO,iShares Large Cap Growth Active ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BGUS,Baillie Gifford U.S. Equity Growth ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,BHAI,BHAV Acquisition Corp II - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,BHAIR,BHAV Acquisition Corp II - Rights,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BHAIU,BHAV Acquisition Corp II - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BHAV,BHAV Acquisition Corp - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BHAVR,BHAV Acquisition Corp - Rights,Stock,,nasdaq_trader_symbol_directory
@@ -908,6 +911,7 @@ NASDAQ,CADL,"Candel Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symb
 NASDAQ,CAE,CAE Inc - Common Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CAES,"Cantor Equity Partners VII, Inc. - Class A Ordinary Shares",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CAFG,Pacer US Small Cap Cash Cows Growth Leaders ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,CAGQ,Calamos Nasdaq Autocallable Growth ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CAI,"Caris Life Sciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CAII,Collective Acquisition Corp. II - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CAIIU,Collective Acquisition Corp. II - Units,Stock,,nasdaq_trader_symbol_directory
@@ -980,6 +984,7 @@ NASDAQ,CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,Stock,,n
 NASDAQ,CCIIU,Cohen Circle Acquisition Corp. II - Unit,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CCIIW,Cohen Circle Acquisition Corp. II - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CCLD,"CareCloud, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,CCLO,Carbon Collective Long Horizon Core Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CCML,Roundhill MLCC & Electronic Components ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CCNE,CNB Financial Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CCNEP,"CNB Financial Corporation - Depositary shares, each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed- Rate Non-Cumulative Perpetual Preferred Stock",Stock,,nasdaq_trader_symbol_directory
@@ -3291,7 +3296,6 @@ NASDAQ,MWH,"SOLV Energy, Inc. - Class A common stock",Stock,,nasdaq_trader_symbo
 NASDAQ,MWYN,"Marwynn Holdings, Inc. - Common stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MXCT,"MaxCyte, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MXL,"MaxLinear, Inc - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,MYCF,State Street My2026 Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MYCG,State Street My2027 Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MYCH,State Street My2028 Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MYCI,State Street My2029 Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
@@ -3310,7 +3314,6 @@ NASDAQ,MYHC,State Street My2029 High Yield Corporate Bond ETF,ETF,,nasdaq_trader
 NASDAQ,MYHD,State Street My2030 High Yield Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MYHE,State Street My2031 High Yield Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MYHF,State Street My2032 High Yield Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,MYMF,State Street My2026 Municipal Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MYMG,State Street My2027 Municipal Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MYMH,State Street My2028 Municipal Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MYMI,State Street My2029 Municipal Bond ETF,ETF,,nasdaq_trader_symbol_directory
@@ -3328,6 +3331,7 @@ NASDAQ,MYXXW,Maywood Acquisition Corp. 2 - Warrants,Stock,,nasdaq_trader_symbol_
 NASDAQ,MZTI,The Marzetti Company - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NA,Nano Labs Ltd - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NAAS,NaaS Technology Inc. - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,NACB,"National Capital Bancorp, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NAGE,"Niagen Bioscience, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NAII,"Natural Alternatives International, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NAKA,Nakamoto Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -3635,7 +3639,6 @@ NASDAQ,OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C.V. - American Depos
 NASDAQ,OMCL,"Omnicell, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OMDA,"Omada Health, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OMER,Omeros Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OMSE,OMS Energy Technologies Inc. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OMSW,Ohmyswift Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ON,ON Semiconductor Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -4315,7 +4318,6 @@ NASDAQ,ROST,"Ross Stores, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_direc
 NASDAQ,RPAY,Repay Holdings Corporation - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RPD,"Rapid7, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RPGL,Republic Power Group Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,RPID,"Rapid Micro Biosystems, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RPRX,Royalty Pharma plc - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RR,Richtech Robotics Inc. - Class B Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RRBI,"Red River Bancshares, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -4863,7 +4865,6 @@ NASDAQ,TEXX,Horizon Kinetics Texas ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TFGZ,Thornburg Focus Growth Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TFNS,T. Rowe Price Financials ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TFSL,TFS Financial Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,TGHL,The GrowHub Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TGRZ,China AI Tigers LLM ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TGTX,"TG Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TH,Target Hospitality Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -4911,6 +4912,7 @@ NASDAQ,TLSA,Tiziana Life Sciences Ltd - Common Shares,Stock,,nasdaq_trader_symbo
 NASDAQ,TLSI,"TriSalus Life Sciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TLSIW,"TriSalus Life Sciences, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TLT,iShares 20+ Year Treasury Bond ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,TLWR,Talawar Tx Inc. - Common stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TLX,Telix Pharmaceuticals Limited - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TMB,Thornburg Multi Sector Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TMC,TMC the metals company Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
