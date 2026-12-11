@@ -77,6 +77,7 @@ NASDAQ,ACNT,Ascent Industries Co. - Common Stock,Stock,,nasdaq_trader_symbol_dir
 NASDAQ,ACOG,Alpha Cognition Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ACON,"Aclarion, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ACONW,"Aclarion, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,ACOR,Allspring Large Cap Core Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ACQQ,ProShares Nasdaq-100 Autocallable Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ACRS,"Aclaris Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ACRT,ProShares Russell 2000 Autocallable Income ETF,ETF,,nasdaq_trader_symbol_directory
@@ -243,9 +244,6 @@ NASDAQ,ALGS,"Aligos Therapeutics, Inc. - Common stock",Stock,,nasdaq_trader_symb
 NASDAQ,ALGT,Allegiant Travel Company - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ALHC,"Alignment Healthcare, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ALIL,Argent Focused Small Cap ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,ALIS,Calisa Acquisition Corp - Ordinary shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ALISR,Calisa Acquisition Corp - Right,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ALISU,Calisa Acquisition Corp - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ALKS,Alkermes plc - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ALKT,"Alkami Technology, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ALLO,"Allogene Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -362,6 +360,7 @@ NASDAQ,APC,ARKO Petroleum Corp. - Class A Common Stock,Stock,,nasdaq_trader_symb
 NASDAQ,APEI,"American Public Education, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,API,"Agora, Inc. - ADS",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,APLD,Applied Digital Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,APLG,Allspring Premier Large Company Growth Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,APLM,Apollomics Inc. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,APLMW,Apollomics Inc. - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,APMC,AmperCap Acquisition Company - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -888,6 +887,7 @@ NASDAQ,BVS,Bioventus Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_dir
 NASDAQ,BWAY,BrainsWay Ltd. - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BWB,"Bridgewater Bancshares, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BWBBP,"Bridgewater Bancshares, Inc. - Depositary Shares, Each Representing a 1/100th Interest in a Share of 5.875% Non-Cumulative Perpetual Preferred Stock, Series A",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,BWEM,Brickworks Extended Market ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BWEN,"Broadwind, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BWFG,"Bankwell Financial Group, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BWIN,"The Baldwin Insurance Group, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1466,8 +1466,11 @@ NASDAQ,DRK,DarkHorse Technologies Inc. - Common Shares,Stock,,nasdaq_trader_symb
 NASDAQ,DRMA,"Dermata Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DRNZ,REX Drone ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,DRS,"Leonardo DRS, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,DRTG,WisdomTree Structured Gold Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,DRTS,Alpha Tau Medical Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DRTSW,Alpha Tau Medical Ltd. - Warrant,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,DRTU,WisdomTree Unconstrained Defined Outcome Fund,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,DRTW,WisdomTree U.S. Core Defined Outcome Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,DRUG,Bright Minds Biosciences Inc. - common stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DRVN,Driven Brands Holdings Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,DSAC,Daedalus Special Acquisition Corp. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -2238,6 +2241,7 @@ NASDAQ,GUER,"Guerrilla RF, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_dire
 NASDAQ,GURE,"Gulf Resources, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,GUSE,Goldman Sachs Enhanced U.S. Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GUTS,"Fractyl Health, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,GVAI,Goodvision AI Holding Limited - Class A Ordinary shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,GVH,Globavend Holdings Limited - Ord Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,GVLE,Goldman Sachs Value Opportunities ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GWAV,"Greenwave Technology Solutions, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -2406,6 +2410,7 @@ NASDAQ,HWBK,"Hawthorn Bancshares, Inc. - Common Stock",Stock,,nasdaq_trader_symb
 NASDAQ,HWC,Hancock Whitney Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HWCPZ,Hancock Whitney Corporation - 6.25% Subordinated Notes due 2060,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HWGV,Hotchkis & Wiley Global Value Fund,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,HWHY,Hotchkis & Wiley High Yield Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,HWIV,Hotchkis & Wiley International Value Fund,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,HWKN,"Hawkins, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HWMV,Hotchkis & Wiley Mid-Cap Value Fund,ETF,,nasdaq_trader_symbol_directory
@@ -2589,7 +2594,6 @@ NASDAQ,INTS,"Intensity Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_s
 NASDAQ,INTU,Intuit Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,INTW,GraniteShares 2x Long INTC Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,INTZ,Intrusion Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,INV,"Innventure, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,INVA,"Innoviva, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,INVE,"INVE Technologies, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,INVZ,Innoviz Technologies Ltd. - Ordinary shares,Stock,,nasdaq_trader_symbol_directory
@@ -4211,7 +4215,6 @@ NASDAQ,REAX,Real REMAX Group Inc. - Common Stock,Stock,,nasdaq_trader_symbol_dir
 NASDAQ,REBN,"Reborn Coffee, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RECT,Rectitude Holdings Ltd - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,REFI,"Chicago Atlantic Real Estate Finance, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,REFR,Research Frontiers Incorporated - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,REG,Regency Centers Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,REGCO,Regency Centers Corporation - 5.875% Series B Cumulative Redeemable Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,REGCP,Regency Centers Corporation - 6.25% Series A Cumulative Redeemable Preferred Stock,Stock,,nasdaq_trader_symbol_directory
@@ -4360,7 +4363,7 @@ NASDAQ,RXRX,"Recursion Pharmaceuticals, Inc. - Class A Common Stock",Stock,,nasd
 NASDAQ,RXST,"RxSight, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RXT,"Rackspace Technology, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RYAAY,"Ryanair Holdings plc - American Depositary Shares, each representing five Ordinary Shares",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,RYET,Ruanyun Edai Technology Inc. - Ordinary shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,RYET,Ruanyun Edai Technology Inc. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RYM,"RYTHM, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RYOJ,"rYojbaba Co., Ltd. - Common Shares",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RYTM,"Rhythm Pharmaceuticals, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
