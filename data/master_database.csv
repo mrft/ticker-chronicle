@@ -1943,6 +1943,7 @@ DIBS,NASDAQ,"1stdibs.com, Inc. - Common Stock",Stock,True,2026-05-08,,,94ce4b87a
 DIME,NASDAQ,CoinShares Altcoins ETF,ETF,False,2026-05-08,2026-10-21,Missing from current NASDAQ source snapshot; reason unavailable,0c51f8544b746198813e
 DINE,NASDAQ,Simplify Tax Aware Diversified Income Strategy ETF,ETF,False,2026-05-08,2026-11-02,Missing from current NASDAQ source snapshot; reason unavailable,300447740315687ce552
 DIOD,NASDAQ,Diodes Incorporated - Common Stock,Stock,True,2026-05-08,,,8037142d3880f7e9e089
+DIRT,NASDAQ,Northern Trust Rare Earth & Critical Metals ETF,ETF,True,2026-12-12,,,b39584607541990d2ef3
 DIVD,NASDAQ,Altrius Global Dividend ETF,ETF,True,2026-05-08,,,bdce567892831849e58f
 DJCO,NASDAQ,Daily Journal Corp. (S.C.) - Common Stock,Stock,True,2026-05-08,,,91a43e57a006342e46ea
 DJT,NASDAQ,Trump Media & Technology Group Corp. - Common Stock,Stock,True,2026-05-08,,,ae2701ab65208cf3a7a2
@@ -2882,6 +2883,7 @@ GVH,NASDAQ,Globavend Holdings Limited - Ord Shares,Stock,True,2026-05-08,,,b0a4f
 GVLE,NASDAQ,Goldman Sachs Value Opportunities ETF,ETF,True,2026-05-08,,,42ea57f949789259677c
 GWAV,NASDAQ,"Greenwave Technology Solutions, Inc. - Common Stock",Stock,True,2026-05-08,,,553ec4246cdf5ab92e4d
 GWRS,NASDAQ,"Global Water Resources, Inc. - common stock",Stock,True,2026-05-08,,,8895854b5bbb63032235
+GWTT,NASDAQ,Northern Trust US Gigawatt ETF,ETF,True,2026-12-12,,,8af160320d2d7b65135e
 GXAI,NASDAQ,Gaxos.ai Inc. - Common Stock,Stock,True,2026-05-08,,,414e7eed2d4568f82ca8
 GXDW,NASDAQ,Global X Dorsey Wright Thematic ETF,ETF,True,2026-05-08,,,37ef4ee6ce6683463b79
 GYGY,NASDAQ,"Game Your Game, Inc. - Common Stock",Stock,True,2026-07-30,,,5e805e2f01a4e16275b6
