@@ -451,7 +451,6 @@ NYSE,BUD,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),Stock,,nasdaq_trader_sy
 NYSE,BUI,"BlackRock Utility, Infrastructure & Power Opportunities Trust",Stock,,nasdaq_trader_symbol_directory
 NYSE,BUR,Burford Capital Limited Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,BURL,"Burlington Stores, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,BUXX,Strive Enhanced Income Short Maturity ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,BV,"BrightView Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BVN,Buenaventura Mining Company Inc.,Stock,,nasdaq_trader_symbol_directory
 NYSE,BW,"Babcock & Wilcox Enterprises, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -781,7 +780,6 @@ NYSE,DPG,Duff & Phelps Utility and Infrastructure Fund Inc.,Stock,,nasdaq_trader
 NYSE,DQ,"DAQO New Energy Corp. American Depositary Shares, each representing five ordinary shares",Stock,,nasdaq_trader_symbol_directory
 NYSE,DRD,DRDGOLD Limited American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,DRI,"Darden Restaurants, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,DRLL,Strive U.S. Energy ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,DSL,DoubleLine Income Solutions Fund Common Shares of Beneficial Interests,Stock,,nasdaq_trader_symbol_directory
 NYSE,DSM,"BNY Mellon Strategic Municipal Bond Fund, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,DSMC,Distillate Small/Mid Cash Flow ETF,ETF,,nasdaq_trader_symbol_directory
@@ -1055,7 +1053,6 @@ NYSE,FTS,Fortis Inc. Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,FTV,Fortive Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,FTW,Presidio Production Company Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,FTW.W,"Presidio Production Company Warrants, each whole warrant exercisable for one share of Class A common stock at an exercise price of $11.50 per share",Stock,,nasdaq_trader_symbol_directory
-NYSE,FTWO,Strive Natural Resources and Security ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,FUBO,FuboTV Inc. Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,FUL,H. B. Fuller Company Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,FUN,Six Flags Entertainment Corporation Common Stock New,Stock,,nasdaq_trader_symbol_directory
@@ -1363,9 +1360,6 @@ NYSE,IVT,InvenTrust Properties Corp. Common Stock,Stock,,nasdaq_trader_symbol_di
 NYSE,IVZ,Invesco Ltd Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,IX,ORIX Corporation American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,J,Jacobs Solutions Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,JACS,Jackson Acquisition Company II Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,JACS.R,"Jackson Acquisition Company II Rights, each right to acquire one-tenth (1/10) of one Class A ordinary share",Stock,,nasdaq_trader_symbol_directory
-NYSE,JACS.U,"Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share",Stock,,nasdaq_trader_symbol_directory
 NYSE,JAN,"Janus Living, Inc. Class A-1 Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,JBGS,JBG SMITH Properties Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,JBI,"Janus International Group, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1420,7 +1414,6 @@ NYSE,KEN,Kenon Holdings Ltd. Ordinary Shares,Stock,,nasdaq_trader_symbol_directo
 NYSE,KEP,Korea Electric Power Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,KEX,Kirby Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,KEY,KeyCorp Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,KEY$I,"KeyCorp Depositary Shares Each Representing a 1/40th Ownership Interest in a Share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock, Series E",Stock,,nasdaq_trader_symbol_directory
 NYSE,KEY$J,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series F",Stock,,nasdaq_trader_symbol_directory
 NYSE,KEY$K,"KeyCorp Depositary Shares, each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series G",Stock,,nasdaq_trader_symbol_directory
 NYSE,KEY$L,"KeyCorp Depositary Shares each representing a 1/40th ownership interest in a share of Fixed Rate Perpetual Non-Cumulative Preferred Stock, Series H",Stock,,nasdaq_trader_symbol_directory
@@ -1888,7 +1881,6 @@ NYSE,OFRM,"Once Upon a Farm, PBC Common Stock",Stock,,nasdaq_trader_symbol_direc
 NYSE,OGC,OceanaGold Corporation Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,OGE,OGE Energy Corp Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,OGG,Osisko Gold Group Inc. Common Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,OGN,Organon & Co. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,OGS,"ONE Gas, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,OHI,"Omega Healthcare Investors, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,OI,"O-I Glass, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -2325,7 +2317,6 @@ NYSE,SHG,Shinhan Financial Group Co Ltd American Depositary Shares,Stock,,nasdaq
 NYSE,SHO,"Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc. Common Shares",Stock,,nasdaq_trader_symbol_directory
 NYSE,SHO$H,"Sunstone Hotel Investors, Inc. 6.125% Series H Cumulative Redeemable Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SHO$I,"Sunstone Hotel Investors, Inc. 5.70% Series I Cumulative Redeemable Preferred Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,SHOC,Strive U.S. Semiconductor ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,SHV,iShares 0-1 Year Treasury Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,SHW,Sherwin-Williams Company (The) Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,SI,"Shoulder Innovations, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -2372,7 +2363,6 @@ NYSE,SNDA,"Sonida Senior Living, Inc. Common Stock",Stock,,nasdaq_trader_symbol_
 NYSE,SNDR,"Schneider National, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SNN,"Smith & Nephew SNATS, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SNOW,Snowflake Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,SNUS$H,"Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H",Stock,,nasdaq_trader_symbol_directory
 NYSE,SNX,TD SYNNEX Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,SO,Southern Company (The) Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,SOBO,South Bow Corporation Common Shares,Stock,,nasdaq_trader_symbol_directory
@@ -2431,7 +2421,6 @@ NYSE,STAG,"Stag Industrial, Inc. Common Stock",Stock,,nasdaq_trader_symbol_direc
 NYSE,STC,Stewart Information Services Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,STDN,"Standard Nuclear, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,STE,STERIS plc (Ireland) Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,STEM,"Stem, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,STEW,"SRH Total Return Fund, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,STG,"Sunlands Technology Group American Depositary Shares, representing Class A ordinary shares",Stock,,nasdaq_trader_symbol_directory
 NYSE,STK,Columbia Seligman Premium Technology Growth Fund Inc,Stock,,nasdaq_trader_symbol_directory
@@ -2444,13 +2433,6 @@ NYSE,STT$G,"State Street Corporation Depositary shares, each representing a 1/4,
 NYSE,STUB,"StubHub Holdings, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,STVN,Stevanato Group S.p.A. Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,STWD,"STARWOOD PROPERTY TRUST, INC. Starwood Property Trust Inc.",Stock,,nasdaq_trader_symbol_directory
-NYSE,STXD,Strive 1000 Dividend Growth ETF,ETF,,nasdaq_trader_symbol_directory
-NYSE,STXE,Strive Emerging Markets Ex-China ETF,ETF,,nasdaq_trader_symbol_directory
-NYSE,STXF,Strive 500 ETF,ETF,,nasdaq_trader_symbol_directory
-NYSE,STXG,Strive 1000 Growth ETF,ETF,,nasdaq_trader_symbol_directory
-NYSE,STXK,Strive Small-Cap ETF,ETF,,nasdaq_trader_symbol_directory
-NYSE,STXT,Strive Total Return Bond ETF,ETF,,nasdaq_trader_symbol_directory
-NYSE,STXV,Strive 1000 Value ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,STZ,"Constellation Brands, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SU,Suncor Energy Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,SUI,"Sun Communities, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
