@@ -2458,7 +2458,6 @@ NASDAQ,IBIT,iShares Bitcoin Trust ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IBKR,"Interactive Brokers Group, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IBOT,VanEck Robotics ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IBRX,"ImmunityBio, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,IBTG,iShares iBonds Dec 2026 Term Treasury ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IBTH,iShares iBonds Dec 2027 Term Treasury ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IBTI,iShares iBonds Dec 2028 Term Treasury ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IBTJ,iShares iBonds Dec 2029 Term Treasury ETF,ETF,,nasdaq_trader_symbol_directory
@@ -2807,9 +2806,6 @@ NASDAQ,KOSS,Koss Corporation - Common Stock,Stock,,nasdaq_trader_symbol_director
 NASDAQ,KPLT,"Katapult Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KPRX,"Kiora Pharmaceuticals, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KQQQ,Kurv Technology Titans Select ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,KRAQ,KRAKacquisition Corp - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,KRAQU,KRAKacquisition Corp - Unit,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,KRAQW,KRAKacquisition Corp - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KRKR,36Kr Holdings Inc. - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KRMD,"KORU Medical Systems, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,KRNT,Kornit Digital Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -3496,6 +3492,9 @@ NASDAQ,NSSC,"NAPCO Security Technologies, Inc. - Common Stock",Stock,,nasdaq_tra
 NASDAQ,NSYS,Nortech Systems Incorporated - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NTAL,GraniteShares 2x Long NTAP Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,NTAP,"NetApp, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,NTAQ,KRAKacquisition Corp - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,NTAQU,KRAKacquisition Corp - Unit,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,NTAQW,KRAKacquisition Corp - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NTCR,Nuveen Technology & Infrastructure Credit ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,NTCT,"NetScout Systems, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory

@@ -3125,7 +3125,7 @@ IBKR,NASDAQ,"Interactive Brokers Group, Inc. - Class A Common Stock",Stock,True,
 IBOC,NASDAQ,International Bancshares Corporation - Common Stock,Stock,False,2026-05-08,2026-10-19,Missing from current NASDAQ source snapshot; reason unavailable,7324cc4b4836a8aa98fc
 IBOT,NASDAQ,VanEck Robotics ETF,ETF,True,2026-05-08,,,48d38e306f1e355a43e9
 IBRX,NASDAQ,"ImmunityBio, Inc. - Common Stock",Stock,True,2026-05-08,,,d771fa66be1df99a9e3f
-IBTG,NASDAQ,iShares iBonds Dec 2026 Term Treasury ETF,ETF,True,2026-05-08,,,7a27218f0f3cb52eadde
+IBTG,NASDAQ,iShares iBonds Dec 2026 Term Treasury ETF,ETF,False,2026-05-08,2026-12-16,Missing from current NASDAQ source snapshot; reason unavailable,7a27218f0f3cb52eadde
 IBTH,NASDAQ,iShares iBonds Dec 2027 Term Treasury ETF,ETF,True,2026-05-08,,,0dc36cce1bfcc036b83e
 IBTI,NASDAQ,iShares iBonds Dec 2028 Term Treasury ETF,ETF,True,2026-05-08,,,1fe637bd5d45bdb670b9
 IBTJ,NASDAQ,iShares iBonds Dec 2029 Term Treasury ETF,ETF,True,2026-05-08,,,78c7cf153f897acd99d7
@@ -3531,9 +3531,9 @@ KPLTW,NASDAQ,"Katapult Holdings, Inc. - Warrant",Stock,False,2026-05-08,2026-06-
 KPRX,NASDAQ,"Kiora Pharmaceuticals, Inc. - Common Stock",Stock,True,2026-05-08,,,57b677036858460b65cc
 KPTI,NASDAQ,Karyopharm Therapeutics Inc. - Common Stock,Stock,False,2026-05-08,2026-11-11,Missing from current NASDAQ source snapshot; reason unavailable,8b39f1650f2f4b4d492c
 KQQQ,NASDAQ,Kurv Technology Titans Select ETF,ETF,True,2026-05-08,,,6f371391b5f5be4105ea
-KRAQ,NASDAQ,KRAKacquisition Corp - Class A Ordinary Shares,Stock,True,2026-05-08,,,fc69f8a951734fb2a011
-KRAQU,NASDAQ,KRAKacquisition Corp - Unit,Stock,True,2026-05-08,,,8f2d4f1d922642e69337
-KRAQW,NASDAQ,KRAKacquisition Corp - Warrants,Stock,True,2026-05-08,,,4c6cf5292281759cc4c2
+KRAQ,NASDAQ,KRAKacquisition Corp - Class A Ordinary Shares,Stock,False,2026-05-08,2026-12-16,Missing from current NASDAQ source snapshot; reason unavailable,fc69f8a951734fb2a011
+KRAQU,NASDAQ,KRAKacquisition Corp - Unit,Stock,False,2026-05-08,2026-12-16,Missing from current NASDAQ source snapshot; reason unavailable,8f2d4f1d922642e69337
+KRAQW,NASDAQ,KRAKacquisition Corp - Warrants,Stock,False,2026-05-08,2026-12-16,Missing from current NASDAQ source snapshot; reason unavailable,4c6cf5292281759cc4c2
 KRKR,NASDAQ,36Kr Holdings Inc. - American Depositary Shares,Stock,True,2026-05-08,,,05693eed7091642145e8
 KRMA,NASDAQ,Global X Conscious Companies ETF,ETF,False,2026-05-08,2026-07-22,Missing from current NASDAQ source snapshot; reason unavailable,22b25974138c29a29ff4
 KRMD,NASDAQ,"KORU Medical Systems, Inc. - Common Stock",Stock,True,2026-05-08,,,940db057b3b91711c1d5
@@ -4313,6 +4313,9 @@ NSTS,NASDAQ,"NSTS Bancorp, Inc. - Common Stock",Stock,False,2026-05-08,2026-10-0
 NSYS,NASDAQ,Nortech Systems Incorporated - Common Stock,Stock,True,2026-05-08,,,24399a59deda6d6994c4
 NTAL,NASDAQ,GraniteShares 2x Long NTAP Daily ETF,ETF,True,2026-07-14,,,17915d54cbae3c707075
 NTAP,NASDAQ,"NetApp, Inc. - Common Stock",Stock,True,2026-05-08,,,bbc20482cef99ffbd68e
+NTAQ,NASDAQ,KRAKacquisition Corp - Class A Ordinary Shares,Stock,True,2026-12-16,,,fc69f8a951734fb2a011
+NTAQU,NASDAQ,KRAKacquisition Corp - Unit,Stock,True,2026-12-16,,,8f2d4f1d922642e69337
+NTAQW,NASDAQ,KRAKacquisition Corp - Warrants,Stock,True,2026-12-16,,,4c6cf5292281759cc4c2
 NTCL,NASDAQ,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,Stock,True,2026-05-08,,,bf9f5a7b9aa55b8ed388
 NTCR,NASDAQ,Nuveen Technology & Infrastructure Credit ETF,ETF,True,2026-11-17,,,6f7e05c22dd584247849
 NTCT,NASDAQ,"NetScout Systems, Inc. - Common Stock",Stock,True,2026-05-08,,,e18c00845f6a61ed4c33
@@ -8162,7 +8165,7 @@ JBGS,NYSE,JBG SMITH Properties Common Shares,Stock,True,2026-05-08,,,669e2940f0d
 JBI,NYSE,"Janus International Group, Inc. Common Stock",Stock,True,2026-05-08,,,199d8f21c0f5de52b3a3
 JBK,NYSE,Lehman ABS 3.50 3.50% Adjustable Corp Backed Tr Certs GS Cap I,Stock,True,2026-05-08,,,c8a8708440753979a220
 JBL,NYSE,Jabil Inc. Common Stock,Stock,True,2026-05-08,,,c5440c342389e4920072
-JBND,NYSE,JPMorgan Active Bond ETF,ETF,True,2026-05-08,,,d55ef89e5c2eac566efa
+JBND,NYSE,JPMorgan Active Bond ETF,ETF,False,2026-05-08,2026-12-16,Missing from current NYSE source snapshot; reason unavailable,d55ef89e5c2eac566efa
 JBS,NYSE,JBS N.V. Class A Common Shares,Stock,True,2026-05-08,,,fa6c9081d9220d0a73de
 JBTM,NYSE,JBT Marel Corporation Common Stock,Stock,True,2026-05-08,,,4f6fa33dc2e5a7431243
 JCE,NYSE,Nuveen Core Equity Alpha Fund Common Shares of Beneficial Interest,Stock,True,2026-05-08,,,ac0ba245d79f251287b3
