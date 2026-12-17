@@ -3682,6 +3682,7 @@ LINE,NASDAQ,"Lineage, Inc. - Common Stock",Stock,True,2026-05-08,,,09f518a0ab9a2
 LINK,NASDAQ,"Interlink Electronics, Inc. - Common Stock",Stock,True,2026-05-08,,,f472f2f73402bbc5f6a2
 LINT,NASDAQ,Direxion Daily INTC Bull 2X ETF,ETF,True,2026-05-08,,,ec1c9c5f9f4abe409728
 LIQT,NASDAQ,"LiqTech International, Inc. - Common Stock",Stock,True,2026-05-08,,,5e27443b26d4a3beb7be
+LIS,NASDAQ,LIS Technologies Inc. - Common Stock,Stock,True,2026-12-17,,,117b21f354bc794dd397
 LITE,NASDAQ,Lumentum Holdings Inc. - Common Stock,Stock,True,2026-05-08,,,d3cf1cb968ec12722f85
 LITP,NASDAQ,Sprott Lithium Miners ETF,ETF,True,2026-05-08,,,b55fd396345f48e2b98b
 LITS,NASDAQ,"Lite Strategy, Inc. - Common Stock",Stock,True,2026-05-08,,,4a28e82dcdb944e7b707
@@ -8172,6 +8173,7 @@ JCE,NYSE,Nuveen Core Equity Alpha Fund Common Shares of Beneficial Interest,Stoc
 JCI,NYSE,Johnson Controls International plc Ordinary Share,Stock,True,2026-05-08,,,1d9a1e079da347e36668
 JEF,NYSE,Jefferies Financial Group Inc. Common Stock,Stock,True,2026-05-08,,,99f75ffcdb2fda083ff8
 JELD,NYSE,"JELD-WEN Holding, Inc. Common Stock",Stock,True,2026-05-08,,,7bb7f1056601f1fe601c
+JEMP,NYSE,JOHCM Emerging Markets ETF,ETF,True,2026-12-17,,,625e2f5e5085a936099f
 JENA,NYSE,Jena Acquisition Corporation II Class A Ordinary Shares,Stock,True,2026-05-08,,,c9241fb93532de9e0886
 JENA.R,NYSE,"Jena Acquisition Corporation II Rights, each right to acquire one-twentieth (1/20) of one Class A ordinary share",Stock,True,2026-05-08,,,d29fbec8a9683ee303bb
 JENA.U,NYSE,"Jena Acquisition Corporation II Units, each consisting of one Class A ordinary share and one right",Stock,True,2026-05-08,,,8c23e7531c7858c74cca
@@ -8195,6 +8197,7 @@ JOBY,NYSE,"Joby Aviation, Inc. Common Stock",Stock,True,2026-05-08,,,53d7b0ca732
 JOBY.W,NYSE,"Joby Aviation, Inc. Warrants",Stock,False,2026-05-08,2026-08-10,Missing from current NYSE source snapshot; reason unavailable,3677f03474b33d4fcb21
 JOE,NYSE,St. Joe Company (The) Common Stock,Stock,True,2026-05-08,,,1abeefa70f01079c92aa
 JOF,NYSE,Japan Smaller Capitalization Fund Inc Common Stock,Stock,True,2026-05-08,,,e7e64f5f116998d307e4
+JOHI,NYSE,JOHCM International Opportunities ETF,ETF,True,2026-12-17,,,94e45af7f2e5473b5f58
 JPC,NYSE,Nuveen Preferred & Income Opportunities Fund,Stock,True,2026-05-08,,,9e567e6006792a6238e1
 JPM,NYSE,JP Morgan Chase & Co. Common Stock,Stock,True,2026-05-08,,,4f0c9012223c86326e22
 JPM$C,NYSE,"J P Morgan Chase & Co Depositary Shares, each representing a 1/400th interest in a share of 6.00% Non-Cumulative Preferred Stock, Series EE",Stock,True,2026-05-08,,,5062c452b951134cd7a8
@@ -8208,6 +8211,7 @@ JRI,NYSE,Nuveen Real Asset Income and Growth Fund Common Shares of Beneficial In
 JRS,NYSE,Nuveen Real Estate Income Fund Common Shares of Beneficial Interest,Stock,True,2026-05-08,,,422b96e5f89a2206463d
 JXN,NYSE,Jackson Financial Inc. Class A Common Stock,Stock,True,2026-05-08,,,6f0ba463c867abae1340
 JXN$A,NYSE,"Jackson Financial Inc. Depositary Shares, each representing a 1/1,000th interest in a share of Fixed-Rate Reset Noncumulative Perpetual Preferred Stock, Series A",Stock,True,2026-05-08,,,3d189f9e0d1e49555507
+KACQ.U,NYSE,"Kartoon Studios Acquisition Corp. Units, each consisting of one Class A ordinary share and one redeemable warrant",Stock,True,2026-12-17,,,513d49fb000d4e3dcf50
 KAI,NYSE,Kadant Inc Common Stock,Stock,True,2026-05-08,,,4711fa787b70b576d8bf
 KB,NYSE,KB Financial Group Inc,Stock,True,2026-05-08,,,fff80b187d034aa421a4
 KBDC,NYSE,"Kayne Anderson BDC, Inc. Common Stock",Stock,True,2026-05-08,,,540d2b3bbfcfecfdbd44
@@ -9371,7 +9375,8 @@ SYF,NYSE,Synchrony Financial Common Stock,Stock,True,2026-05-08,,,3a0e64c590d25c
 SYF$A,NYSE,"Synchrony Financial Depositary Shares, each Representing a 1/40th Interest in a Share of 5.625% Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A",Stock,True,2026-05-08,,,fbdbf6d9105beb988c65
 SYF$B,NYSE,"Synchrony Financial Depositary Shares Each Representing a 1/40th Interest in a Share of 8.250% Fixed Rate Reset Non-Cumulative Perpetual Preferred Stock, Series B",Stock,True,2026-05-08,,,704108e2eecb6b44b0b9
 SYK,NYSE,Stryker Corporation Common Stock,Stock,True,2026-05-08,,,5feac8398e11ec9ea442
-SYY,NYSE,Sysco Corporation Common Stock,Stock,True,2026-05-08,,,69195a581719ec216587
+SYY,NYSE,Sysco Corporation Common Stock,Stock,False,2026-05-08,2026-12-17,Listing metadata changed,69195a581719ec216587
+SYY,NYSE,Sysco Holdings Corporation Common Stock,Stock,True,2026-12-17,,,f1007e0fe00e5cf35319
 T,NYSE,AT&T Inc.,Stock,True,2026-05-08,,,8c71be80aecfcfd8ca7d
 T$A,NYSE,"AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 5.000% Perpetual Preferred Stock, Series A",Stock,True,2026-05-08,,,58204c984bce1aeba865
 T$C,NYSE,"AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 4.750% Perpetual Preferred Stock, Series C",Stock,True,2026-05-08,,,4b9afcc34ef1c49a3483
