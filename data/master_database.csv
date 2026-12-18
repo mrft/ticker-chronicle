@@ -1283,7 +1283,7 @@ BSAAR,NASDAQ,BEST SPAC I Acquisition Corp. - Rights,Stock,True,2026-05-08,,,63f2
 BSAAU,NASDAQ,BEST SPAC I Acquisition Corp. - Unit,Stock,True,2026-05-08,,,f4fd652d723ad8da09f7
 BSBK,NASDAQ,Bogota Financial Corp. - Common Stock,Stock,True,2026-05-08,,,6493be56cad0956e374d
 BSCA,NASDAQ,Invesco BulletShares 2036 Corporate Bond ETF,ETF,True,2026-06-10,,,677529b08c07163b74d6
-BSCQ,NASDAQ,Invesco BulletShares 2026 Corporate Bond ETF,ETF,True,2026-05-08,,,5bad46a484e03c3c8bcb
+BSCQ,NASDAQ,Invesco BulletShares 2026 Corporate Bond ETF,ETF,False,2026-05-08,2026-12-17,Missing from current NASDAQ source snapshot; reason unavailable,5bad46a484e03c3c8bcb
 BSCR,NASDAQ,Invesco BulletShares 2027 Corporate Bond ETF,ETF,True,2026-05-08,,,c3984e39e6ee25516159
 BSCS,NASDAQ,Invesco BulletShares 2028 Corporate Bond ETF,ETF,True,2026-05-08,,,6f178eaeab2eacd84330
 BSCT,NASDAQ,Invesco BulletShares 2029 Corporate Bond ETF,ETF,True,2026-05-08,,,a5d5a4f6699b2fa3fa1e
@@ -1298,7 +1298,7 @@ BSET,NASDAQ,"Bassett Furniture Industries, Incorporated - Common Stock",Stock,Tr
 BSGR,NASDAQ,Invesco BulletShares 2027 Treasury Bond ETF,ETF,True,2026-06-10,,,4a6def71c3b0c2e36e5b
 BSGT,NASDAQ,Invesco BulletShares 2029 Treasury Bond ETF,ETF,True,2026-06-10,,,a13ad91b8bc034ef0075
 BSIN,NASDAQ,Big Sky Industrial Inc. - Common Stock,Stock,True,2026-06-08,,,a08a6b95b1f9a1915f00
-BSJQ,NASDAQ,Invesco BulletShares 2026 High Yield Corporate Bond ETF,ETF,True,2026-05-08,,,55490c2908703e0c051d
+BSJQ,NASDAQ,Invesco BulletShares 2026 High Yield Corporate Bond ETF,ETF,False,2026-05-08,2026-12-17,Missing from current NASDAQ source snapshot; reason unavailable,55490c2908703e0c051d
 BSJR,NASDAQ,Invesco BulletShares 2027 High Yield Corporate Bond ETF,ETF,True,2026-05-08,,,a994637f47227ab26a47
 BSJS,NASDAQ,Invesco BulletShares 2028 High Yield Corporate Bond ETF,ETF,True,2026-05-08,,,6f39786da69fbd1cb54a
 BSJT,NASDAQ,Invesco BulletShares 2029 High Yield Corporate Bond ETF,ETF,True,2026-05-08,,,c9b1ead1f61351cf05e5
@@ -1309,7 +1309,7 @@ BSJX,NASDAQ,Invesco BulletShares 2033 High Yield Corporate Bond ETF,ETF,True,202
 BSJY,NASDAQ,Invesco BulletShares 2034 High Yield Corporate Bond ETF,ETF,True,2026-06-10,,,26f9837f74cd82eaf421
 BSMA,NASDAQ,Invesco BulletShares 2036 Municipal Bond ETF,ETF,True,2026-09-16,,,5b21e588297117225186
 BSML,NASDAQ,BNY Mellon Small Cap ETF,ETF,True,2026-12-15,,,69212ff60afc30b3f3f2
-BSMQ,NASDAQ,Invesco BulletShares 2026 Municipal Bond ETF,ETF,True,2026-05-08,,,bb4a9a122c82b21d1220
+BSMQ,NASDAQ,Invesco BulletShares 2026 Municipal Bond ETF,ETF,False,2026-05-08,2026-12-17,Missing from current NASDAQ source snapshot; reason unavailable,bb4a9a122c82b21d1220
 BSMR,NASDAQ,Invesco BulletShares 2027 Municipal Bond ETF,ETF,True,2026-05-08,,,bd6d1ae45bcacb8579c2
 BSMS,NASDAQ,Invesco BulletShares 2028 Municipal Bond ETF,ETF,True,2026-05-08,,,1053a6fa43b6841861ec
 BSMT,NASDAQ,Invesco BulletShares 2029 Municipal Bond ETF,ETF,True,2026-05-08,,,0299b0b984d3689973d5
@@ -3439,6 +3439,7 @@ JTAI,NASDAQ,Jet.AI Inc. - Common Stock,Stock,True,2026-05-08,,,adc197c894b20efbf
 JTEK,NASDAQ,JPMorgan U.S. Tech Leaders ETF,ETF,True,2026-05-08,,,da1d6f2c2cc4c38637a2
 JTTT,NASDAQ,JATT III Acquisition Corp - Ordinary Shares,Stock,True,2026-08-26,,,5e6573aab04ff27c4ec7
 JUNS,NASDAQ,"Jupiter Neurosciences, Inc. - Common Stock",Stock,True,2026-05-08,,,f737d29a4b8b7785ec36
+JUSE,NASDAQ,JPMorgan U.S. Analyst ETF,ETF,True,2026-12-17,,,0488486fd6da8e72e568
 JVA,NASDAQ,"Coffee Holding Co., Inc. - Common Stock",Stock,True,2026-05-08,,,ae41db2d9dce3bc8437a
 JWEL,NASDAQ,Jowell Global Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,29fe03b13b0ec303da80
 JXG,NASDAQ,JX Luxventure Group Inc. - Common Stock,Stock,True,2026-05-08,,,8e01ba02b1a93732fa01
@@ -5266,7 +5267,7 @@ RUSC,NASDAQ,Russell Investments U.S. Small Cap Equity ETF,ETF,True,2026-05-08,,,
 RUSHA,NASDAQ,"Rush Enterprises, Inc. - Class A Common Stock",Stock,True,2026-05-08,,,73946ea3e28fea131623
 RUSHB,NASDAQ,"Rush Enterprises, Inc. - Class B Common Stock",Stock,True,2026-05-08,,,ecb6b08492492358970a
 RVMD,NASDAQ,"Revolution Medicines, Inc. - Common Stock",Stock,True,2026-05-08,,,992dcd908065012ff32d
-RVMDW,NASDAQ,"Revolution Medicines, Inc. - Warrant",Stock,True,2026-05-08,,,6142266fab381c32fe2f
+RVMDW,NASDAQ,"Revolution Medicines, Inc. - Warrant",Stock,False,2026-05-08,2026-12-17,Missing from current NASDAQ source snapshot; reason unavailable,6142266fab381c32fe2f
 RVNL,NASDAQ,GraniteShares 2x Long RIVN Daily ETF,ETF,True,2026-05-08,,,645ed5a5181057dee8eb
 RVPH,NASDAQ,"Reviva Pharmaceuticals Holdings, Inc. - Common Stock",Stock,False,2026-05-08,2026-05-14,Missing from current NASDAQ source snapshot; reason unavailable,07da070281cc6f6c1c23
 RVSB,NASDAQ,Riverview Bancorp Inc - Common Stock,Stock,True,2026-05-08,,,2748dde0a198b39bc53b
