@@ -968,7 +968,7 @@ AXPG,NASDAQ,Leverage Shares 2x Long AXP Daily ETF,ETF,False,2026-05-08,2026-07-2
 AXSM,NASDAQ,"Axsome Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,b490c72815efb36e13bf
 AXTI,NASDAQ,AXT Inc - Common Stock,Stock,True,2026-05-08,,,3610b76c5e6d58c687e2
 AYA,NASDAQ,Aya Gold & Silver Inc. - Common Shares,Stock,True,2026-05-08,,,f338f80e84ac862414b6
-AYTU,NASDAQ,"Aytu BioPharma, Inc. - Common Stock",Stock,True,2026-05-08,,,e25dd2334d793e9d4c7c
+AYTU,NASDAQ,"Aytu BioPharma, Inc. - Common Stock",Stock,False,2026-05-08,2026-12-18,Missing from current NASDAQ source snapshot; reason unavailable,e25dd2334d793e9d4c7c
 AZ,NASDAQ,A2Z Cust2Mate Solutions Corp. - Common Shares,Stock,True,2026-05-08,,,0bde762d31b4b0643aed
 AZI,NASDAQ,Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares,Stock,True,2026-05-08,,,3e0a9f6f11ae599b29e5
 AZIO,NASDAQ,"Azio AI Holdings, Inc. - Common stock",Stock,True,2026-07-13,,,644b80e4495d85739ce7
@@ -1072,6 +1072,7 @@ BEG,NASDAQ,Leverage Shares 2x Long BE Daily ETF,ETF,True,2026-05-08,,,d97379ad6f
 BELFA,NASDAQ,Bel Fuse Inc. - Class A Common Stock,Stock,True,2026-05-08,,,5276bb6c31dd5533af85
 BELFB,NASDAQ,Bel Fuse Inc. - Class B Common Stock,Stock,True,2026-05-08,,,7b5434ef49e24d2bfbd4
 BELT,NASDAQ,iShares U.S. Select Equity Active ETF,ETF,False,2026-05-08,2026-08-13,Missing from current NASDAQ source snapshot; reason unavailable,0b8b86b298a95cfdb4f6
+BELW,NASDAQ,Airo Bellwether ETF,ETF,True,2026-12-18,,,aba312c5c1c4267df2ef
 BENF,NASDAQ,Beneficient - Class A Common Stock,Stock,True,2026-05-08,,,188bb50a4b5ad64ffa5d
 BENFW,NASDAQ,Beneficient - Warrant,Stock,True,2026-05-08,,,d468214cb5e087dd8a40
 BESO,NASDAQ,GSR Crypto Core3 ETF,ETF,True,2026-05-08,,,b47f9509daf413e1f047
@@ -2407,6 +2408,7 @@ FFBC,NASDAQ,First Financial Bancorp. - Common Stock,Stock,True,2026-05-08,,,58dd
 FFIC,NASDAQ,Flushing Financial Corporation - Common Stock,Stock,False,2026-05-08,2026-06-02,Missing from current NASDAQ source snapshot; reason unavailable,fd2a62b188a4d1f29ba1
 FFIN,NASDAQ,"First Financial Bankshares, Inc. - Common Stock",Stock,True,2026-05-08,,,75bc84d4c05fcc5f9e81
 FFIV,NASDAQ,"F5, Inc. - Common Stock",Stock,True,2026-05-08,,,a549b1b06913e92b659b
+FFM,NASDAQ,Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares,Stock,True,2026-12-18,,,485ff74263472d9ee50d
 FFR,NASDAQ,FF EAI Robotics Ecosystem Inc. - Common Stock,Stock,True,2026-09-30,,,733a6df2793643eb9b16
 FFTT,NASDAQ,Masonglory Limited - Class A Ordinary Shares,Stock,True,2026-10-28,,,32e9b0221a308e9352d6
 FFUT,NASDAQ,Fidelity Managed Futures ETF,ETF,True,2026-05-08,,,9756dbee0b367e087921
@@ -3323,7 +3325,7 @@ IQQI,NASDAQ,IncomeQ Nasdaq-100 Premium Income ETF,ETF,True,2026-11-18,,,ac51d2c0
 IQQQ,NASDAQ,ProShares Nasdaq-100 High Income ETF,ETF,True,2026-05-08,,,3546881bba892b0e863f
 IQST,NASDAQ,iQSTEL Inc. - Common Stock,Stock,True,2026-05-08,,,4ffa9c827cdef15056fc
 IRD,NASDAQ,"Opus Genetics, Inc. - Common Stock",Stock,True,2026-05-08,,,f554e0d4b9d449f23654
-IRDM,NASDAQ,Iridium Communications Inc - Common Stock,Stock,True,2026-05-08,,,6c2bf3f495d5069ee849
+IRDM,NASDAQ,Iridium Communications Inc - Common Stock,Stock,False,2026-05-08,2026-12-18,Missing from current NASDAQ source snapshot; reason unavailable,6c2bf3f495d5069ee849
 IREG,NASDAQ,Leverage Shares 2X Long IREN Daily ETF,ETF,True,2026-05-08,,,2c5a3d32d92377c7b2bf
 IREN,NASDAQ,IREN Limited - Ordinary Shares,Stock,True,2026-05-08,,,a980c16b849b591ef434
 IRHO,NASDAQ,Iron Horse Acquisitions II Corp. - Common Stock,Stock,True,2026-05-08,,,3cea5cdca875da9be4d6
@@ -3399,7 +3401,8 @@ JCTC,NASDAQ,Jewett-Cameron Trading Company - Common Shares,Stock,True,2026-05-08
 JD,NASDAQ,"JD.com, Inc. - American Depositary Shares",Stock,True,2026-05-08,,,3aaca9997a518b3d0a62
 JDOC,NASDAQ,JPMorgan Healthcare Leaders ETF,ETF,True,2026-05-08,,,0909ef9d7682846f3fb6
 JDZG,NASDAQ,JIADE LIMITED - Class A Ordinary Shares,Stock,True,2026-05-08,,,7e1cfd417bb842c9d64b
-JEM,NASDAQ,707 Cayman Holdings Limited - Ordinary Shares,Stock,True,2026-05-08,,,4d4192b3b304109ed9f0
+JEM,NASDAQ,707 Cayman Holdings Limited - Ordinary Shares,Stock,False,2026-05-08,2026-12-18,Listing metadata changed,4d4192b3b304109ed9f0
+JEM,NASDAQ,707 Cayman Holdings Limited - Class A Ordinary Shares,Stock,True,2026-12-18,,,62c01b81c6e2507f08dc
 JEMA,NASDAQ,JPMorgan ActiveBuilders Emerging Markets Equity ETF,ETF,True,2026-05-08,,,50c83efd59692b980b89
 JEPQ,NASDAQ,JPMorgan Nasdaq Equity Premium Income ETF,ETF,True,2026-05-08,,,86acd9d99841df79f053
 JF,NASDAQ,J and Friends Holdings Limited - American Depositary Shares,Stock,True,2026-05-08,,,4b0b8aff37e57d7a04ff
@@ -3587,6 +3590,7 @@ LAND,NASDAQ,Gladstone Land Corporation - Common Stock,Stock,True,2026-05-08,,,ae
 LANDO,NASDAQ,Gladstone Land Corporation - 6.00% Series B Cumulative Redeemable Preferred Stock,Stock,True,2026-05-08,,,d54f7d5cbc45fcc103f6
 LANDP,NASDAQ,Gladstone Land Corporation - 6.00% Series C Cumulative Redeemable Preferred Stock,Stock,True,2026-05-08,,,d35153e46485dbddb807
 LARK,NASDAQ,Landmark Bancorp Inc. - Common Stock,Stock,True,2026-05-08,,,dc7bd110a1721f262efb
+LARSU,NASDAQ,Laris Growth Acquisition Corp. - Units,Stock,True,2026-12-18,,,f518086c9d7ec2269c1e
 LASE,NASDAQ,Laser Photonics Corporation - Common Stock,Stock,False,2026-05-08,2026-11-04,Listing metadata changed,6fd22a99fff947d7593d
 LASE,NASDAQ,LASE Corp. - Common Stock,Stock,True,2026-11-04,,,61f731892ecef5581c9a
 LASR,NASDAQ,"nLIGHT, Inc. - Common Stock",Stock,True,2026-05-08,,,4fbd4765dadeda2086ab
@@ -5274,6 +5278,7 @@ RVSB,NASDAQ,Riverview Bancorp Inc - Common Stock,Stock,True,2026-05-08,,,2748dde
 RVSN,NASDAQ,Rail Vision Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,db3d6f8fc9766d9a6623
 RVSNW,NASDAQ,Rail Vision Ltd. - Warrant,Stock,True,2026-05-08,,,1dbfd7763ef35cac631e
 RVYL,NASDAQ,Ryvyl Inc. - Common Stock,Stock,False,2026-05-08,2026-05-13,Missing from current NASDAQ source snapshot; reason unavailable,7b3a1d9326a37aee71f7
+RW,NASDAQ,Rainwater Equity ETF,ETF,True,2026-12-18,,,33783703be5b288f6686
 RWAY,NASDAQ,Runway Growth Finance Corp. - Common Stock,Stock,True,2026-05-08,,,a23802a4b57ad8e5e3e1
 RWAYI,NASDAQ,Runway Growth Finance Corp. - 7.25% Notes due 2031,Stock,True,2026-05-08,,,da3972ef62399af298f9
 RWAYL,NASDAQ,Runway Growth Finance Corp. - 7.50% Notes due 2027,Stock,True,2026-05-08,,,431761ae8c85fc5fd1ba
@@ -5971,7 +5976,7 @@ TRGS,NASDAQ,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,Stock
 TRGSR,NASDAQ,TRG Latin America Acquisitions Corp. - Rights,Stock,True,2026-05-08,,,114521a9f80f2e6bce17
 TRGSU,NASDAQ,TRG Latin America Acquisitions Corp. - Units,Stock,True,2026-05-08,,,854d42676df436982b4e
 TRI,NASDAQ,Thomson Reuters Corp - Common Shares,Stock,True,2026-05-08,,,567bf27843b42494ed0e
-TRIB,NASDAQ,Trinity Biotech plc - American Depositary Shares,Stock,True,2026-05-08,,,679a15d38f4f8ede60ac
+TRIB,NASDAQ,Trinity Biotech plc - American Depositary Shares,Stock,False,2026-05-08,2026-12-18,Missing from current NASDAQ source snapshot; reason unavailable,679a15d38f4f8ede60ac
 TRIN,NASDAQ,Trinity Capital Inc. - Common Stock,Stock,False,2026-05-08,2026-07-27,Missing from current NASDAQ source snapshot; reason unavailable,a52cc6ebfac100cfe37c
 TRINI,NASDAQ,Trinity Capital Inc. - 7.875% Notes Due 2029,Stock,False,2026-05-08,2026-07-27,Missing from current NASDAQ source snapshot; reason unavailable,d797c86345e09a6c98f0
 TRINZ,NASDAQ,Trinity Capital Inc. - 7.875% Notes due 2029,Stock,False,2026-05-08,2026-07-27,Missing from current NASDAQ source snapshot; reason unavailable,d797c86345e09a6c98f0
@@ -7147,7 +7152,8 @@ BRK.B,NYSE,Berkshire Hathaway Inc. New Common Stock,Stock,True,2026-05-08,,,6b99
 BRO,NYSE,"Brown & Brown, Inc. Common Stock",Stock,True,2026-05-08,,,a4563e7f5f2fa98e2ca4
 BROL,NYSE,Baron Risk Optimized Large Cap ETF,ETF,True,2026-05-27,,,cd143a4055ca350c358b
 BROS,NYSE,Dutch Bros Inc. Class A Common Stock,Stock,True,2026-05-08,,,e1513afdc96f505dfb4e
-BRSL,NYSE,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",Stock,True,2026-05-08,,,126808571e25f14fa78c
+BRSL,NYSE,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",Stock,False,2026-05-08,2026-12-18,Listing metadata changed,126808571e25f14fa78c
+BRSL,NYSE,Brightstar Lottery PLC,Stock,True,2026-12-18,,,0d28ed6cbd2d98a6d267
 BRSP,NYSE,"BrightSpire Capital, Inc. Class A Common Stock",Stock,True,2026-05-08,,,da0f9c841bc69ab0654a
 BRT,NYSE,BRT Apartments Corp. (MD) Common Stock,Stock,True,2026-05-08,,,3944145d2b1e20a5d0e1
 BRW,NYSE,Saba Capital Income & Opportunities Fund SBI,Stock,True,2026-05-08,,,fcf1f58f693fda3c9baa
@@ -8308,6 +8314,7 @@ LC,NYSE,LendingClub Corporation Common Stock,Stock,False,2026-05-08,2026-06-22,O
 LCII,NYSE,LCI Industries,Stock,True,2026-05-08,,,07fb844bebcab1ea6c9b
 LCIV,NYSE,Logan Capital International ETF,ETF,False,2026-09-28,2026-09-29,Missing from current NYSE source snapshot; reason unavailable,e1702bdb727daf102df7
 LCIV,NYSE,Logan Capital International ETF,ETF,True,2026-09-30,,,e1702bdb727daf102df7
+LCLG,NYSE,Logan Capital Large Cap Growth ETF,ETF,True,2026-12-18,,,2515be192f62b1fd1b4c
 LCLN,NYSE,"Lincoln International, Inc. Class A Common Stock",Stock,True,2026-05-20,,,a3ab1f0eba2f7802c684
 LDI,NYSE,"loanDepot, Inc. Class A Common Stock",Stock,True,2026-05-08,,,73a4ba6d6dff241e922b
 LDOS,NYSE,"Leidos Holdings, Inc. Common Stock",Stock,True,2026-05-08,,,6f144aeb2f39668b7c1d

@@ -426,7 +426,7 @@ NYSE,BRK.B,Berkshire Hathaway Inc. New Common Stock,Stock,,nasdaq_trader_symbol_
 NYSE,BRO,"Brown & Brown, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BROL,Baron Risk Optimized Large Cap ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,BROS,Dutch Bros Inc. Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",Stock,,nasdaq_trader_symbol_directory
+NYSE,BRSL,Brightstar Lottery PLC,Stock,,nasdaq_trader_symbol_directory
 NYSE,BRSP,"BrightSpire Capital, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,BRT,BRT Apartments Corp. (MD) Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,BRW,Saba Capital Income & Opportunities Fund SBI,Stock,,nasdaq_trader_symbol_directory
@@ -1488,6 +1488,7 @@ NYSE,LB,LandBridge Corporation Class A Common Stock,Stock,,nasdaq_trader_symbol_
 NYSE,LBRT,Liberty Energy Inc. Class A common stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,LCII,LCI Industries,Stock,,nasdaq_trader_symbol_directory
 NYSE,LCIV,Logan Capital International ETF,ETF,,nasdaq_trader_symbol_directory
+NYSE,LCLG,Logan Capital Large Cap Growth ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,LCLN,"Lincoln International, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,LDI,"loanDepot, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,LDOS,"Leidos Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory

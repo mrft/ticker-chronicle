@@ -538,7 +538,6 @@ NASDAQ,AXON,"Axon Enterprise, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_d
 NASDAQ,AXSM,"Axsome Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AXTI,AXT Inc - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AYA,Aya Gold & Silver Inc. - Common Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,AYTU,"Aytu BioPharma, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AZ,A2Z Cust2Mate Solutions Corp. - Common Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AZI,Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AZIO,"Azio AI Holdings, Inc. - Common stock",Stock,,nasdaq_trader_symbol_directory
@@ -626,6 +625,7 @@ NASDAQ,BEEZ,Honeytree U.S. Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BEG,Leverage Shares 2x Long BE Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BELFA,Bel Fuse Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BELFB,Bel Fuse Inc. - Class B Common Stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,BELW,Airo Bellwether ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BENF,Beneficient - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BENFW,Beneficient - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BESO,GSR Crypto Core3 ETF,ETF,,nasdaq_trader_symbol_directory
@@ -1816,6 +1816,7 @@ NASDAQ,FFAI,Faraday Future Intelligent Electric Inc. - Class A Common Stock,Stoc
 NASDAQ,FFBC,First Financial Bancorp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FFIN,"First Financial Bankshares, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FFIV,"F5, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,FFM,Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FFR,FF EAI Robotics Ecosystem Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FFTT,Masonglory Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FFUT,Fidelity Managed Futures ETF,ETF,,nasdaq_trader_symbol_directory
@@ -2628,7 +2629,6 @@ NASDAQ,IQQI,IncomeQ Nasdaq-100 Premium Income ETF,ETF,,nasdaq_trader_symbol_dire
 NASDAQ,IQQQ,ProShares Nasdaq-100 High Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IQST,iQSTEL Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IRD,"Opus Genetics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,IRDM,Iridium Communications Inc - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IREG,Leverage Shares 2X Long IREN Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IREN,IREN Limited - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IRHO,Iron Horse Acquisitions II Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -2696,7 +2696,7 @@ NASDAQ,JCTC,Jewett-Cameron Trading Company - Common Shares,Stock,,nasdaq_trader_
 NASDAQ,JD,"JD.com, Inc. - American Depositary Shares",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JDOC,JPMorgan Healthcare Leaders ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,JDZG,JIADE LIMITED - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,JEM,707 Cayman Holdings Limited - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,JEM,707 Cayman Holdings Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,JEMA,JPMorgan ActiveBuilders Emerging Markets Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,JEPQ,JPMorgan Nasdaq Equity Premium Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,JF,J and Friends Holdings Limited - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -2845,6 +2845,7 @@ NASDAQ,LAND,Gladstone Land Corporation - Common Stock,Stock,,nasdaq_trader_symbo
 NASDAQ,LANDO,Gladstone Land Corporation - 6.00% Series B Cumulative Redeemable Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LANDP,Gladstone Land Corporation - 6.00% Series C Cumulative Redeemable Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LARK,Landmark Bancorp Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,LARSU,Laris Growth Acquisition Corp. - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LASE,LASE Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LASR,"nLIGHT, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LATA,Galata Acquisition Corp. II - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -4348,6 +4349,7 @@ NASDAQ,RVNL,GraniteShares 2x Long RIVN Daily ETF,ETF,,nasdaq_trader_symbol_direc
 NASDAQ,RVSB,Riverview Bancorp Inc - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RVSN,Rail Vision Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RVSNW,Rail Vision Ltd. - Warrant,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,RW,Rainwater Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RWAY,Runway Growth Finance Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RWAYI,Runway Growth Finance Corp. - 7.25% Notes due 2031,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RWAYL,Runway Growth Finance Corp. - 7.50% Notes due 2027,Stock,,nasdaq_trader_symbol_directory
@@ -4962,7 +4964,6 @@ NASDAQ,TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,Stock
 NASDAQ,TRGSR,TRG Latin America Acquisitions Corp. - Rights,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRGSU,TRG Latin America Acquisitions Corp. - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRI,Thomson Reuters Corp - Common Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,TRIB,Trinity Biotech plc - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRIP,"TripAdvisor, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRLN,"Treeline Biosciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TRMB,Trimble Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
