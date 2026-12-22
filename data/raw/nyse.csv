@@ -534,9 +534,6 @@ NYSE,CHD,"Church & Dwight Company, Inc. Common Stock",Stock,,nasdaq_trader_symbo
 NYSE,CHE,Chemed Corp,Stock,,nasdaq_trader_symbol_directory
 NYSE,CHGG,"Chegg, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CHH,"Choice Hotels International, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,CHMI,Cherry Hill Mortgage Investment Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,CHMI$A,Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,CHMI$B,Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,CHPT,"ChargePoint Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CHT,"Chunghwa Telecom Co., Ltd.",Stock,,nasdaq_trader_symbol_directory
 NYSE,CHWY,"Chewy, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1625,6 +1622,8 @@ NYSE,MITT,"TPG Mortgage Investment Trust, Inc. Common Stock",Stock,,nasdaq_trade
 NYSE,MITT$A,"TPG Mortgage Investment Trust, Inc. 8.25% Series A Cumulative Redeemable Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,MITT$B,"TPG Mortgage Investment Trust, Inc. 8.00% Series B Cumulative Redeemable Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,MITT$C,"TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share",Stock,,nasdaq_trader_symbol_directory
+NYSE,MITT$D,"TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock",Stock,,nasdaq_trader_symbol_directory
+NYSE,MITT$E,"TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,MIY,"Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,MKC,"McCormick & Company, Incorporated Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,MKC.V,"McCormick & Company, Incorporated Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1839,6 +1838,7 @@ NYSE,NTH,"Nth Cycle Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_dir
 NYSE,NTH.W,"Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",Stock,,nasdaq_trader_symbol_directory
 NYSE,NTR,Nutrien Ltd. Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NTST,NetSTREIT Corp. Common Stock,Stock,,nasdaq_trader_symbol_directory
+NYSE,NTZ,Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares),Stock,,nasdaq_trader_symbol_directory
 NYSE,NU,Nu Holdings Ltd. Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,NUE,Nucor Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,NUS,"Nu Skin Enterprises, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -2413,7 +2413,7 @@ NYSE,SRG$A,Seritage Growth Properties 7.00% Series A Cumulative Redeemable Prefe
 NYSE,SRI,"Stoneridge, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SRJN,Spire Inc. 6.375% Junior Subordinated Notes due 2086,Stock,,nasdaq_trader_symbol_directory
 NYSE,SRL,Scully Royalty Ltd.,Stock,,nasdaq_trader_symbol_directory
-NYSE,SRV,NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
+NYSE,SRV,NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
 NYSE,SSB,SouthState Bank Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,SSD,"Simpson Manufacturing Company, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,SSL,Sasol Ltd. American Depositary Shares,Stock,,nasdaq_trader_symbol_directory

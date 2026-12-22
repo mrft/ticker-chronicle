@@ -25,6 +25,7 @@ NASDAQ,AAPL,Apple Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AAPU,Direxion Daily AAPL Bull 2X ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AARD,"Aardvark Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AASE,Agassi Sports Entertainment Corp. - Common stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,AATD,"Serapha Bio, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AAUB,Alpha Architect US Equity 4 ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AAUD,Alpha Architect US Equity 5 ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,AAUS,Alpha Architect US Equity ETF,ETF,,nasdaq_trader_symbol_directory
@@ -115,7 +116,6 @@ NASDAQ,ADP,"Automatic Data Processing, Inc. - Common Stock",Stock,,nasdaq_trader
 NASDAQ,ADPT,Adaptive Biotechnologies Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ADRX,"ADARx Pharmaceuticals, Inc. - Common stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ADSE,ADS-TEC ENERGY PLC - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,ADSEW,ADS-TEC ENERGY PLC - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ADSK,"Autodesk, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ADTN,"ADTRAN Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ADUR,Aduro Clean Technologies Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -323,12 +323,14 @@ NASDAQ,AMZZ,GraniteShares 2x Long AMZN Daily ETF,ETF,,nasdaq_trader_symbol_direc
 NASDAQ,ANAB,"AnaptysBio, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ANDE,"The Andersons, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ANEL,Defiance Daily Target 2x Long ANET ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,ANGG,SEI Ang Research Enhanced U.S. Large Cap Growth ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ANGH,Anghami Inc. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ANGHW,Anghami Inc. - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ANGI,Angi Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ANGL,VanEck Fallen Angel High Yield Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ANGO,"AngioDynamics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ANGU,SEI Ang Research Enhanced U.S. Large Cap ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,ANGV,SEI Ang Research Enhanced U.S. Large Cap Value ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ANIK,Anika Therapeutics Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ANIP,"ANI Pharmaceuticals, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ANIX,"Anixa Biosciences, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -755,7 +757,6 @@ NASDAQ,BOEG,Leverage Shares 2X Long BA Daily ETF,ETF,,nasdaq_trader_symbol_direc
 NASDAQ,BOEU,Direxion Daily BA Bull 2X ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BOF,BranchOut Food Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BOKF,BOK Financial Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,BOLD,"Boundless Bio, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BOLT,"Bolt Biotherapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BON,Bon Natural Life Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BOOM,DMC Global Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -1243,7 +1244,6 @@ NASDAQ,CRESY,"Cresud S.A.C.I.F. y A. - American Depositary Shares, each represen
 NASDAQ,CREX,"Creative Realities, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CRGO,Freightos Limited - Ordinary shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CRGOW,Freightos Limited - Warrants,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,CRIS,"Curis, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CRMD,CorMedix Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CRMG,Leverage Shares 2X Long CRM Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,CRML,Critical Metals Corp. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -1610,6 +1610,7 @@ NASDAQ,ENDW,Cambria Endowment Style ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ENGN,enGene Therapeutics Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ENGNW,enGene Therapeutics Inc. - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ENGS,Energys Group Limited - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,ENGY,"Expion Energy, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,ENHE,iShares Enhanced Emerging Markets Active ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ENHI,iShares Enhanced International Active ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,ENHU,iShares Enhanced Large Cap Core Active ETF,ETF,,nasdaq_trader_symbol_directory
@@ -2114,7 +2115,6 @@ NASDAQ,GKAT,Scharf Global Opportunity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GLAD,Gladstone Capital Corporation - Closed End Fund,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,GLBE,Global-E Online Ltd. - ordinary shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,GLBS,Globus Maritime Limited - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,GLCR,GlacierShares Nasdaq Iceland ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GLDB,IDX Alternative FIAT ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GLDI,"ETRACS Gold Shares Covered Call ETNs due February 2, 2033",ETF,,nasdaq_trader_symbol_directory
 NASDAQ,GLE,Global Engine Group Holding Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -2852,7 +2852,6 @@ NASDAQ,LATA,Galata Acquisition Corp. II - Class A Ordinary Shares,Stock,,nasdaq_
 NASDAQ,LATAU,Galata Acquisition Corp. II - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LATAW,Galata Acquisition Corp. II - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LAUR,"Laureate Education, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,LAWR,"Robot Consulting Co., Ltd. - ADS",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LBGJ,Li Bang International Corporation Inc. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LBRX,LB Pharmaceuticals Inc - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LBTYA,Liberty Global Ltd. - Class A Common Shares,Stock,,nasdaq_trader_symbol_directory
@@ -2984,7 +2983,6 @@ NASDAQ,LPTH,"LightPath Technologies, Inc. - Class A Common Stock",Stock,,nasdaq_
 NASDAQ,LQDA,Liquidia Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LQDT,"Liquidity Services, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LRCX,Lam Research Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,LRE,"Lead Real Estate Co., Ltd - American Depositary Shares",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LRGE,ClearBridge Large Cap Growth Select ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,LRMR,"Larimar Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LRND,NYLIM U.S. Large Cap R&D Leaders ETF,ETF,,nasdaq_trader_symbol_directory
@@ -3167,7 +3165,6 @@ NASDAQ,MKLYR,McKinley Acquisition Corporation - Rights,Stock,,nasdaq_trader_symb
 NASDAQ,MKLYU,McKinley Acquisition Corporation - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MKSI,MKS Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MKTW,"MarketWise, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,MKTX,"MarketAxess Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MKZR,"MacKenzie Realty Capital, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MLAA,Mountain Lake Acquisition Corp. II - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MLAAU,Mountain Lake Acquisition Corp. II - Units,Stock,,nasdaq_trader_symbol_directory
@@ -3430,8 +3427,8 @@ NASDAQ,NIOBW,NioCorp Developments Ltd. - Warrant,Stock,,nasdaq_trader_symbol_dir
 NASDAQ,NIOG,Leverage Shares 2X Long NIO Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,NIPG,NIP Group Inc. - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NIU,Niu Technologies - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,NIVF,NewGenIvf Group Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,NIVFW,NewGenIvf Group Limited - Warrants,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,NIVF,NewGen Global Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,NIVFW,NewGen Global Limited - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NIXT,Research Affiliates Deletions ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,NIXX,"Nixxy, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NKLR,Terra Innovatum Global N.V. - Ordinary shares,Stock,,nasdaq_trader_symbol_directory
@@ -4458,7 +4455,6 @@ NASDAQ,SENEA,Seneca Foods Corp. - Class A Common Stock,Stock,,nasdaq_trader_symb
 NASDAQ,SENEB,Seneca Foods Corp. - Class B Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SENS,"Senseonics Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SEPN,"Septerna, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SEPQ,STF Tactical Growth & Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,SERA,"Sera Prognostics, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SERV,Serve Robotics Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SETM,Sprott Critical Materials ETF,ETF,,nasdaq_trader_symbol_directory
@@ -5030,7 +5026,6 @@ NASDAQ,TTGT,"TechTarget, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_direct
 NASDAQ,TTMI,"TTM Technologies, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TTRX,Turn Therapeutics Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TTWO,"Take-Two Interactive Software, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,TUG,STF Tactical Growth ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TULP,"Bloomia Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,TUR,iShares MSCI Turkey ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,TURB,"Turbo Energy, S.A. - American Depositary Shares",Stock,,nasdaq_trader_symbol_directory
@@ -5476,7 +5471,6 @@ NASDAQ,XOVR,ERShares Private-Public Crossover ETF,ETF,,nasdaq_trader_symbol_dire
 NASDAQ,XP,XP Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,XPEG,Leverage Shares 2X Long XPEV Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XPEL,"XPEL, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,XPON,"Expion Energy, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,XPU,KICK CPU Index ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XQQI,NEOS Boosted Nasdaq-100 High Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XRAY,DENTSPLY SIRONA Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
