@@ -1806,7 +1806,7 @@ CSHRW,NASDAQ,CoinShares PLC - Warrants,Stock,True,2026-05-08,,,d0c5ebaa674d4a69a
 CSIQ,NASDAQ,Canadian Solar Inc. - Common Shares,Stock,True,2026-05-08,,,b73270de41e152059ca4
 CSPI,NASDAQ,CSP Inc. - Common Stock,Stock,True,2026-05-08,,,523a07a958f88c82e550
 CSQ,NASDAQ,Calamos Strategic Total Return Fund - Closed End Fund,Stock,True,2026-05-08,,,cd4e48099d67ea4c7d0c
-CSTE,NASDAQ,Caesarstone Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,d1f41409225aa158d894
+CSTE,NASDAQ,Caesarstone Ltd. - Ordinary Shares,Stock,False,2026-05-08,2026-12-24,Missing from current NASDAQ source snapshot; reason unavailable,d1f41409225aa158d894
 CSTL,NASDAQ,"Castle Biosciences, Inc. - Common stock",Stock,True,2026-05-08,,,ac2f872ff8b2a8304968
 CSWC,NASDAQ,Capital Southwest Corporation - Common Stock,Stock,True,2026-05-08,,,c89c334ac171254521f0
 CSX,NASDAQ,CSX Corporation - Common Stock,Stock,True,2026-05-08,,,2357507ed6227f8e621f
@@ -4748,7 +4748,8 @@ PHAR,NASDAQ,"Pharming Group N.V. - ADS, each representing 10 ordinary shares",St
 PHAT,NASDAQ,"Phathom Pharmaceuticals, Inc. - Common Stock",Stock,True,2026-05-08,,,9afb05e36d740f7ac30e
 PHIO,NASDAQ,Phio Pharmaceuticals Corp. - Common Stock,Stock,True,2026-05-08,,,986b9ac28276bf098529
 PHO,NASDAQ,Invesco Water Resources ETF,ETF,True,2026-05-08,,,812caacaff3c91ff763b
-PHOE,NASDAQ,Phoenix Asia Holdings Limited - Ordinary Shares,Stock,True,2026-05-08,,,00bcb873ea0e01c4687c
+PHOE,NASDAQ,Phoenix Asia Holdings Limited - Ordinary Shares,Stock,False,2026-05-08,2026-12-24,Listing metadata changed,00bcb873ea0e01c4687c
+PHOE,NASDAQ,Phoenix Asia Holdings Limited - Class A Ordinary Shares,Stock,True,2026-12-24,,,9e7e1d95742f97140ad6
 PHOS,NASDAQ,First Phosphate Corp. - American Depositary Shares,Stock,True,2026-08-10,,,398c382b1cf622409303
 PHUN,NASDAQ,"Phunware, Inc. - Common Stock",Stock,True,2026-05-08,,,8cece775bc469fa2a1b9
 PHVS,NASDAQ,Pharvaris N.V. - Ordinary Shares,Stock,True,2026-05-08,,,89f6761949dd8ac8814d
@@ -4990,6 +4991,8 @@ QMMM,NASDAQ,QMMM Holdings Limited - Class A Ordinary Shares,Stock,False,2026-05-
 QMOM,NASDAQ,Alpha Architect U.S. Quantitative Momentum ETF,ETF,True,2026-05-08,,,bba14e310381abb69794
 QNBC,NASDAQ,QNB Corp. - Common Stock,Stock,True,2026-08-20,,,b85234f4a8d93bbc43ac
 QNCX,NASDAQ,"Quince Therapeutics, Inc. - Common Stock",Stock,False,2026-05-08,2026-10-12,Other delisting reason: Details unavailable (source: FMP Delisted API),98930c4fa884732ca20d
+QNDB,NASDAQ,State Street Nasdaq 100 Laddered 10% Buffer ETF,ETF,True,2026-12-24,,,3e3c26ee7749e1ebdc08
+QNDP,NASDAQ,State Street Nasdaq Equity Premium Yield ETF,ETF,True,2026-12-24,,,4cbbe7010876229ff795
 QNDX,NASDAQ,State Street SPDR Portfolio Nasdaq 100 ETF,ETF,True,2026-06-24,,,c29313f776cad68052e0
 QNME,NASDAQ,"Quanome Technologies, Inc. - Common Stock",Stock,True,2026-08-04,,,dc6363ae47326df85939
 QNRX,NASDAQ,"Quoin Pharmaceuticals, Ltd. - American Depositary Shares",Stock,True,2026-05-08,,,fc30cc7c7f116ac8ffaa
@@ -5468,7 +5471,8 @@ SIGA,NASDAQ,SIGA Technologies Inc. - Common Stock,Stock,True,2026-05-08,,,27570a
 SIGI,NASDAQ,"Selective Insurance Group, Inc. - Common Stock",Stock,True,2026-05-08,,,010b103a8aa3b6d2637d
 SIGIP,NASDAQ,"Selective Insurance Group, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 4.60% Non-Cumulative Preferred Stock, Series B",Stock,True,2026-05-08,,,28f4ac5a64ec1fe79c46
 SILC,NASDAQ,Silicom Ltd - Ordinary Shares,Stock,True,2026-05-08,,,89dc3553b2baceee5532
-SILO,NASDAQ,"Silo Pharma, Inc. - Common Stock",Stock,True,2026-05-08,,,ec6e23ea43f9251cf202
+SILO,NASDAQ,"Silo Pharma, Inc. - Common Stock",Stock,False,2026-05-08,2026-12-24,Listing metadata changed,ec6e23ea43f9251cf202
+SILO,NASDAQ,"Silo Innovations, Inc. - Common Stock",Stock,True,2026-12-24,,,6d6a31001be3efd4d079
 SIMA,NASDAQ,SIM Acquisition Corp. I - Class A Ordinary Shares,Stock,True,2026-05-08,,,fb7db73af23a116ff702
 SIMAU,NASDAQ,SIM Acquisition Corp. I - Unit,Stock,True,2026-05-08,,,34557f880f9aabe1f78a
 SIMAW,NASDAQ,SIM Acquisition Corp. I - Warrant,Stock,True,2026-05-08,,,adc997964e397b1a26ca
@@ -7587,7 +7591,7 @@ ECC,NYSE,Eagle Point Credit Company Common Share of Beneficial Interest,Stock,Tr
 ECC$D,NYSE,Eagle Point Credit Company Inc. 6.75% Series D Preferred Stock,Stock,False,2026-05-08,2026-05-22,Listing metadata changed,93731025919a3762a9e5
 ECC$D,NYSE,Eagle Point Credit Company 6.75% Series D Preferred Stock,Stock,True,2026-05-22,,,ca67840166288bfe4115
 ECCC,NYSE,Eagle Point Credit Company Inc. 6.50% Series C Term Preferred Stock due 2031,Stock,False,2026-05-08,2026-05-22,Listing metadata changed,a017141dd9cd50c32a38
-ECCC,NYSE,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,Stock,True,2026-05-22,,,eb37da45b7df2f2fd8e0
+ECCC,NYSE,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,Stock,False,2026-05-22,2026-12-24,Missing from current NYSE source snapshot; reason unavailable,eb37da45b7df2f2fd8e0
 ECCU,NYSE,Eagle Point Credit Company Inc. 7.75% Notes due 2030,Stock,False,2026-05-08,2026-05-22,Listing metadata changed,81af6ed58ad8d0167067
 ECCU,NYSE,Eagle Point Credit Company 7.75% Notes due 2030,Stock,True,2026-05-22,,,12bc41b7a1eb5bfd1649
 ECCV,NYSE,Eagle Point Credit Company Inc. 5.375% Notes due 2029,Stock,False,2026-05-08,2026-05-22,Listing metadata changed,7c1963e20bad0c60ec1e

@@ -1280,7 +1280,6 @@ NASDAQ,CSHRW,CoinShares PLC - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CSIQ,Canadian Solar Inc. - Common Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CSPI,CSP Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CSQ,Calamos Strategic Total Return Fund - Closed End Fund,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,CSTE,Caesarstone Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CSTL,"Castle Biosciences, Inc. - Common stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CSWC,Capital Southwest Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,CSX,CSX Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -3864,7 +3863,7 @@ NASDAQ,PHAR,"Pharming Group N.V. - ADS, each representing 10 ordinary shares",St
 NASDAQ,PHAT,"Phathom Pharmaceuticals, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PHIO,Phio Pharmaceuticals Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PHO,Invesco Water Resources ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,PHOE,Phoenix Asia Holdings Limited - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,PHOE,Phoenix Asia Holdings Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PHOS,First Phosphate Corp. - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PHUN,"Phunware, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PHVS,Pharvaris N.V. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -4084,6 +4083,8 @@ NASDAQ,QMID,WisdomTree U.S. MidCap Quality Growth Fund,ETF,,nasdaq_trader_symbol
 NASDAQ,QMLS,"QumulusAI, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,QMOM,Alpha Architect U.S. Quantitative Momentum ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,QNBC,QNB Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,QNDB,State Street Nasdaq 100 Laddered 10% Buffer ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,QNDP,State Street Nasdaq Equity Premium Yield ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,QNDX,State Street SPDR Portfolio Nasdaq 100 ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,QNME,"Quanome Technologies, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,QNRX,"Quoin Pharmaceuticals, Ltd. - American Depositary Shares",Stock,,nasdaq_trader_symbol_directory
@@ -4510,7 +4511,7 @@ NASDAQ,SIGA,SIGA Technologies Inc. - Common Stock,Stock,,nasdaq_trader_symbol_di
 NASDAQ,SIGI,"Selective Insurance Group, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SIGIP,"Selective Insurance Group, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 4.60% Non-Cumulative Preferred Stock, Series B",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SILC,Silicom Ltd - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SILO,"Silo Pharma, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,SILO,"Silo Innovations, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SIMA,SIM Acquisition Corp. I - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SIMAU,SIM Acquisition Corp. I - Unit,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SIMAW,SIM Acquisition Corp. I - Warrant,Stock,,nasdaq_trader_symbol_directory
