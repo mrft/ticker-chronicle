@@ -90,7 +90,7 @@ NYSE,AII,"American Integrity Insurance Group, Inc. Common Stock",Stock,,nasdaq_t
 NYSE,AIIA,AI Infrastructure Acquisition Corp. Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,AIIA.R,"AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one-fifth (1/5) of one Class A Ordinary Share",Stock,,nasdaq_trader_symbol_directory
 NYSE,AIIA.U,"AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right",Stock,,nasdaq_trader_symbol_directory
-NYSE,AIN,Albany International Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
+NYSE,AIN,"Albany Innovative Materials, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,AIO,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
 NYSE,AIR,AAR Corp. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,AIT,"Applied Industrial Technologies, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -313,9 +313,8 @@ NYSE,BEBE.U,"TGE Value Creative Solutions Corp Units, each consisting of one Cla
 NYSE,BEBE.W,"TGE Value Creative Solutions Corp Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50 per share",Stock,,nasdaq_trader_symbol_directory
 NYSE,BEKE,KE Holdings Inc American Depositary Shares (each representing three Class A Ordinary Shares),Stock,,nasdaq_trader_symbol_directory
 NYSE,BEN,"Franklin Templeton, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,Stock,,nasdaq_trader_symbol_directory
-NYSE,BEP$A,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",Stock,,nasdaq_trader_symbol_directory
-NYSE,BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,Stock,,nasdaq_trader_symbol_directory
+NYSE,BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,Stock,,nasdaq_trader_symbol_directory
+NYSE,BEPF$A,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",Stock,,nasdaq_trader_symbol_directory
 NYSE,BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,Stock,,nasdaq_trader_symbol_directory
 NYSE,BEPI,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,Stock,,nasdaq_trader_symbol_directory
 NYSE,BEPJ,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,Stock,,nasdaq_trader_symbol_directory
@@ -475,7 +474,6 @@ NYSE,C,"Citigroup, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,C$N,Citigroup Capital XIII 7.875% Fixed rate Floating Rate trust Preferred Securities (TruPS),Stock,,nasdaq_trader_symbol_directory
 NYSE,C$R,"Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II",Stock,,nasdaq_trader_symbol_directory
 NYSE,CAAP,Corporacion America Airports SA Common Shares,Stock,,nasdaq_trader_symbol_directory
-NYSE,CABO,"Cable One, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CACI,"CACI International, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CAF,Morgan Stanley China A Share Fund Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,CAG,"ConAgra Brands, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1532,7 +1530,6 @@ NYSE,LUCK,Lucky Strike Entertainment Corporation Class A Common Stock,Stock,,nas
 NYSE,LUV,Southwest Airlines Company Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,LUXE,"LuxExperience B.V. American Depositary Shares, each representing one Ordinary Share",Stock,,nasdaq_trader_symbol_directory
 NYSE,LVS,Las Vegas Sands Corp. Common Stock,Stock,,nasdaq_trader_symbol_directory
-NYSE,LVWR,"LiveWire Group, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,LW,"Lamb Weston Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,LXU,"LSB Industries, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,LYB,LyondellBasell Industries NV Ordinary Shares Class A (Netherlands),Stock,,nasdaq_trader_symbol_directory
@@ -2229,6 +2226,7 @@ NYSE,RVT,"Royce Small-Cap Trust, Inc. Common Stock",Stock,,nasdaq_trader_symbol_
 NYSE,RVTY,"Revvity, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,RWT,"Redwood Trust, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,RWT$A,"Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock",Stock,,nasdaq_trader_symbol_directory
+NYSE,RWT$B,"Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,RWTN,"Redwood Trust, Inc. 9.125% Senior Notes Due 2029",Stock,,nasdaq_trader_symbol_directory
 NYSE,RWTO,"Redwood Trust, Inc. 9.00% Senior Notes Due 2029",Stock,,nasdaq_trader_symbol_directory
 NYSE,RWTP,"Redwood Trust, Inc. 9.125% Senior Notes Due 2030",Stock,,nasdaq_trader_symbol_directory

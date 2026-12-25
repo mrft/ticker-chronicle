@@ -585,9 +585,6 @@ NASDAQ,BBUL,GraniteShares 2x Long BB Daily ETF,ETF,,nasdaq_trader_symbol_directo
 NASDAQ,BCAL,California BanCorp - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BCAX,Bicara Therapeutics Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,BCCQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,BCCQU,Bleichroeder Acquisition Corp. III - Units,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,BCCQW,Bleichroeder Acquisition Corp. III - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BCDA,"BioCardia, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BCFN,Baron Financials ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,BCG,"Binah Capital Group, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -776,7 +773,6 @@ NASDAQ,BPYPM,"Brookfield Property Partners L.P. - 6.25% Class A Cumulative Redee
 NASDAQ,BPYPN,"Brookfield Property Partners L.P. - 5.750% Class A Cumulative Redeemable Perpetual Preferred Units, Series 3",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BPYPO,"Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable Perpetual Preferred Units, Series 2",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BPYPP,Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,BRAG,Bragg Gaming Group Inc. - Common Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BRAI,Braiin Limited - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BRBI,BRBI BR Partners S.A. - ADSs,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,BRCB,"Black Rock Coffee Bar, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -2620,6 +2616,9 @@ NASDAQ,IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",Stock,,nasdaq
 NASDAQ,IPW,iPower Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IPWR,Ideal Power Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IPX,IperionX Limited - American Depositary Share,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,IPXXU,Inflection Point Mach X Bleichroeder Corp - Units,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,IPXXW,Inflection Point Mach X Bleichroeder Corp - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IQ,"iQIYI, Inc. - American Depositary Shares",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,IQGR,Astoria International Quality Growth Kings ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,IQMX,IQM Quantum Computers Oyj - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
@@ -3571,6 +3570,7 @@ NASDAQ,OABIW,"OmniAb, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OACC,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OACCU,Oaktree Acquisition Corp. III Life Sciences - Unit,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OACCW,Oaktree Acquisition Corp. III Life Sciences - Warrant,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,OAKH,Oak Hill Bio Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OBA,Oxley Bridge Acquisition Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OBAI,"Our Bond, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OBAWU,Oxley Bridge Acquisition Limited - Unit,Stock,,nasdaq_trader_symbol_directory
@@ -4152,7 +4152,6 @@ NASDAQ,QXQ,SGI Enhanced Nasdaq-100 ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,QYLD,Global X NASDAQ 100 Covered Call ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RAA,SMI 3Fourteen REAL Asset Allocation ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,RACC,Research Alliance Corporation III - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RACD,Research Alliance Corporation IV - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RACV,Research Alliance Corporation V - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RADD,AB US Research Advanced ETF,ETF,,nasdaq_trader_symbol_directory

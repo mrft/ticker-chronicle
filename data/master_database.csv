@@ -1031,9 +1031,9 @@ BCARU,NASDAQ,D. Boral ARC Acquisition I Corp. - Units,Stock,False,2026-05-08,202
 BCARW,NASDAQ,D. Boral ARC Acquisition I Corp. - Warrant,Stock,False,2026-05-08,2026-08-28,Missing from current NASDAQ source snapshot; reason unavailable,34f216272880d860cb92
 BCAX,NASDAQ,Bicara Therapeutics Inc. - Common Stock,Stock,True,2026-05-08,,,7e7ea6cd8200e521619a
 BCBP,NASDAQ,"BCB Bancorp, Inc. (NJ) - Common Stock",Stock,True,2026-05-08,,,9b0f9364a1a2cc789609
-BCCQ,NASDAQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,Stock,True,2026-08-03,,,41d3930aaea6779bbc64
-BCCQU,NASDAQ,Bleichroeder Acquisition Corp. III - Units,Stock,True,2026-07-07,,,ef7b9d55e37ab9da9286
-BCCQW,NASDAQ,Bleichroeder Acquisition Corp. III - Warrant,Stock,True,2026-08-03,,,bfd315947fd5cb78e798
+BCCQ,NASDAQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,Stock,False,2026-08-03,2026-12-25,Missing from current NASDAQ source snapshot; reason unavailable,41d3930aaea6779bbc64
+BCCQU,NASDAQ,Bleichroeder Acquisition Corp. III - Units,Stock,False,2026-07-07,2026-12-25,Missing from current NASDAQ source snapshot; reason unavailable,ef7b9d55e37ab9da9286
+BCCQW,NASDAQ,Bleichroeder Acquisition Corp. III - Warrant,Stock,False,2026-08-03,2026-12-25,Missing from current NASDAQ source snapshot; reason unavailable,bfd315947fd5cb78e798
 BCDA,NASDAQ,"BioCardia, Inc. - Common Stock",Stock,True,2026-05-08,,,a892c8a8ed7ade6298d2
 BCFN,NASDAQ,Baron Financials ETF,ETF,True,2026-05-08,,,80d5c924bcc90fc27505
 BCG,NASDAQ,"Binah Capital Group, Inc. - Common Stock",Stock,True,2026-05-08,,,99a1d343b2b6e03f8d3e
@@ -1243,7 +1243,7 @@ BPYPM,NASDAQ,"Brookfield Property Partners L.P. - 6.25% Class A Cumulative Redee
 BPYPN,NASDAQ,"Brookfield Property Partners L.P. - 5.750% Class A Cumulative Redeemable Perpetual Preferred Units, Series 3",Stock,True,2026-05-08,,,f9888975cd001f6edd49
 BPYPO,NASDAQ,"Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable Perpetual Preferred Units, Series 2",Stock,True,2026-05-08,,,0c56699526a5724cc461
 BPYPP,NASDAQ,Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,Stock,True,2026-05-08,,,9354e6839ccaed1644a6
-BRAG,NASDAQ,Bragg Gaming Group Inc. - Common Shares,Stock,True,2026-05-08,,,9b79bf5f496cf45f2d8e
+BRAG,NASDAQ,Bragg Gaming Group Inc. - Common Shares,Stock,False,2026-05-08,2026-12-25,Missing from current NASDAQ source snapshot; reason unavailable,9b79bf5f496cf45f2d8e
 BRAI,NASDAQ,Braiin Limited - Common Stock,Stock,True,2026-05-08,,,cc028933feac7ac917ed
 BRBI,NASDAQ,BRBI BR Partners S.A. - ADSs,Stock,True,2026-05-08,,,dcfca92886638f0ed6ba
 BRCB,NASDAQ,"Black Rock Coffee Bar, Inc. - Class A Common Stock",Stock,True,2026-05-08,,,e2d42e330319bb3d754f
@@ -3321,6 +3321,9 @@ IPX,NASDAQ,IperionX Limited - American Depositary Share,Stock,True,2026-05-08,,,
 IPXG,NASDAQ,Inection Point Acquisition Corp. VII - Class A Ordinary Shares,Stock,False,2026-08-28,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,d5c0a3ae167716972e22
 IPXGU,NASDAQ,Inection Point Acquisition Corp. VII - Unit,Stock,False,2026-08-28,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,5aeb34e402ee4d7a1b30
 IPXGW,NASDAQ,Inection Point Acquisition Corp. VII - Warrant,Stock,False,2026-08-28,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,f9e23d77b865afe44270
+IPXX,NASDAQ,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,Stock,True,2026-12-25,,,7b91d81f35b9c290ea62
+IPXXU,NASDAQ,Inflection Point Mach X Bleichroeder Corp - Units,Stock,True,2026-12-25,,,c58069c7de44c353bba2
+IPXXW,NASDAQ,Inflection Point Mach X Bleichroeder Corp - Warrant,Stock,True,2026-12-25,,,0bafa21cef4f71e64122
 IQ,NASDAQ,"iQIYI, Inc. - American Depositary Shares",Stock,True,2026-05-08,,,856a12b4252607ce9c7a
 IQGR,NASDAQ,Astoria International Quality Growth Kings ETF,ETF,True,2026-09-16,,,0bba08b2aa3955f4d5a7
 IQMX,NASDAQ,IQM Quantum Computers Oyj - American Depositary Shares,Stock,True,2026-07-02,,,4de15686b8e0f38a0caf
@@ -4424,6 +4427,7 @@ OABIW,NASDAQ,"OmniAb, Inc. - Warrant",Stock,True,2026-05-08,,,35107d5c4f07be30d9
 OACC,NASDAQ,Oaktree Acquisition Corp. III Life Sciences - Class A Ordinary Share,Stock,True,2026-05-08,,,ea9e942e6ed56ec03568
 OACCU,NASDAQ,Oaktree Acquisition Corp. III Life Sciences - Unit,Stock,True,2026-05-08,,,247802632091c8bd76d6
 OACCW,NASDAQ,Oaktree Acquisition Corp. III Life Sciences - Warrant,Stock,True,2026-05-08,,,633bad2705527e66332e
+OAKH,NASDAQ,Oak Hill Bio Inc. - Common Stock,Stock,True,2026-12-25,,,99fece4a1713aaeb100b
 OBA,NASDAQ,Oxley Bridge Acquisition Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,d58bb1005ab095aaab41
 OBAI,NASDAQ,"Our Bond, Inc. - Common Stock",Stock,True,2026-05-08,,,09c91bbc90b2e6091de9
 OBAWU,NASDAQ,Oxley Bridge Acquisition Limited - Unit,Stock,True,2026-05-08,,,696946344142d897ad51
@@ -5068,7 +5072,7 @@ RAA,NASDAQ,SMI 3Fourteen REAL Asset Allocation ETF,ETF,True,2026-05-08,,,e52d30d
 RAAQ,NASDAQ,Real Asset Acquisition Corp. - Class A Ordinary Share,Stock,False,2026-05-08,2026-07-02,Missing from current NASDAQ source snapshot; reason unavailable,b167179c0aadcca85c89
 RAAQU,NASDAQ,Real Asset Acquisition Corp. - Unit,Stock,False,2026-05-08,2026-07-02,Missing from current NASDAQ source snapshot; reason unavailable,a25b2845e96ebc19ff1a
 RAAQW,NASDAQ,Real Asset Acquisition Corp. - Warrants,Stock,False,2026-05-08,2026-07-02,Missing from current NASDAQ source snapshot; reason unavailable,913d7ddc0f943d6493a4
-RACC,NASDAQ,Research Alliance Corporation III - Class A Ordinary Shares,Stock,True,2026-05-20,,,1bf14e315f8a71ec761b
+RACC,NASDAQ,Research Alliance Corporation III - Class A Ordinary Shares,Stock,False,2026-05-20,2026-12-25,Missing from current NASDAQ source snapshot; reason unavailable,1bf14e315f8a71ec761b
 RACD,NASDAQ,Research Alliance Corporation IV - Class A Ordinary Shares,Stock,True,2026-07-13,,,ef272bb9dcc24210cdcd
 RACV,NASDAQ,Research Alliance Corporation V - Ordinary Shares,Stock,True,2026-12-03,,,55f186275077b3004714
 RADD,NASDAQ,AB US Research Advanced ETF,ETF,True,2026-10-26,,,bc3edb3e9a2a86331331
@@ -6796,7 +6800,8 @@ AII,NYSE,"American Integrity Insurance Group, Inc. Common Stock",Stock,True,2026
 AIIA,NYSE,AI Infrastructure Acquisition Corp. Class A Ordinary Shares,Stock,True,2026-05-08,,,95de20b0daeb9e02bb10
 AIIA.R,NYSE,"AI Infrastructure Acquisition Corp. Rights, each entitling the holder to receive one-fifth (1/5) of one Class A Ordinary Share",Stock,True,2026-05-08,,,1b9349cff37588d253bf
 AIIA.U,NYSE,"AI Infrastructure Acquisition Corp. Units, each consisting of one Class A Ordinary Share and one Right",Stock,True,2026-05-08,,,5a7f9c7f4a62c8cea294
-AIN,NYSE,Albany International Corporation Common Stock,Stock,True,2026-05-08,,,4b1fff4c688ab88b1b0f
+AIN,NYSE,Albany International Corporation Common Stock,Stock,False,2026-05-08,2026-12-25,Listing metadata changed,4b1fff4c688ab88b1b0f
+AIN,NYSE,"Albany Innovative Materials, Inc. Class A Common Stock",Stock,True,2026-12-25,,,884728bfd40135e4a397
 AIO,NYSE,Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest,Stock,True,2026-05-08,,,0a487a97727841c76f47
 AIR,NYSE,AAR Corp. Common Stock,Stock,True,2026-05-08,,,d06620e1fed661a1b242
 AIT,NYSE,"Applied Industrial Technologies, Inc. Common Stock",Stock,True,2026-05-08,,,2c4466b08d6b0ef71b25
@@ -7036,9 +7041,11 @@ BEBE.W,NYSE,"TGE Value Creative Solutions Corp Redeemable warrants, each whole w
 BEKE,NYSE,KE Holdings Inc American Depositary Shares (each representing three Class A Ordinary Shares),Stock,True,2026-05-08,,,fca8a08075b17779cf21
 BEN,NYSE,"Franklin Resources, Inc. Common Stock",Stock,False,2026-05-08,2026-08-17,Listing metadata changed,2780309bfd6054adad09
 BEN,NYSE,"Franklin Templeton, Inc. Common Stock",Stock,True,2026-08-17,,,820502a5e556ec1fa68e
-BEP,NYSE,Brookfield Renewable Partners L.P. Limited Partnership Units,Stock,True,2026-05-08,,,bdda562d6f95c68af2c3
-BEP$A,NYSE,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",Stock,True,2026-05-08,,,80c37fb4912e80ef0a18
-BEPC,NYSE,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,Stock,True,2026-05-08,,,504fd5dcbc31f5c68378
+BEP,NYSE,Brookfield Renewable Partners L.P. Limited Partnership Units,Stock,False,2026-05-08,2026-12-25,Listing metadata changed,bdda562d6f95c68af2c3
+BEP,NYSE,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,Stock,True,2026-12-25,,,b8d99727e3e04636ce06
+BEP$A,NYSE,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",Stock,False,2026-05-08,2026-12-25,Missing from current NYSE source snapshot; reason unavailable,80c37fb4912e80ef0a18
+BEPC,NYSE,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,Stock,False,2026-05-08,2026-12-25,Missing from current NYSE source snapshot; reason unavailable,504fd5dcbc31f5c68378
+BEPF$A,NYSE,"Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",Stock,True,2026-12-25,,,80c37fb4912e80ef0a18
 BEPH,NYSE,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,Stock,True,2026-05-08,,,c325447db7be9b19d7dd
 BEPI,NYSE,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,Stock,True,2026-05-08,,,b59b92084158f009ee24
 BEPJ,NYSE,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,Stock,True,2026-05-08,,,59e08bf464e8a543d466
@@ -7216,7 +7223,7 @@ C,NYSE,"Citigroup, Inc. Common Stock",Stock,True,2026-05-08,,,7d0bc4424e007c30f2
 C$N,NYSE,Citigroup Capital XIII 7.875% Fixed rate Floating Rate trust Preferred Securities (TruPS),Stock,True,2026-05-08,,,496f3379539de507495d
 C$R,NYSE,"Citigroup Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of 6.250% Noncumulative Preferred Stock, Series II",Stock,True,2026-05-08,,,e2e5adac3b3ea7d73f0a
 CAAP,NYSE,Corporacion America Airports SA Common Shares,Stock,True,2026-05-08,,,31a2de3f0e1043fca62a
-CABO,NYSE,"Cable One, Inc. Common Stock",Stock,True,2026-05-08,,,accce2fa4cb46f5553a1
+CABO,NYSE,"Cable One, Inc. Common Stock",Stock,False,2026-05-08,2026-12-25,Missing from current NYSE source snapshot; reason unavailable,accce2fa4cb46f5553a1
 CACI,NYSE,"CACI International, Inc. Class A Common Stock",Stock,True,2026-05-08,,,9d6f7fd9c4ee1cba86ac
 CAE,NYSE,CAE Inc. Ordinary Shares,Stock,False,2026-05-08,2026-07-23,Missing from current NYSE source snapshot; reason unavailable,afbd72af8b184ab8c3fc
 CAF,NYSE,Morgan Stanley China A Share Fund Inc. Common Stock,Stock,True,2026-05-08,,,59f64b61c6ed1a7c0510
@@ -8376,7 +8383,7 @@ LUMN,NYSE,"Lumen Technologies, Inc. Common Stock",Stock,False,2026-05-08,2026-10
 LUV,NYSE,Southwest Airlines Company Common Stock,Stock,True,2026-05-08,,,e35c3060480f09449436
 LUXE,NYSE,"LuxExperience B.V. American Depositary Shares, each representing one Ordinary Share",Stock,True,2026-05-08,,,831b3acfe8873ad5ea3e
 LVS,NYSE,Las Vegas Sands Corp. Common Stock,Stock,True,2026-05-08,,,ac08893992b91fa3bac6
-LVWR,NYSE,"LiveWire Group, Inc. Common Stock",Stock,True,2026-05-08,,,ded50a18c54c09031587
+LVWR,NYSE,"LiveWire Group, Inc. Common Stock",Stock,False,2026-05-08,2026-12-25,Missing from current NYSE source snapshot; reason unavailable,ded50a18c54c09031587
 LVWR.W,NYSE,"LiveWire Group, Inc. Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",Stock,False,2026-05-08,2026-11-16,Missing from current NYSE source snapshot; reason unavailable,d106f82522ede2d40aaa
 LW,NYSE,"Lamb Weston Holdings, Inc. Common Stock",Stock,True,2026-05-08,,,b3e1fd53b1e8e58eb1e4
 LXFR,NYSE,Luxfer Holdings PLC Ordinary Shares,Stock,False,2026-05-08,2026-11-19,Other delisting reason: Details unavailable (source: FMP Delisted API),6d7ab9c70fc5b57c05e3
@@ -9142,6 +9149,7 @@ RVT,NYSE,"Royce Small-Cap Trust, Inc. Common Stock",Stock,True,2026-05-08,,,3a32
 RVTY,NYSE,"Revvity, Inc. Common Stock",Stock,True,2026-05-08,,,2cfbac6b769518bd0a1f
 RWT,NYSE,"Redwood Trust, Inc. Common Stock",Stock,True,2026-05-08,,,fc12bfc69267c649bd58
 RWT$A,NYSE,"Redwood Trust, Inc. 10.00% Series A Fixed-Rate Reset Cumulative Redeemable Preferred Stock",Stock,True,2026-05-08,,,6a504ae3de425bd78ed8
+RWT$B,NYSE,"Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",Stock,True,2026-12-25,,,3cfe69ff1ea0eaed9e25
 RWTN,NYSE,"Redwood Trust, Inc. 9.125% Senior Notes Due 2029",Stock,True,2026-05-08,,,f4226de16c2b46bcefcc
 RWTO,NYSE,"Redwood Trust, Inc. 9.00% Senior Notes Due 2029",Stock,True,2026-05-08,,,d1d2fe6d4caddf023130
 RWTP,NYSE,"Redwood Trust, Inc. 9.125% Senior Notes Due 2030",Stock,True,2026-05-08,,,91b6890a7f2ee34df689
