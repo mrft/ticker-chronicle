@@ -286,6 +286,7 @@ NASDAQ,AMAN,Amanat Acquisition Corp - Class A Ordinary Shares,Stock,,nasdaq_trad
 NASDAQ,AMAT,"Applied Materials, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AMBA,"Ambarella, Inc. - Ordinary Shares",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AMBR,Amber International Holding Limited - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,AMBX,"Ambros Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AMCI,AMC Robotics Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AMCX,AMC Global Media Inc. - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AMD,"Advanced Micro Devices, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -535,6 +536,7 @@ NASDAQ,AXGN,"Axogen, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AXIN,Axiom Intelligence Acquisition Corp 1 - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AXINR,Axiom Intelligence Acquisition Corp 1 - Right,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AXINU,Axiom Intelligence Acquisition Corp 1 - Units,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,AXMVV,"Axiom Solutions International, Inc. - Common Stock When Issued",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AXNX,Axonex AI Group Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AXON,"Axon Enterprise, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,AXSM,"Axsome Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -1566,6 +1568,8 @@ NASDAQ,EHGO,Eshallgo International Inc - Class A Ordinary Shares,Stock,,nasdaq_t
 NASDAQ,EHLD,Euroholdings Ltd. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EHLS,Even Herd Long Short ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,EHTH,"eHealth, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,EIGQ,"EigenQ Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
+NASDAQ,EIGQW,"EigenQ Holdings, Inc. - Warrants",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EIKN,"Eikon Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EJH,E-Home Household Service Holdings Limited - Ordinary shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,EKG,First Trust Nasdaq Lux Digital Health Solutions ETF,ETF,,nasdaq_trader_symbol_directory
@@ -1744,7 +1748,6 @@ NASDAQ,FBIOP,"Fortress Biotech, Inc. - 9.375% Series A Cumulative Redeemable Per
 NASDAQ,FBIZ,"First Business Financial Services, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FBL,GraniteShares 2x Long META Daily ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FBLA,"FB Bancorp, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,FBLG,"FibroBiologics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FBLL,Football Manager SPAC Inc. - Class A ordinary shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FBLLU,Football Manager SPAC Inc. - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FBLLW,Football Manager SPAC Inc. - Warrants,Stock,,nasdaq_trader_symbol_directory
@@ -1864,6 +1867,7 @@ NASDAQ,FLD,"Fold Holdings, Inc. - Class A Common Stock",Stock,,nasdaq_trader_sym
 NASDAQ,FLDB,Fidelity Low Duration Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,FLDDW,"Fold Holdings, Inc. - Warrant",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FLEX,Flex Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,FLEXV,Flex Ltd. - Ex Distribution When Issued Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FLGT,"Fulgent Genetics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FLL,"Full House Resorts, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FLN,First Trust Latin America AlphaDEX Fund,ETF,,nasdaq_trader_symbol_directory
@@ -2000,7 +2004,6 @@ NASDAQ,FVC,First Trust Dorsey Wright Dynamic Focus 5 ETF,ETF,,nasdaq_trader_symb
 NASDAQ,FVCB,"FVCBankcorp, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FVN,Future Vision II Acquisition Corporation - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FVNNR,Future Vision II Acquisition Corporation - Right,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,FVNNU,Future Vision II Acquisition Corporation - Units,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FWAC,Futurewave Acquisition Corporation - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FWACR,Futurewave Acquisition Corporation - Rights,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,FWACU,Futurewave Acquisition Corporation - Units,Stock,,nasdaq_trader_symbol_directory
@@ -2349,7 +2352,6 @@ NASDAQ,HOUR,"Hour Loop, Inc. - common stock",Stock,,nasdaq_trader_symbol_directo
 NASDAQ,HOVNP,Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HOVR,New Horizon Aircraft Ltd. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HOVRW,New Horizon Aircraft Ltd. - Warrant,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,HOWL,"Werewolf Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HOYY,GraniteShares YieldBOOST HOOD ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,HPAI,Helport AI Limited - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HPAIW,Helport AI Limited - Warrants,Stock,,nasdaq_trader_symbol_directory
@@ -2371,10 +2373,10 @@ NASDAQ,HSDT,Solana Company - Class A Common Stock,Stock,,nasdaq_trader_symbol_di
 NASDAQ,HSIC,"Henry Schein, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HST,"Host Hotels & Resorts, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HSTM,"HealthStream, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,HTCO,High-Trend International Group - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HTCR,"Heartcore Enterprises, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HTFL,"Heartflow, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HTHT,H World Group Limited - American Depositary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,HTI,High-Trend International Group - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HTLD,"Heartland Express, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HTLM,HomesToLife Ltd - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,HTO,H2O America - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -3272,6 +3274,7 @@ NASDAQ,MTRI,"Mentari Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_sym
 NASDAQ,MTRX,Matrix Service Company - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MTVA,MetaVia Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,MTXL,"Eos SENOLYTIX, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MU,"Micron Technology, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MUD,Direxion Daily MU Bear 1X ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MULL,GraniteShares 2x Long MU Daily ETF,ETF,,nasdaq_trader_symbol_directory
@@ -3552,7 +3555,6 @@ NASDAQ,NXAT,Nexus Advanced Technologies Inc. - Ordinary Shares,Stock,,nasdaq_tra
 NASDAQ,NXATW,Nexus Advanced Technologies Inc. - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NXDR,"Nextdoor Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NXGL,"NexGel, Inc - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,NXGLW,"NexGel, Inc - Warrant",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NXH,"Neighborhood Intelligence, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NXL,"Nexalin Technology, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NXPI,NXP Semiconductors N.V. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -4031,7 +4033,6 @@ NASDAQ,PTRN,Pattern Group Inc. - Series A Common Stock,Stock,,nasdaq_trader_symb
 NASDAQ,PUBM,"PubMatic, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PUI,Invesco Dorsey Wright Utilities Momentum ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PUL,GraniteShares 2x Long P Daily ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,PULM,"Pulmatrix, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PUR,Defiance Daily Target 2X Long PURR ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,PURR,Hyperliquid Strategies Inc - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,PUSA,Powerus Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -4350,7 +4351,6 @@ NASDAQ,RVSNW,Rail Vision Ltd. - Warrant,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RW,Rainwater Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RWAY,Runway Growth Finance Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RWAYI,Runway Growth Finance Corp. - 7.25% Notes due 2031,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,RWAYL,Runway Growth Finance Corp. - 7.50% Notes due 2027,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RWAYM,Runway Growth Finance Corp. - 7.75% Notes Due 2031,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RWIN,Rayliant NxtGen Multifactor International Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RXRX,"Recursion Pharmaceuticals, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -4538,7 +4538,7 @@ NASDAQ,SKYW,"SkyWest, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SKYX,SKYX Platforms Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SKYY,First Trust Cloud Computing ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,SLAB,"Silicon Laboratories, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SLBT,SL Science Holding Limited - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,SLBT,SL Science Holding Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLDB,Solid Biosciences Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLDE,"Slide Insurance Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLDP,"Solid Power, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -4579,7 +4579,6 @@ NASDAQ,SMRI,Bushido Capital US Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,SMSI,"Smith Micro Software, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SMST,Defiance Daily Target 2x Short MSTR ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,SMTC,Semtech Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SMTI,Sanara MedTech Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SMTK,"SmartKem, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SMX,SMX (Security Matters) Public Limited Company - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SMXT,Solarmax Technology Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -4740,9 +4739,6 @@ NASDAQ,SUSB,iShares ESG Aware 1-5 Year USD Corporate Bond ETF,ETF,,nasdaq_trader
 NASDAQ,SUSC,iShares ESG Aware USD Corporate Bond ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,SUSL,iShares ESG MSCI USA Leaders ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,SVA,"Sinovac Biotech, Ltd. - Ordinary Shares (Antigua/Barbudo)",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SVAQ,Silicon Valley Acquisition Corp. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SVAQU,Silicon Valley Acquisition Corp. - Units,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SVAQW,Silicon Valley Acquisition Corp. - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SVC,Service Properties Trust - Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SVCC,Stellar V Capital Corp. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SVCCU,Stellar V Capital Corp. - Unit,Stock,,nasdaq_trader_symbol_directory
@@ -5113,7 +5109,6 @@ NASDAQ,UPB,"Upstream Bio, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_direc
 NASDAQ,UPBD,"Upbound Group, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,UPC,Universe Pharmaceuticals Inc - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,UPGR,Xtrackers US Green Infrastructure Select Equity ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,UPLD,"Upland Software, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,UPST,"Upstart Holdings, Inc. - Common stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,UPWK,Upwork Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,UPXI,"Upexi, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -5272,7 +5267,6 @@ NASDAQ,VRDN,"Viridian Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_sy
 NASDAQ,VREX,Varex Imaging Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,VRIG,Invesco Variable Rate Investment Grade ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,VRM,"Vroom, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,VRNS,"Varonis Systems, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,VRRM,Verra Mobility Corporation - Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,VRSA,Versa Bancorp - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,VRSK,"Verisk Analytics, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -5476,7 +5470,7 @@ NASDAQ,XPU,KICK CPU Index ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XQQI,NEOS Boosted Nasdaq-100 High Income ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XRAY,DENTSPLY SIRONA Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,XRPC,Canary XRP ETF,ETF,,nasdaq_trader_symbol_directory
-NASDAQ,XRPI,Volatility Shares Trust XRP ETF,ETF,,nasdaq_trader_symbol_directory
+NASDAQ,XRPI,XRP ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,XRPN,Evernorth Holdings Inc. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,XRPNW,Evernorth Holdings Inc. - Warrants,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,XRPT,Volatility Shares Trust XRP 2X ETF,ETF,,nasdaq_trader_symbol_directory

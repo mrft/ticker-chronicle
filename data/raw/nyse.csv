@@ -236,7 +236,7 @@ NYSE,AVY,Avery Dennison Corporation Common Stock,Stock,,nasdaq_trader_symbol_dir
 NYSE,AWF,Alliancebernstein Global High Income Fund,Stock,,nasdaq_trader_symbol_directory
 NYSE,AWI,Armstrong World Industries Inc Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,AWK,"American Water Works Company, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,AWP,abrdn Global Premier Properties Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
+NYSE,AWP,Aberdeen World Property Fund Common Shares of Beneficial Interest,Stock,,nasdaq_trader_symbol_directory
 NYSE,AWR,American States Water Company Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,AX,"Axos Financial, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,AXP,American Express Company Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -628,7 +628,6 @@ NYSE,COTY,Coty Inc. Class A Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,COUR,"Coursera, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CP,Canadian Pacific Kansas City Limited Common Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,CPA,"Copa Holdings, S.A. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
-NYSE,CPAC,Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares),Stock,,nasdaq_trader_symbol_directory
 NYSE,CPAI,Counterpoint Quantitative Equity ETF,ETF,,nasdaq_trader_symbol_directory
 NYSE,CPAY,"Corpay, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,CPF,Central Pacific Financial Corp New,Stock,,nasdaq_trader_symbol_directory
@@ -1405,6 +1404,7 @@ NYSE,KB,KB Financial Group Inc,Stock,,nasdaq_trader_symbol_directory
 NYSE,KBDC,"Kayne Anderson BDC, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,KBH,KB Home Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,KBR,"KBR, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
+NYSE,KBR.V,"KBR, Inc. Common Stock When-Issued",Stock,,nasdaq_trader_symbol_directory
 NYSE,KD,"Kyndryl Holdings, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,KEN,Kenon Holdings Ltd. Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NYSE,KEP,Korea Electric Power Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -2597,6 +2597,7 @@ NYSE,TY,Tri Continental Corporation Common Stock,Stock,,nasdaq_trader_symbol_dir
 NYSE,TY$,Tri Continental Corporation Preferred Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,TYG,Tortoise Energy Infrastructure Corporation Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,TYL,"Tyler Technologies, Inc. Common Stock",Stock,,nasdaq_trader_symbol_directory
+NYSE,TZIC.V,"Trinzic, Inc. Common Stock When-Issued",Stock,,nasdaq_trader_symbol_directory
 NYSE,U,Unity Software Inc. Common Stock,Stock,,nasdaq_trader_symbol_directory
 NYSE,UA,"Under Armour, Inc. Class C Common Stock",Stock,,nasdaq_trader_symbol_directory
 NYSE,UAA,"Under Armour, Inc. Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
