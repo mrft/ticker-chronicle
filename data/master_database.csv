@@ -284,7 +284,7 @@ SACH,AMEX,Sachem Capital Corp. Common Shares,Stock,True,2026-05-08,,,843e5c4fc73
 SACH$A,AMEX,Sachem Capital Corp. 7.75% Series A Cumulative Redeemable Preferred Stock,Stock,True,2026-05-08,,,ba778109457eb6959b7e
 SBEV,AMEX,"Splash Beverage Group, Inc. (NV) Common Stock",Stock,False,2026-05-08,2026-08-24,Other delisting reason: Details unavailable (source: FMP Delisted API),10140922a724e0b93062
 SBMT,AMEX,Silver Bow Mining Corp. Common Shares,Stock,True,2026-05-08,,,030da3114c6dbda22347
-SCCD,AMEX,Sachem Capital Corp. 6.00% Notes due 2026,Stock,True,2026-05-08,,,a6b6553b6ec26787c2cd
+SCCD,AMEX,Sachem Capital Corp. 6.00% Notes due 2026,Stock,False,2026-05-08,2026-12-30,Missing from current AMEX source snapshot; reason unavailable,a6b6553b6ec26787c2cd
 SCCE,AMEX,Sachem Capital Corp. 6.00% Notes due 2027,Stock,True,2026-05-08,,,483a809e27382019914b
 SCCF,AMEX,Sachem Capital Corp. 7.125% Notes due 2027,Stock,True,2026-05-08,,,ebe7aefd96505ee2d027
 SCCG,AMEX,Sachem Capital Corp. 8.00% Notes due 2027,Stock,True,2026-05-08,,,adf80ddb64323a15df43
@@ -2776,6 +2776,7 @@ GLOW,NASDAQ,VictoryShares WestEnd Global Equity ETF,ETF,True,2026-05-08,,,2ff54c
 GLPI,NASDAQ,"Gaming and Leisure Properties, Inc. - Common Stock",Stock,True,2026-05-08,,,6f623922c1fde022d4cb
 GLRE,NASDAQ,"Greenlight Reinsurance, Ltd. - Class A Ordinary Shares",Stock,True,2026-05-08,,,546623d94deb8eafe05e
 GLSI,NASDAQ,"Greenwich LifeSciences, Inc. - Common stock",Stock,True,2026-05-08,,,fe722face379b126a29e
+GLTK,NASDAQ,GlobalTech Corporation - Common Stock,Stock,True,2026-12-30,,,2c211a7ead0b208d4a42
 GLUE,NASDAQ,"Monte Rosa Therapeutics, Inc. - Common Stock",Stock,True,2026-05-08,,,10626a63201a00f72588
 GLWG,NASDAQ,Leverage Shares 2X Long GLW Daily ETF,ETF,True,2026-05-08,,,66bbe9e95b901a8b750f
 GLXG,NASDAQ,Galaxy Payroll Group Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,3751c5ddce11279f13c5
@@ -6819,7 +6820,7 @@ AIZ,NYSE,"Assurant, Inc. Common Stock",Stock,True,2026-05-08,,,fd6cf9d9d6fcb3ed7
 AIZN,NYSE,"Assurant, Inc. 5.25% Subordinated Notes due 2061",Stock,True,2026-05-08,,,5bc65b2c67dd44910998
 AJG,NYSE,Arthur J. Gallagher & Co. Common Stock,Stock,True,2026-05-08,,,c467c3608ff6d2eda201
 AKA,NYSE,a.k.a. Brands Holding Corp. Common Stock,Stock,True,2026-05-08,,,6607ae28f09dbfc095e3
-AKAF,NYSE,The Frontier Economic Fund,ETF,True,2026-05-08,,,88d1fe19f14424ddf1b0
+AKAF,NYSE,The Frontier Economic Fund,ETF,False,2026-05-08,2026-12-30,Missing from current NYSE source snapshot; reason unavailable,88d1fe19f14424ddf1b0
 AKO.A,NYSE,Embotelladora Andina S.A. Common Stock,Stock,True,2026-05-08,,,2f8055432dfe05d6d92c
 AKO.B,NYSE,Embotelladora Andina S.A. Common Stock,Stock,True,2026-05-08,,,2f8055432dfe05d6d92c
 AKR,NYSE,Acadia Realty Trust Common Stock,Stock,True,2026-05-08,,,acbdcfdc46dbc7ed62ee
@@ -8375,7 +8376,7 @@ LOAR,NYSE,Loar Holdings Inc. Common Stock,Stock,True,2026-05-08,,,3d3378459216bb
 LOB,NYSE,"Live Oak Bancshares, Inc. Common Stock",Stock,True,2026-05-08,,,8fc0b9559c021229a458
 LOB$A,NYSE,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.375% Fixed Rate Series A Non-Cumulative Perpetual Preferred Stock",Stock,True,2026-05-08,,,2cc27312f3a6ee65b728
 LOB$B,NYSE,"Live Oak Bancshares, Inc. Depositary Shares, Each Representing a 1/40th Interest in a Share of 8.750% Fixed Rate Series B Non-Cumulative Perpetual Preferred Stock",Stock,True,2026-11-13,,,21a08dc6a99d95ba84ad
-LOCL,NYSE,Local Bounti Corporation Common Stock,Stock,True,2026-05-08,,,3dfc5825f91ac444739a
+LOCL,NYSE,Local Bounti Corporation Common Stock,Stock,False,2026-05-08,2026-12-30,Missing from current NYSE source snapshot; reason unavailable,3dfc5825f91ac444739a
 LOMA,NYSE,Loma Negra Compania Industrial Argentina Sociedad Anonima ADS,Stock,True,2026-05-08,,,cd9c8ce0ff47657b3146
 LOW,NYSE,"Lowe's Companies, Inc. Common Stock",Stock,True,2026-05-08,,,21b8f9acca4bb7442b7d
 LPG,NYSE,Dorian LPG Ltd. Common Stock,Stock,True,2026-05-08,,,7987f1fd6e33d9d96bad
