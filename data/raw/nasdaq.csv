@@ -3130,7 +3130,6 @@ NASDAQ,MEVOW,M Evo Global Acquisition Corp II - Warrants,Stock,,nasdaq_trader_sy
 NASDAQ,MF,MindForge Inc. - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MFI,mF International Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MFIC,MidCap Financial Investment Corporation - Closed End Fund,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,MFICL,MidCap Financial Investment Corporation - 8.00% Notes due 2028,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MFIG,Motley Fool Innovative Growth ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,MFIN,Medallion Financial Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,MFLX,First Trust Flexible Municipal High Income ETF,ETF,,nasdaq_trader_symbol_directory
@@ -3486,7 +3485,6 @@ NASDAQ,NSAIW,NorthStrive Acquisition Corp I. - Warrants,Stock,,nasdaq_trader_sym
 NASDAQ,NSI,National Security Emerging Markets Index ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,NSIT,"Insight Enterprises, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NSLR,Neostellar Capital Corp. - Closed End Fund,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,NSLRL,Neostellar Capital Corp. - 6.00% Notes due 2026,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NSPR,InspireMD Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NSSC,"NAPCO Security Technologies, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,NSYS,Nortech Systems Incorporated - Common Stock,Stock,,nasdaq_trader_symbol_directory
@@ -3587,7 +3585,6 @@ NASDAQ,OBX,"Obsidian Therapeutics, Inc. - Common Stock",Stock,,nasdaq_trader_sym
 NASDAQ,OCC,Optical Cable Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OCCI,"OFS Credit Company, Inc. - Closed End Fund",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OCCIM,"OFS Credit Company, Inc. - 7.875% Series F Term Preferred Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,OCCIN,"OFS Credit Company, Inc. - 5.25% Series E Term Preferred Stock Due 2026",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OCFC,OceanFirst Financial Corp. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OCG,Oriental Culture Holding LTD - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,OCGN,"Ocugen, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -4255,7 +4252,6 @@ NASDAQ,RICK,"RCI Hospitality Holdings, Inc. - Common Stock",Stock,,nasdaq_trader
 NASDAQ,RIFR,Russell Investments Global Infrastructure ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,RIGL,"Rigel Pharmaceuticals, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RILY,"BRC Group Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
-NASDAQ,RILYG,"BRC Group Holdings, Inc. - 5.00% Senior Notes due 2026",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RILYL,"BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series B Cumulative Perpetual Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RILYP,"BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series A Cumulative Perpetual Preferred Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,RILYT,"BRC Group Holdings, Inc. - 6.00% Senior Notes Due 2028",Stock,,nasdaq_trader_symbol_directory

@@ -3932,7 +3932,7 @@ MEVOW,NASDAQ,M Evo Global Acquisition Corp II - Warrants,Stock,True,2026-05-08,,
 MF,NASDAQ,MindForge Inc. - Class A Ordinary Shares,Stock,True,2026-07-20,,,8c3d115207ae4c0b888c
 MFI,NASDAQ,mF International Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,0f84c072b04c41169950
 MFIC,NASDAQ,MidCap Financial Investment Corporation - Closed End Fund,Stock,True,2026-05-08,,,378bd6fa6e8a30c7802e
-MFICL,NASDAQ,MidCap Financial Investment Corporation - 8.00% Notes due 2028,Stock,True,2026-05-08,,,e8129817d85a1f7b5230
+MFICL,NASDAQ,MidCap Financial Investment Corporation - 8.00% Notes due 2028,Stock,False,2026-05-08,2026-12-31,Missing from current NASDAQ source snapshot; reason unavailable,e8129817d85a1f7b5230
 MFIG,NASDAQ,Motley Fool Innovative Growth ETF,ETF,True,2026-05-08,,,18615fe27e74fb3707b1
 MFIN,NASDAQ,Medallion Financial Corp. - Common Stock,Stock,True,2026-05-08,,,864b4dc92d728cb5477b
 MFLX,NASDAQ,First Trust Flexible Municipal High Income ETF,ETF,True,2026-05-08,,,517c080ee74c06be0e89
@@ -4330,7 +4330,7 @@ NSAIW,NASDAQ,NorthStrive Acquisition Corp I. - Warrants,Stock,True,2026-09-02,,,
 NSI,NASDAQ,National Security Emerging Markets Index ETF,ETF,True,2026-05-08,,,0b0aacc0e892aaf3aa79
 NSIT,NASDAQ,"Insight Enterprises, Inc. - Common Stock",Stock,True,2026-05-08,,,4fd2da27e0d69b151b5b
 NSLR,NASDAQ,Neostellar Capital Corp. - Closed End Fund,Stock,True,2026-07-01,,,15f61c1a366119249d0d
-NSLRL,NASDAQ,Neostellar Capital Corp. - 6.00% Notes due 2026,Stock,True,2026-07-01,,,23adfda43750ef1b6f6b
+NSLRL,NASDAQ,Neostellar Capital Corp. - 6.00% Notes due 2026,Stock,False,2026-07-01,2026-12-31,Missing from current NASDAQ source snapshot; reason unavailable,23adfda43750ef1b6f6b
 NSPR,NASDAQ,InspireMD Inc. - Common Stock,Stock,True,2026-05-08,,,75960896065ec77f276b
 NSSC,NASDAQ,"NAPCO Security Technologies, Inc. - Common Stock",Stock,True,2026-05-08,,,e33e9c63d6def64b492f
 NSTS,NASDAQ,"NSTS Bancorp, Inc. - Common Stock",Stock,False,2026-05-08,2026-10-02,Missing from current NASDAQ source snapshot; reason unavailable,455ca8f433da9e73b4cf
@@ -4449,7 +4449,7 @@ OBX,NASDAQ,"Obsidian Therapeutics, Inc. - Common Stock",Stock,True,2026-08-04,,,
 OCC,NASDAQ,Optical Cable Corporation - Common Stock,Stock,True,2026-05-08,,,7007f35dd99ec81ac044
 OCCI,NASDAQ,"OFS Credit Company, Inc. - Closed End Fund",Stock,True,2026-05-08,,,a905391455ac7cd4b9ae
 OCCIM,NASDAQ,"OFS Credit Company, Inc. - 7.875% Series F Term Preferred Stock",Stock,True,2026-05-08,,,427b310ed6557c30bbad
-OCCIN,NASDAQ,"OFS Credit Company, Inc. - 5.25% Series E Term Preferred Stock Due 2026",Stock,True,2026-05-08,,,c3de9b7b040d90ce0a7b
+OCCIN,NASDAQ,"OFS Credit Company, Inc. - 5.25% Series E Term Preferred Stock Due 2026",Stock,False,2026-05-08,2026-12-31,Missing from current NASDAQ source snapshot; reason unavailable,c3de9b7b040d90ce0a7b
 OCFC,NASDAQ,OceanFirst Financial Corp. - Common Stock,Stock,True,2026-05-08,,,52d8994363d1d5044ca8
 OCG,NASDAQ,Oriental Culture Holding LTD - Ordinary Shares,Stock,True,2026-05-08,,,e9dff292415f3384ce87
 OCGN,NASDAQ,"Ocugen, Inc. - Common Stock",Stock,True,2026-05-08,,,88d80fd6549401ecc141
@@ -5192,7 +5192,7 @@ RICK,NASDAQ,"RCI Hospitality Holdings, Inc. - Common Stock",Stock,True,2026-05-0
 RIFR,NASDAQ,Russell Investments Global Infrastructure ETF,ETF,True,2026-05-08,,,267417da03d53ccded59
 RIGL,NASDAQ,"Rigel Pharmaceuticals, Inc. - Common Stock",Stock,True,2026-05-08,,,c9f50896924b3303e5f2
 RILY,NASDAQ,"BRC Group Holdings, Inc. - Common Stock",Stock,True,2026-05-08,,,80471eb00ddee51fce0c
-RILYG,NASDAQ,"BRC Group Holdings, Inc. - 5.00% Senior Notes due 2026",Stock,True,2026-05-08,,,0752c2ebdbd2aab6c64f
+RILYG,NASDAQ,"BRC Group Holdings, Inc. - 5.00% Senior Notes due 2026",Stock,False,2026-05-08,2026-12-31,Missing from current NASDAQ source snapshot; reason unavailable,0752c2ebdbd2aab6c64f
 RILYL,NASDAQ,"BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series B Cumulative Perpetual Preferred Stock",Stock,True,2026-05-08,,,dacf8bc50aeb74d0b498
 RILYN,NASDAQ,"BRC Group Holdings, Inc. - 6.50% Senior Notes Due 2026",Stock,False,2026-05-08,2026-09-29,Missing from current NASDAQ source snapshot; reason unavailable,2a84c4f22385f965e816
 RILYP,NASDAQ,"BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series A Cumulative Perpetual Preferred Stock",Stock,True,2026-05-08,,,4c86dc325f56de2aef6e
