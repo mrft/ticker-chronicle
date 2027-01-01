@@ -181,7 +181,7 @@ LEGO.W,AMEX,"Legato Merger Corp. IV Redeemable Warrants, each whole warrant exer
 LEGT,AMEX,Legato Merger Corp. III Ordinary Shares,Stock,False,2026-05-08,2026-06-10,Missing from current AMEX source snapshot; reason unavailable,3ad113675bcdafedcdb9
 LEGT.U,AMEX,"Legato Merger Corp. III Units, each consisting of one Ordinary Share and one-half of one warrant",Stock,False,2026-05-08,2026-06-10,Missing from current AMEX source snapshot; reason unavailable,04f08c63b03e20e9a240
 LEGT.W,AMEX,"Legato Merger Corp. III Redeemable Warrants, each whole warrant exercisable for one ordinary share at an exercise price of $11.50 per share",Stock,False,2026-05-08,2026-06-10,Missing from current AMEX source snapshot; reason unavailable,2e60072df9f1cd08476a
-LGCY,AMEX,Legacy Education Inc. Common Stock,Stock,True,2026-05-08,,,ee60c19e93b854d4ac15
+LGCY,AMEX,Legacy Education Inc. Common Stock,Stock,False,2026-05-08,2027-01-01,Missing from current AMEX source snapshot; reason unavailable,ee60c19e93b854d4ac15
 LGL,AMEX,"LGL Group, Inc. (The) Common Stock",Stock,True,2026-05-08,,,dd6ba3588c3d01e7f3b0
 LGL.R,AMEX,"LGL Group, Inc. (The) Rights (expiring June 23, 2026) Rights",Stock,False,2026-06-08,2026-06-29,Missing from current AMEX source snapshot; reason unavailable,c09916adf31cb61a766c
 LGL.V,AMEX,"LGL Group, Inc. (The) Rights (expiring June 23, 2026) Rights when issued",Stock,False,2026-06-03,2026-06-08,Missing from current AMEX source snapshot; reason unavailable,7188be84ea449883eecb
@@ -3667,6 +3667,7 @@ LFWD,NASDAQ,Lifeward Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,73cb2e433570
 LGCB,NASDAQ,Linkage Global Inc - Class A Ordinary Shares,Stock,False,2026-05-08,2026-05-18,Missing from current NASDAQ source snapshot; reason unavailable,627b3794d2e8a7eaab50
 LGCF,NASDAQ,Themes US Cash Flow Champions ETF,ETF,False,2026-05-08,2026-09-22,Missing from current NASDAQ source snapshot; reason unavailable,178f2607f3c522719319
 LGCL,NASDAQ,Lucas GC Limited - Class A Ordinary Shares,Stock,True,2026-05-08,,,de33c3aabf673a8d56d7
+LGCY,NASDAQ,Legacy Education Inc. - Common Stock,Stock,True,2027-01-01,,,8952857508f6c3b44b41
 LGDS,NASDAQ,JPMorgan Fundamental Data Science Large Growth ETF,ETF,True,2026-07-13,,,09fba342d6b1dc71674c
 LGHL,NASDAQ,Lion Group Holding Ltd. - American Depositary Share,Stock,True,2026-05-08,,,2eb971a9b879e398e0a1
 LGIH,NASDAQ,"LGI Homes, Inc. - Common Stock",Stock,True,2026-05-08,,,a5898ffae2681d4ec2c4
@@ -5526,7 +5527,8 @@ SLDPW,NASDAQ,"Solid Power, Inc. - Warrant",Stock,False,2026-05-08,2026-12-08,Mis
 SLE,NASDAQ,"Super League Enterprise, Inc. - Common Stock",Stock,False,2026-05-08,2026-12-03,Missing from current NASDAQ source snapshot; reason unavailable,d0f1a46f52bcd9eedf52
 SLGB,NASDAQ,Smart Logistics Global Limited - Ordinary Shares,Stock,False,2026-05-08,2026-07-10,Listing metadata changed,774a5a9c182b9775d56f
 SLGB,NASDAQ,Smart Logistics Global Limited - Class A Ordinary Shares,Stock,True,2026-07-10,,,e11798a39ae903ea8159
-SLGL,NASDAQ,Sol-Gel Technologies Ltd. - Ordinary Shares,Stock,True,2026-05-08,,,33af98e68b56355aae4c
+SLGL,NASDAQ,Sol-Gel Technologies Ltd. - Ordinary Shares,Stock,False,2026-05-08,2027-01-01,Listing metadata changed,33af98e68b56355aae4c
+SLGL,NASDAQ,Sol-Gel Therapeutics Ltd. - Ordinary Shares,Stock,True,2027-01-01,,,d069dcffe12dafc65d96
 SLM,NASDAQ,SLM Corporation - Common Stock,Stock,True,2026-05-08,,,7ac9b7a3846ad059e614
 SLMBP,NASDAQ,"SLM Corporation - Floating Rate Non-Cumulative Preferred Stock, Series B",Stock,True,2026-05-08,,,0a6ad8eb34448fa884ad
 SLMT,NASDAQ,Brera Holdings PLC - Class B Ordinary Shares,Stock,False,2026-05-08,2026-10-29,Listing metadata changed,c048a36e3d478cf08a8b

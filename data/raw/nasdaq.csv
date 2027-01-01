@@ -2900,6 +2900,7 @@ NASDAQ,LFUS,"Littelfuse, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_direct
 NASDAQ,LFVN,Lifevantage Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LFWD,Lifeward Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LGCL,Lucas GC Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,LGCY,Legacy Education Inc. - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LGDS,JPMorgan Fundamental Data Science Large Growth ETF,ETF,,nasdaq_trader_symbol_directory
 NASDAQ,LGHL,Lion Group Holding Ltd. - American Depositary Share,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,LGIH,"LGI Homes, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
@@ -4540,7 +4541,7 @@ NASDAQ,SLDB,Solid Biosciences Inc. - Common Stock,Stock,,nasdaq_trader_symbol_di
 NASDAQ,SLDE,"Slide Insurance Holdings, Inc. - Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLDP,"Solid Power, Inc. - Class A Common Stock",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLGB,Smart Logistics Global Limited - Class A Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
-NASDAQ,SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
+NASDAQ,SLGL,Sol-Gel Therapeutics Ltd. - Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLM,SLM Corporation - Common Stock,Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLMBP,"SLM Corporation - Floating Rate Non-Cumulative Preferred Stock, Series B",Stock,,nasdaq_trader_symbol_directory
 NASDAQ,SLMT,Solmate Infrastructure Public Limited Company - Class B Ordinary Shares,Stock,,nasdaq_trader_symbol_directory
